@@ -380,4 +380,47 @@ describe('User SPA — AuthGate, WritingLetter, Listening Transcript & Speaking 
       expect(screen.getByRole('alert')).toHaveTextContent(/Server error/i);
     });
   });
+
+  it('shows Quản lý User link in Layout only for ADMIN role and hides it for USER role', async () => {
+    const mockAuthResponse = (role) =>
+      vi.fn((url) => {
+        const u = String(url);
+        if (u.includes('/api/auth/me')) {
+          return mockFetchJson({
+            user: {
+              id: `user-${role.toLowerCase()}`,
+              fullName: role === 'ADMIN' ? 'Quản trị viên' : 'Sinh viên A',
+              email: role === 'ADMIN' ? 'admin@tlu.edu.vn' : 'sv@tlu.edu.vn',
+              role,
+              status: 'ACTIVE',
+            },
+          });
+        }
+        if (u.includes('/api/roadmap')) {
+          return mockFetchJson({ stages: [], summary: { overallPercent: 0, completedLessons: 0, totalLessons: 0 } });
+        }
+        return mockFetchJson({});
+      });
+
+    vi.stubGlobal('fetch', mockAuthResponse('ADMIN'));
+    const { unmount } = render(
+      <MemoryRouter initialEntries={['/dashboard']}>
+        <AppRoutes />
+      </MemoryRouter>,
+    );
+
+    const adminLink = await screen.findByRole('link', { name: /Quản lý User/i });
+    expect(adminLink).toHaveAttribute('href', '/admin/');
+    unmount();
+
+    vi.stubGlobal('fetch', mockAuthResponse('USER'));
+    render(
+      <MemoryRouter initialEntries={['/dashboard']}>
+        <AppRoutes />
+      </MemoryRouter>,
+    );
+
+    await screen.findByText(/Sinh viên A/i);
+    expect(screen.queryByRole('link', { name: /Quản lý User/i })).not.toBeInTheDocument();
+  });
 });

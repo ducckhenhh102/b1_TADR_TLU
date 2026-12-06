@@ -21,96 +21,67 @@ export default function Layout({ children }) {
   }
 
   return (
-    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: tokens.colors.bg }}>
-      <header
-        style={{
-          backgroundColor: tokens.colors.surface,
-          borderBottom: `1px solid ${tokens.colors.border}`,
-          position: 'sticky',
-          top: 0,
-          zIndex: 50,
-        }}
-      >
-        <div
-          style={{
-            maxWidth: '1180px',
-            margin: '0 auto',
-            padding: '12px 20px',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            flexWrap: 'wrap',
-            gap: '12px',
-          }}
-        >
-          <div style={{ display: 'flex', alignItems: 'center', gap: '24px', flexWrap: 'wrap' }}>
-            <Link
-              to="/dashboard"
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '10px',
-                textDecoration: 'none',
-                color: tokens.colors.text,
-              }}
-            >
-              <span
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  width: '36px',
-                  height: '36px',
-                  borderRadius: tokens.radii.sm,
-                  backgroundColor: tokens.colors.primary,
-                  color: '#FFFFFF',
-                  fontWeight: tokens.typography.weights.bold,
-                  fontSize: '0.85rem',
-                }}
-              >
-                TLU
-              </span>
+    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+      <header className="ep-nav">
+        <div className="ep-nav-inner">
+          <div style={{ display: 'flex', alignItems: 'center', gap: '20px', flexWrap: 'wrap' }}>
+            <Link to="/dashboard" className="ep-brand">
+              <span className="ep-brand-mark">B1</span>
               <div>
-                <div style={{ fontWeight: tokens.typography.weights.bold, fontSize: '0.95rem', lineHeight: 1.2 }}>
-                  Ôn thi B1 Thủy Lợi
+                <div style={{ fontWeight: 800, fontSize: '0.96rem', lineHeight: 1.15 }}>
+                  TLU EnglishPath
                 </div>
-                <div style={{ fontSize: '0.75rem', color: tokens.colors.muted }}>
-                  Chuẩn đầu ra Tiếng Anh ĐHCQ
+                <div style={{ fontSize: '0.72rem', color: tokens.colors.muted, fontWeight: 500 }}>
+                  Ôn chuẩn đầu ra ĐH Thủy Lợi
                 </div>
               </div>
             </Link>
 
-            <nav aria-label="Điều hướng chính" style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
+            <nav aria-label="Điều hướng chính" className="ep-nav-links">
               {NAV_ITEMS.map((item) => (
                 <NavLink
                   key={item.to}
                   to={item.to}
-                  style={({ isActive }) => ({
-                    padding: '6px 12px',
-                    borderRadius: tokens.radii.sm,
-                    fontSize: tokens.typography.sizes.sm,
-                    fontWeight: isActive ? tokens.typography.weights.semibold : tokens.typography.weights.medium,
-                    color: isActive ? tokens.colors.primary : tokens.colors.muted,
-                    backgroundColor: isActive ? tokens.colors.primarySoft : 'transparent',
-                    textDecoration: 'none',
-                  })}
+                  className={({ isActive }) =>
+                    `ep-nav-link${isActive ? ' ep-nav-link--active' : ''}`
+                  }
                 >
                   {item.label}
                 </NavLink>
               ))}
+              {user?.role === 'ADMIN' && (
+                <a
+                  href="/admin/"
+                  className="ep-nav-link"
+                  style={{
+                    color: tokens.colors.primary,
+                    backgroundColor: tokens.colors.primarySoft,
+                    fontWeight: 700,
+                  }}
+                >
+                  Quản lý User
+                </a>
+              )}
             </nav>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
             {user && (
-              <div style={{ textAlign: 'right' }}>
-                <div style={{ fontSize: tokens.typography.sizes.sm, fontWeight: tokens.typography.weights.semibold }}>
-                  {user.fullName || user.email}
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <div style={{ textAlign: 'right' }}>
+                  <div style={{ fontSize: '0.84rem', fontWeight: 700, color: tokens.colors.text, lineHeight: 1.2 }}>
+                    {user.fullName || user.email}
+                  </div>
+                  <div style={{ fontSize: '0.72rem', color: tokens.colors.muted }}>
+                    {user.role === 'ADMIN'
+                      ? 'Quản trị viên'
+                      : user.studentCode
+                        ? `MSV: ${user.studentCode}`
+                        : 'Sinh viên TLU'}
+                  </div>
                 </div>
-                {user.studentCode && (
-                  <Badge tone="info" style={{ fontSize: '0.7rem' }}>
-                    MSV: {user.studentCode}
-                  </Badge>
+                {user.role === 'ADMIN' && (
+                  <Badge tone="info">ADMIN</Badge>
                 )}
               </div>
             )}
@@ -124,6 +95,29 @@ export default function Layout({ children }) {
       <main className="tlu-container" style={{ flex: 1, width: '100%' }}>
         {children}
       </main>
+
+      <footer className="ep-footer">
+        <div
+          style={{
+            maxWidth: '1140px',
+            margin: '0 auto',
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            flexWrap: 'wrap',
+            gap: '12px',
+            fontSize: '0.84rem',
+          }}
+        >
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: '#FFFFFF', fontWeight: 700 }}>
+            <span className="ep-brand-mark" style={{ width: '28px', height: '28px', fontSize: '0.72rem' }}>B1</span>
+            <span>Ôn thi Chuẩn đầu ra Tiếng Anh B1 — Đại học Thủy Lợi (TLU)</span>
+          </div>
+          <div style={{ color: '#94A3B8' }}>
+            Bám sát đề cương Bộ môn Tiếng Anh ĐHCQ • Nghe – Đọc – Viết – Nói
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }

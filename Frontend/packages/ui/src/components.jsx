@@ -3,9 +3,17 @@ import { tokens } from './tokens.js';
 
 const BUTTON_VARIANTS = {
   primary: {
+    background: 'linear-gradient(135deg, #4F46E5, #6366F1)',
     backgroundColor: tokens.colors.primary,
     color: '#FFFFFF',
-    border: `1px solid ${tokens.colors.primary}`,
+    border: '1px solid transparent',
+    boxShadow: '0 3px 10px rgba(79, 70, 229, 0.25)',
+  },
+  emerald: {
+    backgroundColor: '#10B981',
+    color: '#FFFFFF',
+    border: '1px solid transparent',
+    boxShadow: '0 6px 18px rgba(16, 185, 129, 0.32)',
   },
   secondary: {
     backgroundColor: tokens.colors.surface,
@@ -25,26 +33,26 @@ const BUTTON_VARIANTS = {
 };
 
 const BUTTON_SIZES = {
-  sm: { padding: '6px 12px', fontSize: tokens.typography.sizes.xs },
-  md: { padding: '8px 16px', fontSize: tokens.typography.sizes.sm },
-  lg: { padding: '12px 20px', fontSize: tokens.typography.sizes.md },
+  sm: { padding: '7px 13px', fontSize: '0.8125rem', borderRadius: '8px' },
+  md: { padding: '9px 16px', fontSize: '0.875rem', borderRadius: '10px' },
+  lg: { padding: '12px 22px', fontSize: '0.9375rem', borderRadius: '12px' },
 };
 
 const TONE_STYLES = {
   neutral: {
     backgroundColor: tokens.colors.surfaceMuted,
-    color: tokens.colors.muted,
+    color: '#475569',
     borderColor: tokens.colors.border,
   },
   info: {
     backgroundColor: tokens.colors.primarySoft,
-    color: tokens.colors.primaryDark,
-    borderColor: '#BFDBFE',
+    color: tokens.colors.primary,
+    borderColor: '#C7D2FE',
   },
   success: {
     backgroundColor: tokens.colors.successSoft,
     color: tokens.colors.success,
-    borderColor: '#BBF7D0',
+    borderColor: '#A7F3D0',
   },
   warning: {
     backgroundColor: tokens.colors.warningSoft,

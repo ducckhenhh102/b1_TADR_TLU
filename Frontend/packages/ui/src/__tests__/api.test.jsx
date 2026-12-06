@@ -340,7 +340,7 @@ describe('@tlu-b1/ui UI primitives', () => {
   });
 
   it('renders tokens and core primitives (Button, Card, Badge, ProgressBar, Alert, Modal, Table)', () => {
-    expect(tokens.colors.primary).toBe('#0B5ED7');
+    expect(tokens.colors.primary).toBe('#4F46E5');
 
     const onClose = vi.fn();
     render(

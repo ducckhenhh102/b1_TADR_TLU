@@ -18,71 +18,71 @@ export default function AdminLayout({ children }) {
   }
 
   return (
-    <div className="admin-shell">
-      <aside className="admin-sidebar" aria-label="Điều hướng quản trị">
-        <div className="admin-sidebar__brand">
-          <div style={{ fontSize: '1.125rem', fontWeight: 700, color: '#FFFFFF' }}>
-            TLU B1 Admin
-          </div>
-          <div style={{ fontSize: '0.78rem', color: '#94A3B8', marginTop: '2px' }}>
-            Hệ thống Ôn thi Tiếng Anh B1
-          </div>
-        </div>
-
-        <nav className="admin-sidebar__nav">
-          {NAV_ITEMS.map((item) => (
-            <NavLink
-              key={item.to}
-              to={item.to}
-              end={item.end}
-              className={({ isActive }) =>
-                `admin-nav-link${isActive ? ' admin-nav-link--active' : ''}`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </nav>
-
-        <div
-          style={{
-            paddingTop: '16px',
-            borderTop: '1px solid rgba(255, 255, 255, 0.12)',
-            fontSize: '0.78rem',
-            color: '#94A3B8',
-          }}
-        >
-          <div>Đại học Thủy Lợi (TLU)</div>
-          <div>Cổng quản trị người dùng</div>
-        </div>
-      </aside>
-
-      <div className="admin-main">
-        <header className="admin-topbar">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-            <span style={{ fontWeight: 600, color: tokens.colors.text }}>
-              Bảng điều khiển Quản trị
-            </span>
-            <Badge tone="info">ADMIN</Badge>
-          </div>
-
-          <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-            {user && (
-              <div style={{ textAlign: 'right', lineHeight: 1.3 }}>
-                <div style={{ fontSize: '0.875rem', fontWeight: 600, color: tokens.colors.text }}>
-                  {user.fullName}
+    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+      <header className="ep-nav">
+        <div className="ep-nav-inner">
+          <div style={{ display: 'flex', alignItems: 'center', gap: '20px', flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+              <span className="ep-brand-mark">AD</span>
+              <div>
+                <div style={{ fontWeight: 800, fontSize: '0.96rem', color: tokens.colors.text, lineHeight: 1.15 }}>
+                  TLU B1 Admin
                 </div>
-                <div style={{ fontSize: '0.75rem', color: tokens.colors.muted }}>{user.email}</div>
+                <div style={{ fontSize: '0.72rem', color: tokens.colors.muted, fontWeight: 500 }}>
+                  Kiểm soát học viên &amp; trực tuyến
+                </div>
+              </div>
+            </div>
+
+            <nav aria-label="Điều hướng quản trị" className="ep-nav-links">
+              {NAV_ITEMS.map((item) => (
+                <NavLink
+                  key={item.to}
+                  to={item.to}
+                  end={item.end}
+                  className={({ isActive }) =>
+                    `admin-nav-link${isActive ? ' admin-nav-link--active' : ''}`
+                  }
+                >
+                  {item.label}
+                </NavLink>
+              ))}
+              <a
+                href="/"
+                className="admin-nav-link"
+                style={{
+                  color: tokens.colors.success,
+                  backgroundColor: tokens.colors.successSoft,
+                  fontWeight: 700,
+                }}
+              >
+                ← Về trang học tập
+              </a>
+            </nav>
+          </div>
+
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+            {user && (
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <div style={{ textAlign: 'right', lineHeight: 1.25 }}>
+                  <div style={{ fontSize: '0.84rem', fontWeight: 700, color: tokens.colors.text }}>
+                    {user.fullName}
+                  </div>
+                  <div style={{ fontSize: '0.72rem', color: tokens.colors.muted }}>{user.email}</div>
+                </div>
+                <Badge tone="info">ADMIN</Badge>
               </div>
             )}
             <Button variant="secondary" size="sm" onClick={handleLogout}>
               Đăng xuất
             </Button>
           </div>
-        </header>
+        </div>
+      </header>
 
-        <main className="admin-content">{children}</main>
-      </div>
+      <main className="admin-content" style={{ flex: 1 }}>
+        {children}
+      </main>
     </div>
   );
 }

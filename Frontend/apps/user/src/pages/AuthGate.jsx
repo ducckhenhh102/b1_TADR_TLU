@@ -67,55 +67,80 @@ export default function AuthGate() {
     <div
       style={{
         minHeight: '100vh',
-        background: `linear-gradient(135deg, ${tokens.colors.primarySoft} 0%, ${tokens.colors.bg} 55%, ${tokens.colors.accentSoft} 100%)`,
         display: 'flex',
-        alignItems: 'center',
+        flexDirection: 'column',
+        justifyContent: 'center',
         padding: '32px 20px',
       }}
     >
-      <div className="tlu-grid-2" style={{ maxWidth: '1060px', width: '100%', margin: '0 auto', alignItems: 'center' }}>
-        <section>
-          <Badge tone="info" style={{ marginBottom: '12px' }}>
-            Trường Đại học Thủy Lợi (TLU)
-          </Badge>
-          <h1
-            style={{
-              margin: '0 0 12px 0',
-              fontSize: '2rem',
-              lineHeight: 1.25,
-              color: tokens.colors.text,
-            }}
-          >
-            Hệ thống Ôn thi Chuẩn đầu ra Tiếng Anh B1
-          </h1>
-          <p style={{ margin: '0 0 20px 0', color: tokens.colors.muted, fontSize: '1rem' }}>
-            Lộ trình học tập 5 chặng bám sát Đề cương đánh giá chuẩn đầu ra tiếng Anh B1 hệ Đại học Chính quy của Đại học Thủy Lợi.
-          </p>
+      <div
+        className="tlu-grid-2"
+        style={{ maxWidth: '1120px', width: '100%', margin: '0 auto', alignItems: 'stretch', gap: '24px' }}
+      >
+        <section className="ep-hero" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+          <div>
+            <div className="ep-hero-pill">
+              ✨ Trường Đại học Thủy Lợi (TLU) • Chuẩn đầu ra ĐHCQ
+            </div>
+            <h1
+              style={{
+                margin: '0 0 14px 0',
+                fontSize: '2.05rem',
+                lineHeight: 1.22,
+                color: '#FFFFFF',
+              }}
+            >
+              Hệ thống Ôn thi Chuẩn đầu ra Tiếng Anh B1
+            </h1>
+            <p style={{ margin: '0 0 22px 0', color: '#CBD5E1', fontSize: '0.96rem', lineHeight: 1.65 }}>
+              Lộ trình học tập 5 chặng bám sát Đề cương đánh giá chuẩn đầu ra tiếng Anh B1 hệ Đại học Chính quy của Đại học Thủy Lợi.
+            </p>
 
-          <Card style={{ marginBottom: '16px' }}>
-            <h2 style={{ margin: '0 0 10px 0', fontSize: '1rem', color: tokens.colors.primaryDark }}>
-              Cấu trúc bài thi chuẩn đầu ra B1 TLU
-            </h2>
-            <ul style={{ margin: 0, paddingLeft: '20px', color: tokens.colors.text, fontSize: '0.9rem', display: 'grid', gap: '6px' }}>
-              <li><strong>Đọc &amp; Viết (60 phút):</strong> 4 phần Đọc hiểu, Viết lại câu (Part 1) &amp; Viết thư 80–100 từ (Part 2).</li>
-              <li><strong>Nghe hiểu (15 phút):</strong> 3 phần theo chuẩn Cambridge KET 5–7 (15 câu, nghe tối đa 2 lần).</li>
-              <li><strong>Nói (10 phút):</strong> 3 phần theo bộ 10 chủ đề chính thức của Khoa Ngoại ngữ TLU.</li>
-              <li><strong>Mục tiêu đạt chuẩn:</strong> Tổng điểm ≥ 60/100 (phần tự động ≥ 42/60 điểm).</li>
-            </ul>
-          </Card>
+            <div
+              style={{
+                background: 'rgba(255, 255, 255, 0.08)',
+                border: '1px solid rgba(255, 255, 255, 0.14)',
+                borderRadius: '16px',
+                padding: '18px 20px',
+                marginBottom: '20px',
+              }}
+            >
+              <h2 style={{ margin: '0 0 10px 0', fontSize: '0.96rem', color: '#FFFFFF' }}>
+                Cấu trúc bài thi chuẩn đầu ra B1 TLU
+              </h2>
+              <ul style={{ margin: 0, paddingLeft: '18px', color: '#E2E8F0', fontSize: '0.88rem', display: 'grid', gap: '7px' }}>
+                <li><strong>Đọc &amp; Viết (60 phút):</strong> 4 phần Đọc hiểu, Viết lại câu (Part 1) &amp; Viết thư 80–100 từ (Part 2).</li>
+                <li><strong>Nghe hiểu (15 phút):</strong> 3 phần theo chuẩn Cambridge KET 5–7 (15 câu, nghe tối đa 2 lần).</li>
+                <li><strong>Nói (10 phút):</strong> 3 phần theo bộ 10 chủ đề chính thức của Khoa Ngoại ngữ TLU.</li>
+                <li><strong>Mục tiêu đạt chuẩn:</strong> Tổng điểm ≥ 60/100 (phần tự động ≥ 42/60 điểm).</li>
+              </ul>
+            </div>
+          </div>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-            <Badge tone="neutral">Chặng 1: Ngữ pháp &amp; Từ vựng</Badge>
-            <Badge tone="neutral">Chặng 2: Đọc hiểu</Badge>
-            <Badge tone="neutral">Chặng 3: Nghe hiểu KET</Badge>
-            <Badge tone="neutral">Chặng 4: Viết &amp; Nói</Badge>
-            <Badge tone="info">Chặng 5: Thi thử 75 phút</Badge>
+            {['Chặng 1: Ngữ pháp & Từ vựng', 'Chặng 2: Đọc hiểu', 'Chặng 3: Nghe hiểu KET', 'Chặng 4: Viết & Nói', 'Chặng 5: Thi thử 75 phút'].map((label) => (
+              <span
+                key={label}
+                style={{
+                  background: 'rgba(255,255,255,0.1)',
+                  border: '1px solid rgba(255,255,255,0.16)',
+                  color: '#F1F5F9',
+                  padding: '4px 11px',
+                  borderRadius: '9999px',
+                  fontSize: '0.75rem',
+                  fontWeight: 600,
+                }}
+              >
+                {label}
+              </span>
+            ))}
           </div>
         </section>
 
         <Card
           title={tab === 'login' ? 'Đăng nhập hệ thống' : 'Đăng ký tài khoản sinh viên'}
           subtitle="Vui lòng đăng nhập để truy cập lộ trình ôn tập và lưu tiến độ học tập."
+          style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}
         >
           <div className="tlu-tab-bar" role="tablist">
             <button

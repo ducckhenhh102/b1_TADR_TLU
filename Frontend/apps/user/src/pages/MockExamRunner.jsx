@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { Alert, Badge, Button, Card, Modal, TimerDisplay, apiRequest, tokens } from '@tlu-b1/ui';
+import { Alert, Badge, Button, Card, Modal, ProgressBar, TimerDisplay, apiRequest, tokens } from '@tlu-b1/ui';
 
 const SECTION_STEPS = [
   { key: 'LISTENING', label: "1. Nghe (15')", pointsLabel: '20đ' },
@@ -505,186 +505,247 @@ export default function MockExamRunner() {
 
       {error && <Alert tone="danger">{error}</Alert>}
 
-      {/* Active Section Content */}
-      <div style={{ display: 'grid', gap: '18px' }}>
-        {(sectionData.parts || []).map((part) => {
-          const hasPassage = typeof part.passageContent === 'string' && part.passageContent.trim().length > 0;
-          const isSplitReading = attempt.currentSection === 'READING' && hasPassage;
+      {/* Active Section Content + Sticky Phiếu trả lời */}
+      {(() => {
+        const allQuestions = (sectionData.parts || []).flatMap((p) => p.questions || []);
+        const answeredCount = allQuestions.filter((q) => {
+          if (q.partType === 'WRITING_PART_2') return draftText.trim().length > 0;
+          return Boolean((answers[q.id] || '').trim());
+        }).length;
+        const answerPct = allQuestions.length > 0 ? Math.round((answeredCount / allQuestions.length) * 100) : 0;
 
-          const questionsBlock = (
-            <div style={{ display: 'grid', gap: '16px' }}>
-              {(part.questions || []).map((q) => {
-                if (q.partType === 'WRITING_PART_1') {
-                  return (
-                    <div
-                      key={q.id}
-                      style={{
-                        padding: '14px',
-                        border: `1px solid ${tokens.colors.border}`,
-                        borderRadius: tokens.radii.sm,
-                        backgroundColor: tokens.colors.bg,
-                      }}
-                    >
-                      <div
-                        style={{
-                          fontWeight: tokens.typography.weights.semibold,
-                          marginBottom: '8px',
-                          whiteSpace: 'pre-wrap',
-                        }}
-                      >
-                        Câu {q.order} ({q.points}đ): {q.prompt}
-                      </div>
-                      <label className="tlu-label" htmlFor={`input-${q.id}`}>
-                        Viết lại câu hoàn chỉnh:
-                      </label>
-                      <input
-                        id={`input-${q.id}`}
-                        type="text"
-                        className="tlu-input"
-                        value={answers[q.id] || ''}
-                        onChange={(e) => handleAnswerChange(q.id, e.target.value)}
-                        placeholder="Nhập câu trả lời của bạn..."
-                      />
-                    </div>
-                  );
-                }
+        return (
+          <div className="ep-exam-layout">
+            <div style={{ display: 'grid', gap: '18px' }}>
+              {(sectionData.parts || []).map((part) => {
+                const hasPassage = typeof part.passageContent === 'string' && part.passageContent.trim().length > 0;
+                const isSplitReading = attempt.currentSection === 'READING' && hasPassage;
 
-                if (q.partType === 'WRITING_PART_2') {
-                  return (
-                    <div key={q.id} style={{ display: 'grid', gap: '12px' }}>
-                      <div
-                        style={{
-                          padding: '14px',
-                          borderRadius: tokens.radii.sm,
-                          backgroundColor: tokens.colors.primarySoft,
-                          border: '1px solid #BFDBFE',
-                          whiteSpace: 'pre-wrap',
-                        }}
-                      >
-                        <div style={{ fontWeight: tokens.typography.weights.semibold, marginBottom: '6px' }}>
-                          Đề bài viết thư (20 điểm tự đối chiếu bài mẫu):
-                        </div>
-                        {q.prompt}
-                      </div>
+                const questionsBlock = (
+                  <div style={{ display: 'grid', gap: '16px' }}>
+                    {(part.questions || []).map((q) => {
+                      if (q.partType === 'WRITING_PART_1') {
+                        return (
+                          <div
+                            id={`mock-q-${q.id}`}
+                            key={q.id}
+                            style={{
+                              padding: '16px',
+                              border: `1px solid ${tokens.colors.border}`,
+                              borderRadius: '12px',
+                              backgroundColor: tokens.colors.bg,
+                            }}
+                          >
+                            <div
+                              style={{
+                                fontWeight: tokens.typography.weights.semibold,
+                                marginBottom: '8px',
+                                whiteSpace: 'pre-wrap',
+                              }}
+                            >
+                              Câu {q.order} ({q.points}đ): {q.prompt}
+                            </div>
+                            <label className="tlu-label" htmlFor={`input-${q.id}`}>
+                              Viết lại câu hoàn chỉnh:
+                            </label>
+                            <input
+                              id={`input-${q.id}`}
+                              type="text"
+                              className="tlu-input"
+                              value={answers[q.id] || ''}
+                              onChange={(e) => handleAnswerChange(q.id, e.target.value)}
+                              placeholder="Nhập câu trả lời của bạn..."
+                            />
+                          </div>
+                        );
+                      }
 
-                      <div
-                        style={{
-                          display: 'flex',
-                          justifyContent: 'space-between',
-                          alignItems: 'center',
-                          flexWrap: 'wrap',
-                          gap: '8px',
-                        }}
-                      >
-                        <label className="tlu-label" htmlFor="mock-writing-letter" style={{ marginBottom: 0 }}>
-                          Nội dung bức thư của bạn (mục tiêu 80–100 từ):
-                        </label>
-                        <Badge
-                          tone={letterWordTone}
-                          data-testid="mock-writing-word-count"
-                          data-tone={letterWordTone}
+                      if (q.partType === 'WRITING_PART_2') {
+                        return (
+                          <div id={`mock-q-${q.id}`} key={q.id} style={{ display: 'grid', gap: '12px' }}>
+                            <div
+                              style={{
+                                padding: '16px',
+                                borderRadius: '12px',
+                                backgroundColor: tokens.colors.primarySoft,
+                                border: '1px solid #C7D2FE',
+                                whiteSpace: 'pre-wrap',
+                              }}
+                            >
+                              <div style={{ fontWeight: tokens.typography.weights.semibold, marginBottom: '6px' }}>
+                                Đề bài viết thư (20 điểm tự đối chiếu bài mẫu):
+                              </div>
+                              {q.prompt}
+                            </div>
+
+                            <div
+                              style={{
+                                display: 'flex',
+                                justifyContent: 'space-between',
+                                alignItems: 'center',
+                                flexWrap: 'wrap',
+                                gap: '8px',
+                              }}
+                            >
+                              <label className="tlu-label" htmlFor="mock-writing-letter" style={{ marginBottom: 0 }}>
+                                Nội dung bức thư của bạn (mục tiêu 80–100 từ):
+                              </label>
+                              <Badge
+                                tone={letterWordTone}
+                                data-testid="mock-writing-word-count"
+                                data-tone={letterWordTone}
+                              >
+                                {letterWordCount} từ {letterWordTone === 'success' ? '(Đạt chuẩn 80–100 từ)' : '(Mục tiêu 80–100 từ)'}
+                              </Badge>
+                            </div>
+
+                            <textarea
+                              id="mock-writing-letter"
+                              aria-label="Nội dung bức thư"
+                              className="tlu-textarea"
+                              value={draftText}
+                              onChange={(e) => setDraftText(e.target.value)}
+                              placeholder="Hi ...,&#10;Thanks for your letter..."
+                            />
+                          </div>
+                        );
+                      }
+
+                      return (
+                        <div
+                          id={`mock-q-${q.id}`}
+                          key={q.id}
+                          style={{
+                            padding: '16px',
+                            border: `1px solid ${tokens.colors.border}`,
+                            borderRadius: '12px',
+                            backgroundColor: tokens.colors.surface,
+                          }}
                         >
-                          {letterWordCount} từ {letterWordTone === 'success' ? '(Đạt chuẩn 80–100 từ)' : '(Mục tiêu 80–100 từ)'}
-                        </Badge>
-                      </div>
+                          <div
+                            style={{
+                              fontWeight: tokens.typography.weights.semibold,
+                              marginBottom: '10px',
+                              whiteSpace: 'pre-wrap',
+                            }}
+                          >
+                            {q.prompt}{' '}
+                            <span style={{ fontSize: tokens.typography.sizes.xs, color: tokens.colors.muted }}>
+                              ({q.points}đ)
+                            </span>
+                          </div>
 
-                      <textarea
-                        id="mock-writing-letter"
-                        aria-label="Nội dung bức thư"
-                        className="tlu-textarea"
-                        value={draftText}
-                        onChange={(e) => setDraftText(e.target.value)}
-                        placeholder="Hi ...,&#10;Thanks for your letter..."
-                      />
-                    </div>
-                  );
-                }
+                          {q.mediaUrl && (
+                            <div style={{ marginBottom: '12px' }}>
+                              <img
+                                src={q.mediaUrl}
+                                alt={`Minh họa câu ${q.order}`}
+                                style={{
+                                  maxWidth: '100%',
+                                  maxHeight: '260px',
+                                  borderRadius: tokens.radii.sm,
+                                  border: `1px solid ${tokens.colors.border}`,
+                                }}
+                              />
+                            </div>
+                          )}
+
+                          <QuestionOptions
+                            question={q}
+                            selectedValue={answers[q.id] || ''}
+                            onSelect={handleAnswerChange}
+                          />
+                        </div>
+                      );
+                    })}
+                  </div>
+                );
 
                 return (
-                  <div
-                    key={q.id}
-                    style={{
-                      padding: '14px',
-                      border: `1px solid ${tokens.colors.border}`,
-                      borderRadius: tokens.radii.sm,
-                      backgroundColor: tokens.colors.surface,
-                    }}
-                  >
-                    <div
-                      style={{
-                        fontWeight: tokens.typography.weights.semibold,
-                        marginBottom: '10px',
-                        whiteSpace: 'pre-wrap',
-                      }}
-                    >
-                      {q.prompt}{' '}
-                      <span style={{ fontSize: tokens.typography.sizes.xs, color: tokens.colors.muted }}>
-                        ({q.points}đ)
-                      </span>
-                    </div>
-
-                    {q.mediaUrl && (
-                      <div style={{ marginBottom: '12px' }}>
-                        <img
-                          src={q.mediaUrl}
-                          alt={`Minh họa câu ${q.order}`}
-                          style={{
-                            maxWidth: '100%',
-                            maxHeight: '260px',
-                            borderRadius: tokens.radii.sm,
-                            border: `1px solid ${tokens.colors.border}`,
-                          }}
-                        />
-                      </div>
+                  <Card key={`${sectionData.key}-part-${part.partNumber}`} title={part.title} subtitle={part.instructions}>
+                    {attempt.currentSection === 'LISTENING' && part.audioUrl && (
+                      <StrictExamAudioPlayer attemptId={attempt.id} part={part} />
                     )}
 
-                    <QuestionOptions
-                      question={q}
-                      selectedValue={answers[q.id] || ''}
-                      onSelect={handleAnswerChange}
-                    />
-                  </div>
+                    {isSplitReading ? (
+                      <div className="tlu-split-reading">
+                        <div
+                          style={{
+                            position: 'sticky',
+                            top: '210px',
+                            padding: '16px',
+                            borderRadius: '12px',
+                            backgroundColor: tokens.colors.bg,
+                            border: `1px solid ${tokens.colors.border}`,
+                            maxHeight: '70vh',
+                            overflowY: 'auto',
+                          }}
+                        >
+                          {part.passageTitle && (
+                            <h4 style={{ marginTop: 0, marginBottom: '10px' }}>{part.passageTitle}</h4>
+                          )}
+                          <div style={{ whiteSpace: 'pre-wrap', lineHeight: 1.7, fontSize: tokens.typography.sizes.sm }}>
+                            {part.passageContent}
+                          </div>
+                        </div>
+                        {questionsBlock}
+                      </div>
+                    ) : (
+                      questionsBlock
+                    )}
+                  </Card>
                 );
               })}
             </div>
-          );
 
-          return (
-            <Card key={`${sectionData.key}-part-${part.partNumber}`} title={part.title} subtitle={part.instructions}>
-              {attempt.currentSection === 'LISTENING' && part.audioUrl && (
-                <StrictExamAudioPlayer attemptId={attempt.id} part={part} />
-              )}
-
-              {isSplitReading ? (
-                <div className="tlu-split-reading">
-                  <div
-                    style={{
-                      position: 'sticky',
-                      top: '210px',
-                      padding: '16px',
-                      borderRadius: tokens.radii.sm,
-                      backgroundColor: tokens.colors.bg,
-                      border: `1px solid ${tokens.colors.border}`,
-                      maxHeight: '70vh',
-                      overflowY: 'auto',
-                    }}
-                  >
-                    {part.passageTitle && (
-                      <h4 style={{ marginTop: 0, marginBottom: '10px' }}>{part.passageTitle}</h4>
-                    )}
-                    <div style={{ whiteSpace: 'pre-wrap', lineHeight: 1.7, fontSize: tokens.typography.sizes.sm }}>
-                      {part.passageContent}
-                    </div>
-                  </div>
-                  {questionsBlock}
+            <aside className="ep-exam-sidebar" aria-label="Phiếu trả lời">
+              <Card>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
+                  <strong style={{ fontSize: '0.95rem' }}>Phiếu trả lời</strong>
+                  <span style={{ fontSize: '0.8rem', color: tokens.colors.muted, fontWeight: 600 }}>
+                    {answeredCount}/{allQuestions.length} câu
+                  </span>
                 </div>
-              ) : (
-                questionsBlock
-              )}
-            </Card>
-          );
-        })}
-      </div>
+                <ProgressBar value={answerPct} tone={answerPct === 100 ? 'success' : 'info'} />
+
+                <div className="ep-qgrid">
+                  {allQuestions.map((q, idx) => {
+                    const isAnswered =
+                      q.partType === 'WRITING_PART_2'
+                        ? draftText.trim().length > 0
+                        : Boolean((answers[q.id] || '').trim());
+                    return (
+                      <button
+                        key={q.id}
+                        type="button"
+                        className={`ep-qbtn${isAnswered ? ' ep-qbtn--answered' : ''}`}
+                        onClick={() => {
+                          document.getElementById(`mock-q-${q.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }}
+                      >
+                        {q.order ?? idx + 1}
+                      </button>
+                    );
+                  })}
+                </div>
+
+                <div style={{ fontSize: '0.75rem', color: tokens.colors.muted, marginBottom: '12px' }}>
+                  🟢 Đã trả lời · Bấm số câu để nhảy nhanh
+                </div>
+
+                <Button
+                  variant="primary"
+                  style={{ width: '100%' }}
+                  loading={submitting}
+                  onClick={() => setConfirmModalOpen(true)}
+                >
+                  {isWriting ? 'Nộp bài thi →' : 'Chuyển phần tiếp theo →'}
+                </Button>
+              </Card>
+            </aside>
+          </div>
+        );
+      })()}
 
       {/* Forward-only Action Bar */}
       <Card>
