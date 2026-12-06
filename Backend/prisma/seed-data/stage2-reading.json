@@ -1,0 +1,1503 @@
+{
+  "stage": {
+    "order": 2,
+    "slug": "reading",
+    "title": "Chặng 2: Đọc hiểu B1 (4 Phần)",
+    "description": "Luyện tập chuyên sâu 4 phần bài thi Đọc hiểu B1 Đại học Thủy Lợi: Ngữ pháp & Từ vựng (Part 1), 50 Biển báo & Thông báo (Part 2), Đọc hiểu đoạn văn 200–250 từ (Part 3) và Đọc điền từ Cloze 10 chỗ trống (Part 4).",
+    "passThreshold": 70
+  },
+  "lessons": [
+    {
+      "slug": "stage2-part1-vocab-grammar",
+      "order": 1,
+      "type": "READING",
+      "title": "Reading Part 1: Trắc nghiệm Ngữ pháp & Từ vựng đề mẫu & đề thi thật (20 câu)",
+      "metadataJson": {
+        "source": "B1_Reading Sample Test.pdf Part 1 & Real TLU B1 Exam Photo 1"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "READING_PART_1",
+          "prompt": "She ______ quietly in her room when suddenly the lights ______ out.",
+          "optionsJson": [
+            "A. read/went",
+            "B. read/were going",
+            "C. was reading/went",
+            "D. was reading/were going"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Hành động đang diễn ra (was reading - QKTD) bị hành động khác chen ngang (went out - QKĐ).",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "READING_PART_1",
+          "prompt": "\"I haven't got enough money to pay for my ticket.\" – \"It's OK. I ______ you some.\"",
+          "optionsJson": [
+            "A. will lend",
+            "B. lend",
+            "C. am going to lend",
+            "D. am lending"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Quyết định tức thì / lời đề nghị giúp đỡ ngay lúc nói -> 'will lend'.",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "READING_PART_1",
+          "prompt": "My dad always throws away my ______ T-shirts without asking me first.",
+          "optionsJson": [
+            "A. old dirty cotton",
+            "B. dirty cotton old",
+            "C. cotton old dirty",
+            "D. dirty old cotton"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Trật tự tính từ OSASCOMP: dirty (Opinion) -> old (Age) -> cotton (Material).",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "READING_PART_1",
+          "prompt": "Don't worry if you ______ – you'll do better next time.",
+          "optionsJson": [
+            "A. attend classes",
+            "B. go on school trips",
+            "C. pass the exams",
+            "D. get a bad grade"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đừng lo lắng nếu bị điểm kém — lần sau sẽ làm tốt hơn ('get a bad grade').",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "READING_PART_1",
+          "prompt": "I don't mind being ______ if I feel the other team deserves to win.",
+          "optionsJson": [
+            "A. defeated",
+            "B. scored",
+            "C. failed",
+            "D. won"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cấu trúc bị động 'being + V3/ed': bị đánh bại ('being defeated').",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "READING_PART_1",
+          "prompt": "Customers are asked to try on clothes in the ______ in a store.",
+          "optionsJson": [
+            "A. changing room",
+            "B. café",
+            "C. market",
+            "D. department store"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Thử quần áo trong phòng thử đồ -> 'changing room'.",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "READING_PART_1",
+          "prompt": "Jenna's holiday home is ______, so it's easy to get to the beach.",
+          "optionsJson": [
+            "A. in the city",
+            "B. in the countryside",
+            "C. in the mountains",
+            "D. on the coast"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Dễ dàng ra bãi biển -> nằm ven biển ('on the coast').",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "READING_PART_1",
+          "prompt": "I still can't ______ up my mind which T-shirt to buy – blue or green?",
+          "optionsJson": [
+            "A. have",
+            "B. do",
+            "C. make",
+            "D. go"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cụm cố định: 'make up one's mind' (đưa ra quyết định).",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "READING_PART_1",
+          "prompt": "The number of people watching TV is going ______ because people are spending more time online.",
+          "optionsJson": [
+            "A. on",
+            "B. down",
+            "C. up",
+            "D. for"
+          ],
+          "correctAnswer": "B",
+          "explanation": "'go down' = giảm xuống (do mọi người xem online nhiều hơn).",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "READING_PART_1",
+          "prompt": "Don't forget to collect your ______ when you get off a plane.",
+          "optionsJson": [
+            "A. boarding card",
+            "B. luggage",
+            "C. station",
+            "D. security"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Xuống máy bay nhớ lấy hành lý -> 'luggage'.",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "READING_PART_1",
+          "prompt": "I don't expect George ______ to the party.",
+          "optionsJson": [
+            "A. will come",
+            "B. are coming",
+            "C. going to come",
+            "D. come"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Dự đoán sau 'expect' -> dùng 'will + V' (will come).",
+          "points": 1
+        },
+        {
+          "order": 12,
+          "partType": "READING_PART_1",
+          "prompt": "She is wearing a/an ______ wedding ring.",
+          "optionsJson": [
+            "A. diamond expensive big",
+            "B. big expensive diamond",
+            "C. expensive big diamond",
+            "D. diamond big expensive"
+          ],
+          "correctAnswer": "C",
+          "explanation": "OSASCOMP: expensive (Opinion) -> big (Size) -> diamond (Material).",
+          "points": 1
+        },
+        {
+          "order": 13,
+          "partType": "READING_PART_1",
+          "prompt": "You may feel nervous if you ______ for the first time.",
+          "optionsJson": [
+            "A. eat packed lunch",
+            "B. perform on stage",
+            "C. work hard",
+            "D. pass the exam"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Biểu diễn trên sân khấu lần đầu -> 'perform on stage'.",
+          "points": 1
+        },
+        {
+          "order": 14,
+          "partType": "READING_PART_1",
+          "prompt": "He ______ in having a career in sports.",
+          "optionsJson": [
+            "A. won",
+            "B. beat",
+            "C. achieved",
+            "D. succeeded"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Cấu trúc 'succeed in + V-ing' (thành công trong việc gì).",
+          "points": 1
+        },
+        {
+          "order": 15,
+          "partType": "READING_PART_1",
+          "prompt": "Sarah loves ______, so she bought a bracelet to match the necklace she's got.",
+          "optionsJson": [
+            "A. earrings",
+            "B. rings",
+            "C. jewellery",
+            "D. belt"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Vòng tay và vòng cổ là đồ trang sức -> 'jewellery'.",
+          "points": 1
+        },
+        {
+          "order": 16,
+          "partType": "READING_PART_1",
+          "prompt": "The museum in the town is so ______ that it's impossible to see everything in one day.",
+          "optionsJson": [
+            "A. huge",
+            "B. small",
+            "C. cosy",
+            "D. unfit"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Quá rộng lớn không thể xem hết trong một ngày -> 'huge'.",
+          "points": 1
+        },
+        {
+          "order": 17,
+          "partType": "READING_PART_1",
+          "prompt": "Passengers have to wait on the ______ for the train to come.",
+          "optionsJson": [
+            "A. harbour",
+            "B. platform",
+            "C. airport",
+            "D. raw"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đợi tàu hỏa trên sân ga -> 'platform'.",
+          "points": 1
+        },
+        {
+          "order": 18,
+          "partType": "READING_PART_1",
+          "prompt": "We'll get in trouble if we don't ______ the homework on time.",
+          "optionsJson": [
+            "A. get in",
+            "B. stay in",
+            "C. hand in",
+            "D. believe in"
+          ],
+          "correctAnswer": "C",
+          "explanation": "'hand in' = nộp bài tập đúng hạn.",
+          "points": 1
+        },
+        {
+          "order": 19,
+          "partType": "READING_PART_1",
+          "prompt": "Cinema is one of the best forms of ______.",
+          "optionsJson": [
+            "A. entertainment",
+            "B. entertaining",
+            "C. entertain",
+            "D. entertainer"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Sau giới từ 'of' cần danh từ chỉ sự giải trí -> 'entertainment'.",
+          "points": 1
+        },
+        {
+          "order": 20,
+          "partType": "READING_PART_1",
+          "prompt": "Sophie's mobile phone was broken so she couldn't ______ her phone call.",
+          "optionsJson": [
+            "A. do",
+            "B. have",
+            "C. make",
+            "D. go"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cụm cố định: 'make a phone call' (gọi điện thoại).",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage2-part2-set1",
+      "order": 2,
+      "type": "READING",
+      "title": "Reading Part 2 – Bộ 1: Biển báo & Tin nhắn (Câu 1–10)",
+      "metadataJson": {
+        "source": "B1-READING_Part 1 PRACTICE EXERCISES_Gửi SV.pdf"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "READING_PART_2",
+          "prompt": "[7.1.1] SIGN:\nRoad repairs starting here on 1st September for four weeks – expect delays.",
+          "optionsJson": [
+            "A. This part of the road will open again on 1st September.",
+            "B. Your journey may take longer on this road in September.",
+            "C. We are expecting more traffic on this road in September."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Sửa đường từ 1/9 trong 4 tuần và 'expect delays' (có thể chậm trễ) -> hành trình của bạn có thể mất nhiều thời gian hơn trong tháng 9.",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "READING_PART_2",
+          "prompt": "[7.1.2] NOTICE:\nWelcome to Hotel Maroc\nDear Guest,\nOur holiday advisor is available in the lounge every day 8–10 am for booking guided tours, museum/garden tickets, camel rides.\nEnjoy your stay!",
+          "optionsJson": [
+            "A. People staying at Hotel Maroc can arrange activities through the hotel.",
+            "B. Hotel Maroc's holiday advisor accompanies guests on tours.",
+            "C. Daily sightseeing trips start from the Hotel Maroc."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Nhân viên tư vấn ở sảnh giúp khách đặt tour, vé bảo tàng, cưỡi lạc đà -> khách lưu trú có thể sắp xếp các hoạt động thông qua khách sạn.",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "READING_PART_2",
+          "prompt": "[7.1.3] ONLINE BOOKING FORM:\nName... Address... No. of tickets...\nTickets booked within seven days of a performance are kept for collection.",
+          "optionsJson": [
+            "A. Tickets will be sent to you within seven days of booking.",
+            "B. When booking, advise staff if your tickets are to be kept for collection.",
+            "C. We don't post tickets booked one week or less before the performance."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Vé đặt trong vòng 7 ngày trước buổi diễn được giữ lại để khách đến lấy ('kept for collection'), tức là không gửi qua bưu điện.",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "READING_PART_2",
+          "prompt": "[7.1.4] NEW MESSAGE (From Paul):\nThe team is the same as last week – I've already checked everyone can play. Anyone needing a lift to Fyfield can phone me.",
+          "optionsJson": [
+            "A. Players who have a problem getting to the Fyfield match should contact Paul.",
+            "B. Anyone who wants to play in the Fyfield game needs to speak to Paul.",
+            "C. Team members who are not available for the Fyfield match must phone Paul."
+          ],
+          "correctAnswer": "A",
+          "explanation": "'Anyone needing a lift to Fyfield can phone me' -> cầu thủ nào gặp khó khăn trong việc di chuyển đến trận đấu nên gọi cho Paul.",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "READING_PART_2",
+          "prompt": "[7.1.5] BANK NOTICE:\nIMPROVED SERVICE:\nFrom next month this bank will remain open until 2 pm on Saturdays.",
+          "optionsJson": [
+            "A. After next month the bank will be open all weekend.",
+            "B. The bank closes at 2 pm on weekdays.",
+            "C. The bank will have longer opening hours in future."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Dịch vụ cải thiện: từ tháng sau ngân hàng mở cửa đến 2 giờ chiều thứ Bảy -> ngân hàng sẽ có giờ mở cửa dài hơn trong tương lai.",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "READING_PART_2",
+          "prompt": "[7.2.1] NOTE:\nMum,\nThe tennis team's meeting tonight, so I'm taking my tennis clothes for the photo – can't wait to see myself in it.\nDaniel",
+          "optionsJson": [
+            "A. Daniel is having his photo taken with the tennis team tonight.",
+            "B. Daniel needs his tennis clothes to play in a match tonight.",
+            "C. Daniel is taking a photo of the rest of the tennis team tonight."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Daniel mang đồ tennis để chụp ảnh cùng đội ('see myself in it') -> tối nay Daniel sẽ chụp ảnh cùng đội tennis.",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "READING_PART_2",
+          "prompt": "[7.2.2] SIGN:\nCasali Restaurant\nWe are open downstairs while improvements are made to this area.",
+          "optionsJson": [
+            "A. Please come downstairs and try our recently improved restaurant.",
+            "B. The restaurant will reopen when the improvements are finished.",
+            "C. You can only eat in one part of the restaurant at the moment."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Nhà hàng vẫn mở cửa tầng dưới trong khi khu vực này đang được sửa chữa -> hiện tại khách chỉ có thể ăn ở một khu vực của nhà hàng.",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "READING_PART_2",
+          "prompt": "[7.2.3] NOTE:\nAnn-Marie,\nEmma called. She's got a free ticket for this evening's concert as her boyfriend's busy. I've already got one, but if you want to go, call her before 7 pm.\nJoe",
+          "optionsJson": [
+            "A. Joe and Emma should decide whether they want the spare ticket.",
+            "B. If Ann-Marie is free, she could go to the same concert as Joe tonight.",
+            "C. Ann-Marie phoned to offer Emma her ticket to a concert."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Joe đã có vé rồi, còn Emma dư 1 vé miễn phí -> nếu Ann-Marie rảnh, cô ấy có thể đi cùng buổi hòa nhạc với Joe tối nay.",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "READING_PART_2",
+          "prompt": "[7.2.4] ADVERTISEMENT:\nROOM TO RENT – UNEXPECTEDLY AVAILABLE\nso only £250 per month including fuel bills.\nTel: Erik on 663159",
+          "optionsJson": [
+            "A. People renting this room should expect to pay extra for gas and electricity.",
+            "B. The rent for this room is reduced to £250 plus bills.",
+            "C. This room is cheap to rent as it was not expected to be empty."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Phòng bất ngờ trống ('unexpectedly available') nên giá thuê chỉ £250 đã bao gồm hóa đơn điện nước -> giá rẻ vì không dự tính phòng sẽ trống.",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "READING_PART_2",
+          "prompt": "[7.2.5] EMAIL:\nFrom: Maria Gomez | To: Sarah Smith\nPlease forgive the delay in writing – I've been so busy! I miss your English classes now I'm back in Spain, but at least I can understand everything here!",
+          "optionsJson": [
+            "A. In this email, Maria wants to explain why she hasn't contacted Sarah Smith before.",
+            "B. In this email, Maria wants to tell Sarah Smith how much her English has improved.",
+            "C. In this email, Maria wants to thank Sarah Smith for her English classes in Spain."
+          ],
+          "correctAnswer": "A",
+          "explanation": "'Please forgive the delay in writing – I've been so busy!' -> Maria giải thích lý do cô chưa liên lạc sớm hơn.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage2-part2-set2",
+      "order": 3,
+      "type": "READING",
+      "title": "Reading Part 2 – Bộ 2: Biển báo & Tin nhắn (Câu 11–20)",
+      "metadataJson": {
+        "source": "B1-READING_Part 1 PRACTICE EXERCISES_Gửi SV.pdf"
+      },
+      "questions": [
+        {
+          "order": 11,
+          "partType": "READING_PART_2",
+          "prompt": "[7.3.1] SIGN:\nTHIS DESK IS ONLY FOR THE COLLECTION OF THEATRE TICKETS BOOKED IN ADVANCE",
+          "optionsJson": [
+            "A. You can buy a ticket at this desk to go straight into the theatre.",
+            "B. You can book theatre tickets in advance at the collection desk.",
+            "C. You can pick up theatre tickets here that you have already booked."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'collection of theatre tickets booked in advance' = chỉ dùng để nhận ('pick up') vé đã đặt trước.",
+          "points": 1
+        },
+        {
+          "order": 12,
+          "partType": "READING_PART_2",
+          "prompt": "[7.3.2] NOTE:\nBob,\nI tried to make you a dentist's appointment for Friday but he can only do 10 am on Monday. If this is OK, ring them before 5 pm today.\nJill",
+          "optionsJson": [
+            "A. Bob needs to make a dentist's appointment for Jill.",
+            "B. Bob needs to phone the dentist about an appointment.",
+            "C. Bob needs to tell Jill when he can go to the dentist."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'If this is OK, ring them before 5 pm today' -> Bob cần gọi điện cho phòng khám nha sĩ để xác nhận lịch hẹn.",
+          "points": 1
+        },
+        {
+          "order": 13,
+          "partType": "READING_PART_2",
+          "prompt": "[7.3.3] SIGN:\nIF YOUR SHOES ARE DIRTY, PLEASE REMOVE THEM BEFORE ENTERING THIS CHANGING ROOM",
+          "optionsJson": [
+            "A. You can keep your shoes on in the changing room unless they are dirty.",
+            "B. Clean your shoes at the entrance to the changing room before you come in.",
+            "C. All shoes must be taken off and left at the changing room entrance."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Chỉ yêu cầu tháo giày nếu giày bị bẩn -> bạn vẫn có thể đi giày vào phòng thay đồ trừ khi chúng bị bẩn ('unless they are dirty').",
+          "points": 1
+        },
+        {
+          "order": 14,
+          "partType": "READING_PART_2",
+          "prompt": "[7.3.4] MESSAGE:\nTony,\nMaria's sorry but she's going to be late this evening. The train is delayed again! Don't forget you're meeting her at the station. She should be there at 7.15.\nAnita",
+          "optionsJson": [
+            "A. Anita is explaining that she will be late.",
+            "B. Anita is apologizing for missing the meeting.",
+            "C. Anita is reminding somebody of an arrangement."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'Don't forget you're meeting her at the station' -> Anita đang nhắc nhở Tony về cuộc hẹn đã sắp xếp.",
+          "points": 1
+        },
+        {
+          "order": 15,
+          "partType": "READING_PART_2",
+          "prompt": "[7.3.5] NOTICE:\nINTERNATIONAL STUDENTS' CLUB\nNext Saturday's coach trip is cancelled because of lack of interest.",
+          "optionsJson": [
+            "A. To avoid us cancelling another Saturday trip, tell us what your interests are.",
+            "B. Saturday's coach trip is cancelled because there are transport problems.",
+            "C. We are cancelling the trip on Saturday as numbers are too low."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'lack of interest' (ít người quan tâm/đăng ký) đồng nghĩa với 'numbers are too low' (số lượng tham gia quá ít).",
+          "points": 1
+        },
+        {
+          "order": 16,
+          "partType": "READING_PART_2",
+          "prompt": "[7.4.1] NOTICE:\n*End of Term Party*\nDecember 15th 7–10 pm\nSign below if you can come!\nWe also need people to help organize the event – call Sophie (678853).",
+          "optionsJson": [
+            "A. You need to phone Sophie if you want to come to this event.",
+            "B. Anyone wanting to take part in running this event should sign the notice.",
+            "C. People who can attend this event should put their names on the notice."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'Sign below if you can come!' -> những người có thể tham dự hãy ghi/ký tên mình lên thông báo.",
+          "points": 1
+        },
+        {
+          "order": 17,
+          "partType": "READING_PART_2",
+          "prompt": "[7.4.2] EMAIL:\nFrom: Hintonexhibitions@TCK.co.uk | Subject: Guitar Show\nThe Guitar Show returns to Hinton Exhibition Centre on 6 March. Many new guitars will be on display. The show is open to schools and the general public.",
+          "optionsJson": [
+            "A. The main purpose of this email is to invite people to display goods at an exhibition.",
+            "B. The main purpose of this email is to explain booking details for a show.",
+            "C. The main purpose of this email is to provide information about an event."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Email thông báo thời gian, địa điểm, nội dung và đối tượng tham gia sự kiện Guitar Show -> cung cấp thông tin về một sự kiện.",
+          "points": 1
+        },
+        {
+          "order": 18,
+          "partType": "READING_PART_2",
+          "prompt": "[7.4.3] NOTE:\nHi Abdul,\nI won't be in college as I'm not well. Please call round on your way in to pick up my homework – it's due in today.\nThanks, Aziz",
+          "optionsJson": [
+            "A. Aziz wants Abdul to take his homework to college for him.",
+            "B. Aziz wants Abdul to call their college to say that he is not well.",
+            "C. Aziz wants Abdul to pick up any new homework given out at college today."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Aziz bị ốm không đi học được, nhờ Abdul ghé lấy bài tập về nhà (hạn nộp hôm nay) để mang đến trường nộp giúp.",
+          "points": 1
+        },
+        {
+          "order": 19,
+          "partType": "READING_PART_2",
+          "prompt": "[7.4.4] LABEL:\nSOUP\nOnce opened, remove any unused soup from the tin and place in the refrigerator.",
+          "optionsJson": [
+            "A. This label gives advice on how to store the product.",
+            "B. This label gives advice on how to use the product.",
+            "C. This label gives advice on how to open the product."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Hướng dẫn lấy súp thừa ra khỏi hộp và đặt vào tủ lạnh sau khi mở -> hướng dẫn cách bảo quản sản phẩm ('how to store the product').",
+          "points": 1
+        },
+        {
+          "order": 20,
+          "partType": "READING_PART_2",
+          "prompt": "[7.4.5] ADVERTISEMENT:\nWanted: Kitchen Assistants\nEvenings or weekends | Free meals | Full training provided\nApply inside",
+          "optionsJson": [
+            "A. Only people who are trained in kitchen work should apply for these part-time jobs.",
+            "B. There are part-time opportunities for people without experience of working in a kitchen.",
+            "C. We offer cheap meals to people who work part-time in our kitchen."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'Evenings or weekends' (bán thời gian) và 'Full training provided' (được đào tạo đầy đủ) -> có cơ hội việc làm bán thời gian cho người chưa có kinh nghiệm.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage2-part2-set3",
+      "order": 4,
+      "type": "READING",
+      "title": "Reading Part 2 – Bộ 3: Biển báo & Tin nhắn (Câu 21–30)",
+      "metadataJson": {
+        "source": "B1-READING_Part 1 PRACTICE EXERCISES_Gửi SV.pdf"
+      },
+      "questions": [
+        {
+          "order": 21,
+          "partType": "READING_PART_2",
+          "prompt": "[8.1.1] MESSAGE (To Sally):\nHere are the details you requested. We have reserved your holiday booking until 9 pm tonight, but will require £100 to complete it.",
+          "optionsJson": [
+            "A. If Sally wants to go on the holiday she must send the details that were requested.",
+            "B. If Sally wants to go on the holiday she must contact the travel agency for further information.",
+            "C. If Sally wants to go on the holiday she must pay a deposit this evening."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Giữ chỗ đến 9 giờ tối nay và cần £100 để hoàn tất đặt chỗ -> Sally phải đóng tiền đặt cọc tối nay.",
+          "points": 1
+        },
+        {
+          "order": 22,
+          "partType": "READING_PART_2",
+          "prompt": "[8.1.2] NOTE:\nPeter,\nThe garage called. Your car is ready for collection. The key will be in their office until 5.30. Otherwise bring your spare key and get the other one another time.",
+          "optionsJson": [
+            "A. Even if the garage is closed Peter can pick up his car.",
+            "B. Peter should reach the garage before 5.30 in order to collect his car.",
+            "C. Peter cannot get his car until he collects the key."
+          ],
+          "correctAnswer": "A",
+          "explanation": "'Otherwise bring your spare key' -> ngay cả khi văn phòng garage đóng cửa sau 5:30, Peter vẫn có thể mang chìa khóa dự phòng tới lấy xe.",
+          "points": 1
+        },
+        {
+          "order": 23,
+          "partType": "READING_PART_2",
+          "prompt": "[8.1.3] SIGN:\nKeep your bus ticket. Transport officers may request to see it at any time.",
+          "optionsJson": [
+            "A. If you lose your bus ticket, you should inform a transport officer.",
+            "B. There could be ticket checks during your bus journey.",
+            "C. Passengers without a ticket may request one from a transport officer."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Nhân viên giao thông có thể yêu cầu kiểm tra vé bất cứ lúc nào -> có thể có kiểm tra vé trong chuyến đi xe buýt.",
+          "points": 1
+        },
+        {
+          "order": 24,
+          "partType": "READING_PART_2",
+          "prompt": "[8.1.4] NOTE:\nPaula,\nCan you give Lewis a ring at his home? I warned him you'd be back late but he said that didn't matter. I'm going out. See you tomorrow.\nJen",
+          "optionsJson": [
+            "A. Jen says that Lewis didn't know that Paula was away until tomorrow.",
+            "B. Jen says that Lewis doesn't mind what time Paula calls him at home.",
+            "C. Jen says that Lewis won't call Paula until late this evening."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'I warned him you'd be back late but he said that didn't matter' -> Lewis không ngại việc Paula gọi điện muộn.",
+          "points": 1
+        },
+        {
+          "order": 25,
+          "partType": "READING_PART_2",
+          "prompt": "[8.1.5] NOTICE:\nHunter Museum closed\nRe-opens 15 September\nEntry free | Guided tours only | Book early",
+          "optionsJson": [
+            "A. From 15 September museum visitors will have to join a group.",
+            "B. From 15 September museum visitors will be free to go round alone.",
+            "C. From 15 September museum visitors will have to pay for a tour guide."
+          ],
+          "correctAnswer": "A",
+          "explanation": "'Guided tours only' (chỉ có tour có hướng dẫn viên) -> khách tham quan sẽ phải đi theo đoàn/nhóm.",
+          "points": 1
+        },
+        {
+          "order": 26,
+          "partType": "READING_PART_2",
+          "prompt": "[8.2.1] NOTE:\nTed,\nOn your way home from work tonight, can you pick up some vegetables? I promised I'd make Kate some soup but haven't had time to go shopping.\nThanks! Liz",
+          "optionsJson": [
+            "A. Liz plans to go shopping with Kate tonight.",
+            "B. Liz needs Ted to buy some ingredients for her.",
+            "C. Liz wants some advice on how to make vegetable soup."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Liz nhờ Ted mua rau củ trên đường đi làm về để nấu súp -> Liz cần Ted mua nguyên liệu giúp.",
+          "points": 1
+        },
+        {
+          "order": 27,
+          "partType": "READING_PART_2",
+          "prompt": "[8.2.2] EMAIL:\nTo: Martin | From: Dan\nThere are some places available in the orchestra, so if you know people who'd like to join us, why not bring them along to a practice session?",
+          "optionsJson": [
+            "A. Dan is trying to persuade Martin to join the orchestra.",
+            "B. Dan is trying to increase the number of people in the orchestra.",
+            "C. Dan is trying to get help from people to set up an orchestra."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Dàn nhạc còn chỗ trống, Dan nhờ Martin rủ thêm người thích tham gia -> Dan đang muốn tăng số lượng thành viên dàn nhạc.",
+          "points": 1
+        },
+        {
+          "order": 28,
+          "partType": "READING_PART_2",
+          "prompt": "[8.2.3] INSTRUCTIONS FOR MEDICINE:\nTAKE ONE OR TWO TABLETS DAILY, IN WATER.\nTHROW AWAY REMAINING MEDICINE AFTER ONE MONTH.",
+          "optionsJson": [
+            "A. You should take this medicine twice daily for a month.",
+            "B. You should finish all of this medicine within one month.",
+            "C. You should get rid of any medicine that is left after a month."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'Throw away remaining medicine after one month' đồng nghĩa với 'get rid of any medicine that is left after a month'.",
+          "points": 1
+        },
+        {
+          "order": 29,
+          "partType": "READING_PART_2",
+          "prompt": "[8.2.4] SIGN:\nFREE! PIZZA FROM OUR CAFÉ WITH EVERY CINEMA TICKET BOUGHT FROM OUR TICKET DESK!",
+          "optionsJson": [
+            "A. Cinema-goers can collect a free pizza at the cinema ticket desk.",
+            "B. Cinema-goers can go into the cinema for free if they buy pizza from the café.",
+            "C. Cinema-goers can get pizza for nothing when they pay to go into the cinema."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Mua vé xem phim tại quầy sẽ được tặng pizza miễn phí ('get pizza for nothing') từ quán café.",
+          "points": 1
+        },
+        {
+          "order": 30,
+          "partType": "READING_PART_2",
+          "prompt": "[8.2.5] NOTE:\nSarah,\nI've left my handbag at the office, so I'm just walking back to get it. Wait for me at the café – I won't be long!\nAnna",
+          "optionsJson": [
+            "A. Anna is going to be late getting to the café.",
+            "B. Anna has forgotten the way to the café.",
+            "C. Anna is collecting Sarah's handbag from the café."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Anna quay lại văn phòng lấy túi xách và bảo Sarah đợi ở quán café -> Anna sẽ đến quán café muộn hơn dự kiến.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage2-part2-set4",
+      "order": 5,
+      "type": "READING",
+      "title": "Reading Part 2 – Bộ 4: Biển báo & Tin nhắn (Câu 31–40)",
+      "metadataJson": {
+        "source": "B1-READING_Part 1 PRACTICE EXERCISES_Gửi SV.pdf"
+      },
+      "questions": [
+        {
+          "order": 31,
+          "partType": "READING_PART_2",
+          "prompt": "[8.3.1] NOTE:\nKaren,\nYour French teacher rang earlier – the Tuesday evening class you wanted next term is full, but Thursday's available if you can go then instead. He'll ring back later.\nJan",
+          "optionsJson": [
+            "A. Karen has the possibility of attending French classes on two evenings per week.",
+            "B. Karen's evening classes will now start at an earlier time this term.",
+            "C. Karen needs to decide whether to change the evening that she has classes."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Lớp tối thứ Ba đã đầy nhưng tối thứ Năm còn chỗ -> Karen cần quyết định xem có đổi buổi học sang tối thứ Năm hay không.",
+          "points": 1
+        },
+        {
+          "order": 32,
+          "partType": "READING_PART_2",
+          "prompt": "[8.3.2] SIGN:\nLOCAL FARMERS SUPPLY ALL THIS SUPERMARKET'S VEGETABLES – KEEPING PRICES LOW FOR OUR CUSTOMERS!",
+          "optionsJson": [
+            "A. We get fresh vegetables from the farmers with the cheapest prices.",
+            "B. We promise you won't find lower-priced fresh food than ours.",
+            "C. We buy our fresh vegetables locally to save you money."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Nông dân địa phương cung cấp rau củ giúp giữ giá thấp -> siêu thị nhập rau tươi tại địa phương để tiết kiệm chi phí cho khách.",
+          "points": 1
+        },
+        {
+          "order": 33,
+          "partType": "READING_PART_2",
+          "prompt": "[8.3.3] MESSAGE (From David to Jack):\nMy car broke down on the motorway, so I'll be late picking you up. I'm on the way again now – see you at your house in 30 minutes.",
+          "optionsJson": [
+            "A. David is fixing his broken car on the motorway at the moment.",
+            "B. David is half an hour away from where Jack lives.",
+            "C. David is hoping Jack will collect him in his car soon."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'see you at your house in 30 minutes' -> David còn cách nhà Jack nửa tiếng nữa ('half an hour away').",
+          "points": 1
+        },
+        {
+          "order": 34,
+          "partType": "READING_PART_2",
+          "prompt": "[8.3.4] EMAIL:\nTo: Denise | From: Maria\nAbout that sweater you borrowed for skiing last time – could you bring it round to my place? I'm going snowboarding with Mark soon and it's cold!",
+          "optionsJson": [
+            "A. Maria needs Denise to return something she lent her a while ago.",
+            "B. Maria is inviting Denise to go somewhere with her and Mark.",
+            "C. Maria wants to borrow something from Denise that she can wear for snowboarding."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Denise từng mượn áo len của Maria lần trước, giờ Maria cần Denise mang trả lại ('return something she lent her').",
+          "points": 1
+        },
+        {
+          "order": 35,
+          "partType": "READING_PART_2",
+          "prompt": "[8.3.5] SIGN:\nPARKING – HOSPITAL VISITORS ONLY\nWAITING LIMITED TO TWO HOURS\nFOLLOW SIGNS TO STAFF PARKING",
+          "optionsJson": [
+            "A. Only hospital visitors can park here for longer than two hours.",
+            "B. Members of hospital staff are allowed to leave their cars here.",
+            "C. This car park is for people visiting the hospital for a short time."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Chỉ dành cho khách thăm bệnh viện và giới hạn tối đa 2 tiếng -> bãi đỗ xe dành cho người đến thăm bệnh viện trong thời gian ngắn.",
+          "points": 1
+        },
+        {
+          "order": 36,
+          "partType": "READING_PART_2",
+          "prompt": "[8.4.1] NOTE:\nJohn,\nI've seen an advert for a new French restaurant in the town centre. Have you eaten there? Would it be suitable for Mum's birthday on Saturday?\nJulie",
+          "optionsJson": [
+            "A. Julie is asking John if French food is available at a new restaurant.",
+            "B. Julie is inviting John to a birthday party in the town centre.",
+            "C. Julie wants John's advice about a venue for a family celebration."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Julie hỏi nhà hàng Pháp mới có phù hợp cho sinh nhật mẹ không -> muốn xin lời khuyên của John về địa điểm tổ chức tiệc gia đình.",
+          "points": 1
+        },
+        {
+          "order": 37,
+          "partType": "READING_PART_2",
+          "prompt": "[8.4.2] SIGN:\nOlympia Sportswear\nFurther discounts available on certain sale items. Check label for details.",
+          "optionsJson": [
+            "A. Customers can get discounts on all goods in the sale.",
+            "B. Customers can only get reduced prices on goods with labels.",
+            "C. Customers can get special prices on some goods."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'on certain sale items' = giảm giá thêm cho một số mặt hàng nhất định ('some goods'), không phải tất cả.",
+          "points": 1
+        },
+        {
+          "order": 38,
+          "partType": "READING_PART_2",
+          "prompt": "[8.4.3] EMAIL (From Sonia to Bill):\nHi Bill,\nI have to let the theatre know how many tickets are needed. Have you decided yet whether to come with us or not?\nSonia",
+          "optionsJson": [
+            "A. Sonia has written the email to find out if Bill wants a theatre ticket.",
+            "B. Sonia has written the email to tell Bill how many theatre tickets they need.",
+            "C. Sonia has written the email to remind Bill to get some theatre tickets."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Sonia cần báo số lượng vé cho nhà hát nên hỏi Bill đã quyết định đi cùng chưa -> muốn biết Bill có cần đặt vé hay không.",
+          "points": 1
+        },
+        {
+          "order": 39,
+          "partType": "READING_PART_2",
+          "prompt": "[8.4.4] NOTE (From Jo to Matt):\nMatt,\nSunday's race starts at 10.00. We can pick up our numbers at registration one hour before. There are no changing facilities so we must arrive ready to run.\nJo",
+          "optionsJson": [
+            "A. Jo wants Matt to pick her up an hour before the race starts.",
+            "B. Jo is reminding Matt to put on his running kit before he leaves home.",
+            "C. Jo is expecting Matt to collect their race numbers from registration before she arrives."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'There are no changing facilities so we must arrive ready to run' -> nhắc Matt mặc sẵn đồ chạy trước khi ra khỏi nhà.",
+          "points": 1
+        },
+        {
+          "order": 40,
+          "partType": "READING_PART_2",
+          "prompt": "[8.4.5] ADVERTISEMENT:\nCOMFORTABLE SOFA – too large for my apartment.\nBuyer must collect. Call Andre: 298354.",
+          "optionsJson": [
+            "A. Andre wants to buy a large sofa for his new apartment.",
+            "B. Andre will sell his sofa as long as it is taken away.",
+            "C. Buyers should call Andre to arrange transport for the sofa."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Sofa quá to so với căn hộ, 'Buyer must collect' -> Andre bán ghế sofa miễn là người mua tự đến lấy và mang đi.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage2-part2-set5",
+      "order": 6,
+      "type": "READING",
+      "title": "Reading Part 2 – Bộ 5: Biển báo & Tin nhắn (Câu 41–50)",
+      "metadataJson": {
+        "source": "B1-READING_Part 1 PRACTICE EXERCISES_Gửi SV.pdf"
+      },
+      "questions": [
+        {
+          "order": 41,
+          "partType": "READING_PART_2",
+          "prompt": "[Plus2.2.1] MESSAGE:\nSamir,\nJosh rang to say tickets are still available for the Helix concert – you're not too late! He's able to get you a ticket. Let him know today if you're interested.",
+          "optionsJson": [
+            "A. Samir must find out if Josh is interested in going to the concert.",
+            "B. Samir must let Josh know if tickets are available for the concert.",
+            "C. Samir must contact Josh if he wants to go to the concert."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'Let him know today if you're interested' -> Samir phải liên hệ với Josh nếu muốn đi xem buổi hòa nhạc.",
+          "points": 1
+        },
+        {
+          "order": 42,
+          "partType": "READING_PART_2",
+          "prompt": "[Plus2.2.2] SIGN:\nBEFORE LEAVING TRAIN YOU MUST CHECK YOU HAVE ALL YOUR LUGGAGE",
+          "optionsJson": [
+            "A. Passengers mustn't put any luggage near the train doors.",
+            "B. Passengers should remember to take all their bags with them.",
+            "C. Passengers with large suitcases may leave them between the seats."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Kiểm tra xem đã mang đủ hành lý trước khi xuống tàu -> hành khách nên nhớ mang theo tất cả túi xách/hành lý.",
+          "points": 1
+        },
+        {
+          "order": 43,
+          "partType": "READING_PART_2",
+          "prompt": "[Plus2.2.3] EMAIL:\nTo: Gina | From: Andrea\nSorry to hear your knee is so painful, so you are not able to play tennis with me. Why don't we meet in town on Friday or Saturday instead? Which is better?",
+          "optionsJson": [
+            "A. The main purpose of the email is to suggest something.",
+            "B. The main purpose of the email is to apologize for something.",
+            "C. The main purpose of the email is to recommend something."
+          ],
+          "correctAnswer": "A",
+          "explanation": "'Why don't we meet in town on Friday or Saturday instead?' -> mục đích chính của email là đưa ra một đề xuất ('suggest something').",
+          "points": 1
+        },
+        {
+          "order": 44,
+          "partType": "READING_PART_2",
+          "prompt": "[Plus2.2.4] SIGN:\nMake sure you have enough money with you before filling your car with petrol.",
+          "optionsJson": [
+            "A. You must check you have chosen the right petrol before filling your car.",
+            "B. You can pay with cash or credit card after filling your car with petrol.",
+            "C. You shouldn't put petrol in your car without checking you are able to pay."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đảm bảo mang đủ tiền trước khi đổ xăng -> không nên đổ xăng khi chưa kiểm tra xem mình có khả năng thanh toán hay không.",
+          "points": 1
+        },
+        {
+          "order": 45,
+          "partType": "READING_PART_2",
+          "prompt": "[Plus2.2.5] NOTE:\nJake,\nYou're coming to Sonia's party tonight, aren't you? You needn't worry about food – there'll be plenty there. Why not bring your new CDs though? Ring me, I'll pick you up.\nLena",
+          "optionsJson": [
+            "A. Lena wants Jake to give her a lift to Sonia's party.",
+            "B. Lena thinks Jake should take some music to Sonia's party.",
+            "C. Lena would like Jake to bring something to eat at Sonia's party."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'Why not bring your new CDs though?' -> Lena nghĩ Jake nên mang theo nhạc (đĩa CD mới) tới bữa tiệc.",
+          "points": 1
+        },
+        {
+          "order": 46,
+          "partType": "READING_PART_2",
+          "prompt": "[Plus2.3.1] SIGN:\nTHESE BOOKS CAN BE BORROWED FOR TWO DAYS WITH THE PERMISSION OF A TEACHER",
+          "optionsJson": [
+            "A. Only teachers are allowed to borrow these books for longer than two days.",
+            "B. Give these books to a teacher when you bring them back after two days.",
+            "C. You need to ask a teacher before taking one of the books away for two days."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'with the permission of a teacher' -> bạn cần xin phép giáo viên trước khi mượn sách về trong 2 ngày.",
+          "points": 1
+        },
+        {
+          "order": 47,
+          "partType": "READING_PART_2",
+          "prompt": "[Plus2.3.2] NOTE:\nJames,\nNeil rang. He can't play tennis with you tomorrow unless you lend him a racket because his is broken and can't be repaired.",
+          "optionsJson": [
+            "A. Neil is asking to borrow a racket from James for their tennis game tomorrow.",
+            "B. Neil has cancelled tomorrow's tennis game with James.",
+            "C. Neil will play tennis with James when his broken racket is repaired."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Vợt của Neil bị hỏng nên không thể chơi trừ khi James cho mượn vợt -> Neil đang hỏi mượn vợt của James cho trận ngày mai.",
+          "points": 1
+        },
+        {
+          "order": 48,
+          "partType": "READING_PART_2",
+          "prompt": "[Plus2.3.3] SIGN:\nTHIS BRIDGE WILL BE CLOSED FOR REPAIRS FROM SUNDAY MIDDAY FOR TWO WEEKS",
+          "optionsJson": [
+            "A. This bridge will be repaired in two weeks' time beginning on Sunday at midday.",
+            "B. Repairs on this bridge will finish on Sunday at midday.",
+            "C. It will not be possible to use this bridge on Sunday after midday."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cầu đóng cửa sửa chữa từ trưa Chủ nhật trong 2 tuần -> không thể đi qua cầu sau 12 giờ trưa Chủ nhật.",
+          "points": 1
+        },
+        {
+          "order": 49,
+          "partType": "READING_PART_2",
+          "prompt": "[Plus2.3.4] EMAIL:\nTo: Emma | From: Anna\nHi Emma,\nCan you look for my hat? I had it in your car so it might be there. If not, it might be in your flat somewhere.\nLove, Anna",
+          "optionsJson": [
+            "A. Anna remembers leaving her hat in Emma's car.",
+            "B. Anna isn't sure exactly where her hat is.",
+            "C. Anna wants Emma to return the hat she borrowed."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Nó 'might be' trong xe hoặc 'might be' trong căn hộ -> Anna không chắc chắn chính xác chiếc mũ của mình đang ở đâu.",
+          "points": 1
+        },
+        {
+          "order": 50,
+          "partType": "READING_PART_2",
+          "prompt": "[Plus2.3.5] NOTICE:\nIf you want to go on the trip to Edinburgh, pay $20 deposit by Thursday.",
+          "optionsJson": [
+            "A. You'll need to take at least $20 with you to Edinburgh on Thursday.",
+            "B. Unless you pay $20 by Thursday, you won't be able to go to Edinburgh.",
+            "C. The trip to Edinburgh costs $20 in total to be paid by Thursday."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Phải đặt cọc $20 trước thứ Năm nếu muốn tham gia chuyến đi -> trừ khi bạn đóng $20 trước thứ Năm, bạn sẽ không thể đi Edinburgh.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage2-part3-reading-comprehension",
+      "order": 7,
+      "type": "READING",
+      "title": "Reading Part 3: Đọc hiểu đoạn văn (2 bài đọc mẫu & đề thi thật – 10 câu)",
+      "metadataJson": {
+        "source": "B1_Reading Sample Test.pdf Part 3 & Real TLU B1 Exam Photo"
+      },
+      "passages": [
+        {
+          "slug": "p3-once-in-a-blue-moon",
+          "title": "Passage 1: Once in a Blue Moon",
+          "content": "Have you ever heard someone use the phrase \"once in a blue moon\"? People use this expression to describe something that they do not do very often. For example, someone might say that he tries to avoid eating sweets because they are unhealthy, but will eat chocolate \"once in a blue moon\". While many people use this phrase, not everyone knows the meaning behind it. The first thing to know is that the moon itself is never actually blue. This is just an expression. The phrase \"blue moon\" actually has to do with the shape of the moon, not the color.\n\nAs the moon travels around the earth, it appears to change shape. We have certain names with certain shapes of the moon. For example, when we can see a small part of the moon, it is called a crescent moon. A crescent is a shape that looks like the tip of a fingernail. When we cannot see the moon at all, it is called a new moon. When we can see the entire moon, it is called a full moon. Usually, there is only one full moon every month. Sometimes, however, there will be two full moons in one month. When this happens, the second full moon is called a \"blue moon\".\n\nOver the next 20 years, there will only be 15 blue moons. As you can see, a blue moon is a very rare event. This fact has led people to use the expression \"once in a blue moon\" to describe other very rare events in their lives."
+        },
+        {
+          "slug": "p3-eco-tourism",
+          "title": "Passage 2: Eco-tourism (Đề thi thật TLU)",
+          "content": "Eco-tourism is a modern form of travel. It means visiting beautiful natural places and trying not to damage the environment. People who take eco-tours often stay in small hotels or local houses. They eat local food and learn how local people live. They also help by cleaning beaches or planting trees.\n\nEco-tourism is different from traditional tourism. In traditional tourism, travelers usually stay in big hotels and visit famous cities. In eco-tourism, visitors go to quiet areas and enjoy nature. The main purpose is to protect the environment and to learn from it.\n\nMany people believe eco-tourism is a great idea. However, others think it can still cause harm if too many tourists come. The important thing is to travel carefully and respect nature. \"We must travel with care and protect what we visit,\" says travel expert Maria Lopez. When tourists choose responsible tours, local communities also benefit financially because the money spent on local homestays, food, and guides stays in the area. In this way, eco-tourism can support both wildlife conservation and the everyday lives of local residents."
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "READING_PART_3",
+          "prompt": "Which of the following would be a good example of someone doing something \"once in a blue moon\"?",
+          "optionsJson": [
+            "A. Mary likes to go to the mountains every weekend. Mary goes to the mountains once in a blue moon.",
+            "B. Tom rarely remembers to take out the trash. Tom takes out the trash once in a blue moon.",
+            "C. Cindy washes the dishes every day. Cindy washes the dishes once in a blue moon.",
+            "D. Minh sometimes forgets to do his homework. Minh forgets to do his homework once in a blue moon."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'Once in a blue moon' dùng để chỉ việc rất hiếm khi làm ('rarely'). Tom hiếm khi nhớ đổ rác -> đáp án B.",
+          "points": 1,
+          "passageSlug": "p3-once-in-a-blue-moon"
+        },
+        {
+          "order": 2,
+          "partType": "READING_PART_3",
+          "prompt": "The word \"it\" in \"As the moon travels around the earth, it appears to change shape\" refers to ______.",
+          "optionsJson": [
+            "A. the earth",
+            "B. the shape",
+            "C. the name",
+            "D. the moon"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Chủ ngữ của mệnh đề trước là 'the moon', nên 'it' thay thế cho 'the moon' (mặt trăng).",
+          "points": 1,
+          "passageSlug": "p3-once-in-a-blue-moon"
+        },
+        {
+          "order": 3,
+          "partType": "READING_PART_3",
+          "prompt": "When does a blue moon happen in nature?",
+          "optionsJson": [
+            "A. When there are two full moons in one month.",
+            "B. When we cannot see the moon at all.",
+            "C. When the moon has a blue color.",
+            "D. When we can only see a small part of the moon."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đoạn 2 nêu rõ: 'Sometimes, however, there will be two full moons in one month. When this happens, the second full moon is called a blue moon.'",
+          "points": 1,
+          "passageSlug": "p3-once-in-a-blue-moon"
+        },
+        {
+          "order": 4,
+          "partType": "READING_PART_3",
+          "prompt": "What does the word \"entire\" in \"When we can see the entire moon\" mean?",
+          "optionsJson": [
+            "A. every",
+            "B. some",
+            "C. whole",
+            "D. half"
+          ],
+          "correctAnswer": "C",
+          "explanation": "'entire' = toàn bộ, trọn vẹn -> đồng nghĩa với 'whole'.",
+          "points": 1,
+          "passageSlug": "p3-once-in-a-blue-moon"
+        },
+        {
+          "order": 5,
+          "partType": "READING_PART_3",
+          "prompt": "In the final paragraph, the author states, \"Over the next 20 years, there will only be 15 blue moons.\" This means that over the next 20 years, a blue moon will happen ______.",
+          "optionsJson": [
+            "A. once a year",
+            "B. once every two years",
+            "C. more than once a year",
+            "D. less than once a year"
+          ],
+          "correctAnswer": "D",
+          "explanation": "15 lần trong 20 năm (15/20 = 0,75 lần/năm) tức là ít hơn 1 lần mỗi năm ('less than once a year').",
+          "points": 1,
+          "passageSlug": "p3-once-in-a-blue-moon"
+        },
+        {
+          "order": 6,
+          "partType": "READING_PART_3",
+          "prompt": "Which best serves as the title for the passage?",
+          "optionsJson": [
+            "A. Traditional Holidays",
+            "B. Protecting Nature While Traveling",
+            "C. Famous Tourist Cities",
+            "D. Expensive Eco-tours"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Toàn bài nói về du lịch sinh thái — đi du lịch nhưng vẫn bảo vệ và tôn trọng thiên nhiên -> 'Protecting Nature While Traveling'.",
+          "points": 1,
+          "passageSlug": "p3-eco-tourism"
+        },
+        {
+          "order": 7,
+          "partType": "READING_PART_3",
+          "prompt": "The word \"They\" in paragraph 1 (\"They eat local food and learn how local people live\") refers to ______.",
+          "optionsJson": [
+            "A. natural places",
+            "B. eco-tours",
+            "C. people who take eco-tours",
+            "D. small hotels"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Câu trước là 'People who take eco-tours often stay in small hotels or local houses' -> 'They' chỉ những người tham gia du lịch sinh thái.",
+          "points": 1,
+          "passageSlug": "p3-eco-tourism"
+        },
+        {
+          "order": 8,
+          "partType": "READING_PART_3",
+          "prompt": "How is eco-tourism different from traditional tourism?",
+          "optionsJson": [
+            "A. Eco-tourists usually stay in big hotels in famous cities.",
+            "B. Eco-tourists visit quiet natural areas to protect and learn from nature.",
+            "C. Traditional tourists always help by cleaning beaches and planting trees.",
+            "D. Eco-tourism does not allow visitors to eat local food."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đoạn 2 đối chiếu: du lịch truyền thống ở khách sạn lớn, thăm thành phố nổi tiếng; còn du lịch sinh thái đến vùng yên tĩnh, tận hưởng và bảo vệ thiên nhiên.",
+          "points": 1,
+          "passageSlug": "p3-eco-tourism"
+        },
+        {
+          "order": 9,
+          "partType": "READING_PART_3",
+          "prompt": "Why do some people think eco-tourism can still cause harm?",
+          "optionsJson": [
+            "A. Because local houses are too small.",
+            "B. Because local food is unhealthy.",
+            "C. Because too many tourists may visit the natural areas.",
+            "D. Because tourists refuse to pay for local guides."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đoạn 3 nêu rõ: 'However, others think it can still cause harm if too many tourists come.'",
+          "points": 1,
+          "passageSlug": "p3-eco-tourism"
+        },
+        {
+          "order": 10,
+          "partType": "READING_PART_3",
+          "prompt": "According to Maria Lopez, travelers should ______.",
+          "optionsJson": [
+            "A. travel with care and respect nature",
+            "B. visit more cities and hotels",
+            "C. buy expensive eco-tours",
+            "D. take many photos and videos"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Câu trích dẫn trực tiếp: '\"We must travel with care and protect what we visit,\" says travel expert Maria Lopez.'",
+          "points": 1,
+          "passageSlug": "p3-eco-tourism"
+        }
+      ]
+    },
+    {
+      "slug": "stage2-part4-cloze-passages",
+      "order": 8,
+      "type": "READING",
+      "title": "Reading Part 4: Đọc điền từ Cloze (2 bài × 10 chỗ trống = 20 câu)",
+      "metadataJson": {
+        "source": "B1_Reading Sample Test.pdf Part 4 & Real TLU B1 Exam Photo 4"
+      },
+      "passages": [
+        {
+          "slug": "p4-secret-power-of-music",
+          "title": "Cloze 1: The Secret Power of Music",
+          "content": "In the book 'The Secret Power of Music', David Tame has written music is (21) ______ than a language and it is the language of languages. It can be said that music is of all the arts. There is none of other arts that more (22) ______ moves and changes the consciousness.\n\nIt can be said that music is a very powerful tool (23) ______ can have positive effects, virtually life-saving mentally and physically when (24) ______ in the right context, but has equally destructive and detrimental potential if used negatively.\n\nMusic has a definite effect (25) ______ people, animals and plants. (26) ______, it can have a powerful (27) ______ on our body, mind, and emotions. Music with a 'beat' can stimulate our body; music with powerful melodies and harmonies performed with feeling can make us weep or cry out with (28) ______; and music like the figures of Bach and Mozart can be mentally strong. Every Hollywood movie producer is (29) ______ of the power of music, and that is why it plays (30) ______ a key role in motion pictures. The music that accompanies movies grabs our feelings."
+        },
+        {
+          "slug": "p4-driest-place-on-earth",
+          "title": "Cloze 2: The Driest Place on Earth (Đề thi thật TLU)",
+          "content": "The Atacama Desert in Chile is known as the driest place on Earth. It is almost 1,000 kilometers (21) ______ length, lying between the Pacific Ocean and the Andes Mountains. Under a centimeter of rain (22) ______ annually, and the center is so dry that scientists cannot imagine (23) ______ rain in the desert. People seem to lack knowledge about what the desert has to offer, (24) ______ in fact there is plenty to do – from seeing the amazing natural sights to playing golf, one of the more recent activities that attract tourists to the region. However, the most popular activity in this desert is riding a (25) ______, which is called the ship of the desert.\n\nThe climate in this desert is extremely hot and dry. The rainy season is the (26) ______ of all seasons. The sky is cloudless and clear. Here the moisture evaporates faster (27) ______ it accumulates. Days are unbelievably hot. The temperature during the days may soar as high (28) ______ 50 degrees. In (29) ______, the night may be freezing cold with temperatures nearing zero degrees. Have you ever wanted (30) ______ experience some days in this desert?"
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (21): music is ______ than a language",
+          "optionsJson": [
+            "A. many",
+            "B. much",
+            "C. more",
+            "D. as"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cấu trúc cố định: 'more than a language' (hơn cả một ngôn ngữ).",
+          "points": 1,
+          "passageSlug": "p4-secret-power-of-music"
+        },
+        {
+          "order": 2,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (22): that more ______ moves and changes the consciousness",
+          "optionsJson": [
+            "A. power",
+            "B. powerful",
+            "C. powerfully",
+            "D. powerless"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Bổ nghĩa cho động từ 'moves and changes' -> cần trạng từ 'powerfully'.",
+          "points": 1,
+          "passageSlug": "p4-secret-power-of-music"
+        },
+        {
+          "order": 3,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (23): a very powerful tool ______ can have positive effects",
+          "optionsJson": [
+            "A. that",
+            "B. when",
+            "C. where",
+            "D. whose"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đại từ quan hệ thay thế cho danh từ chỉ vật 'tool' làm chủ ngữ -> 'that'.",
+          "points": 1,
+          "passageSlug": "p4-secret-power-of-music"
+        },
+        {
+          "order": 4,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (24): when ______ in the right context",
+          "optionsJson": [
+            "A. it uses",
+            "B. it is used",
+            "C. it used to",
+            "D. it is used to"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Âm nhạc được sử dụng trong đúng bối cảnh -> thể bị động 'it is used'.",
+          "points": 1,
+          "passageSlug": "p4-secret-power-of-music"
+        },
+        {
+          "order": 5,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (25): Music has a definite effect ______ people, animals and plants.",
+          "optionsJson": [
+            "A. in",
+            "B. on",
+            "C. for",
+            "D. of"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cụm từ cố định: 'have an effect on sth/sb' (có tác động lên).",
+          "points": 1,
+          "passageSlug": "p4-secret-power-of-music"
+        },
+        {
+          "order": 6,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (26): ______, it can have a powerful (27) ______ on our body...",
+          "optionsJson": [
+            "A. So that",
+            "B. So as to",
+            "C. So",
+            "D. In fact"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đứng đầu câu nhấn mạnh sự thật/chi tiết hơn -> 'In fact' (Thực tế là).",
+          "points": 1,
+          "passageSlug": "p4-secret-power-of-music"
+        },
+        {
+          "order": 7,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (27): it can have a powerful ______ on our body, mind, and emotions.",
+          "optionsJson": [
+            "A. interest",
+            "B. entertainment",
+            "C. delight",
+            "D. influence"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Cụm từ cố định: 'have a powerful influence on' (có ảnh hưởng mạnh mẽ lên).",
+          "points": 1,
+          "passageSlug": "p4-secret-power-of-music"
+        },
+        {
+          "order": 8,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (28): make us weep or cry out with ______",
+          "optionsJson": [
+            "A. joy",
+            "B. joyful",
+            "C. joyfully",
+            "D. joyless"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Sau giới từ 'with' cần danh từ -> 'cry out with joy' (vỡ òa trong niềm vui).",
+          "points": 1,
+          "passageSlug": "p4-secret-power-of-music"
+        },
+        {
+          "order": 9,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (29): Every Hollywood movie producer is ______ of the power of music",
+          "optionsJson": [
+            "A. famous",
+            "B. strong",
+            "C. aware",
+            "D. absorbed"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cụm tính từ cố định: 'be aware of sth' (nhận thức rõ về điều gì).",
+          "points": 1,
+          "passageSlug": "p4-secret-power-of-music"
+        },
+        {
+          "order": 10,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (30): that is why it plays ______ a key role in motion pictures.",
+          "optionsJson": [
+            "A. so",
+            "B. such",
+            "C. so that",
+            "D. so many"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cấu trúc 'such + a/an + adj + N (số ít)' -> 'such a key role'.",
+          "points": 1,
+          "passageSlug": "p4-secret-power-of-music"
+        },
+        {
+          "order": 11,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (21): It is almost 1,000 kilometers ______ length",
+          "optionsJson": [
+            "A. by",
+            "B. at",
+            "C. to",
+            "D. in"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Cụm từ cố định chỉ kích thước: 'in length' (về chiều dài).",
+          "points": 1,
+          "passageSlug": "p4-driest-place-on-earth"
+        },
+        {
+          "order": 12,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (22): Under a centimeter of rain ______ annually",
+          "optionsJson": [
+            "A. has",
+            "B. falls",
+            "C. sinks",
+            "D. lowers"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Mưa rơi xuống -> 'rain falls'.",
+          "points": 1,
+          "passageSlug": "p4-driest-place-on-earth"
+        },
+        {
+          "order": 13,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (23): scientists cannot imagine ______ rain in the desert.",
+          "optionsJson": [
+            "A. record",
+            "B. recorded",
+            "C. recording",
+            "D. to record"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cấu trúc cố định: 'imagine + V-ing' -> 'recording'.",
+          "points": 1,
+          "passageSlug": "p4-driest-place-on-earth"
+        },
+        {
+          "order": 14,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (24): People seem to lack knowledge about what the desert has to offer, ______ in fact there is plenty to do",
+          "optionsJson": [
+            "A. so",
+            "B. although",
+            "C. because",
+            "D. but"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Hai mệnh đề mang nghĩa tương phản (thiếu hiểu biết >< thực tế có nhiều thứ để làm) -> 'but'.",
+          "points": 1,
+          "passageSlug": "p4-driest-place-on-earth"
+        },
+        {
+          "order": 15,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (25): riding a ______, which is called the ship of the desert.",
+          "optionsJson": [
+            "A. camel",
+            "B. horse",
+            "C. bull",
+            "D. elephant"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Lạc đà ('camel') được mệnh danh là 'con tàu của sa mạc' (ship of the desert).",
+          "points": 1,
+          "passageSlug": "p4-driest-place-on-earth"
+        },
+        {
+          "order": 16,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (26): The rainy season is the ______ of all seasons.",
+          "optionsJson": [
+            "A. longest",
+            "B. shortest",
+            "C. highest",
+            "D. lowest"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Sa mạc khô hạn nhất Trái Đất nên mùa mưa là mùa ngắn nhất -> 'the shortest'.",
+          "points": 1,
+          "passageSlug": "p4-driest-place-on-earth"
+        },
+        {
+          "order": 17,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (27): Here the moisture evaporates faster ______ it accumulates.",
+          "optionsJson": [
+            "A. more",
+            "B. than",
+            "C. as",
+            "D. the"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cấu trúc so sánh hơn với 'faster' -> 'faster than'.",
+          "points": 1,
+          "passageSlug": "p4-driest-place-on-earth"
+        },
+        {
+          "order": 18,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (28): The temperature during the days may soar as high ______ 50 degrees.",
+          "optionsJson": [
+            "A. such",
+            "B. and",
+            "C. as",
+            "D. than"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cấu trúc so sánh bằng / đạt tới mức: 'as high as 50 degrees'.",
+          "points": 1,
+          "passageSlug": "p4-driest-place-on-earth"
+        },
+        {
+          "order": 19,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (29): In ______, the night may be freezing cold",
+          "optionsJson": [
+            "A. contrast",
+            "B. house",
+            "C. tent",
+            "D. river"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cụm từ nối chỉ sự trái ngược: 'In contrast' (Ngược lại).",
+          "points": 1,
+          "passageSlug": "p4-driest-place-on-earth"
+        },
+        {
+          "order": 20,
+          "partType": "READING_PART_4",
+          "prompt": "Blank (30): Have you ever wanted ______ experience some days in this desert?",
+          "optionsJson": [
+            "A. for",
+            "B. to",
+            "C. with",
+            "D. of"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cấu trúc cố định: 'want + to V' -> 'wanted to experience'.",
+          "points": 1,
+          "passageSlug": "p4-driest-place-on-earth"
+        }
+      ]
+    }
+  ]
+}

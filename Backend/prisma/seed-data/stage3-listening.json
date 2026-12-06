@@ -1,0 +1,3371 @@
+{
+  "stage": {
+    "order": 3,
+    "slug": "listening",
+    "title": "Chặng 3: Nghe hiểu B1 (12 Đề KET 5–7)",
+    "description": "Luyện nghe 12 đề Cambridge KET 5, KET 6, KET 7 theo đúng cấu trúc 3 phần thi Nghe chuẩn đầu ra B1 Đại học Thủy Lợi (36 audio, 60 tranh Part 1, 180 câu hỏi kèm đáp án chính thức và transcript).",
+    "passThreshold": 70
+  },
+  "lessons": [
+    {
+      "slug": "stage3-ket-5-test-1",
+      "order": 1,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 5 – Test 1 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 5,
+        "testNumber": 1,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-5-test-1-part-1",
+          "title": "KET 5 – Test 1 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-5/test-1-part-1.mp3",
+          "transcript": "Cambridge Key English Test 5 by University of Cambridge ESOL examinations in conjunction\nwith Cambridge University Press. This recording is copyright.\nThis is the Cambridge Key English Test. Paper 2. Listening. Test number 1.\nThere are five parts to the test. Parts 1, 2, 3, 4 and 5.\nWe will now stop for a moment before we start the test. Please ask any questions now because\nyou must not speak during the test. Now look at the instructions for part 1.\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. The questions 1 to 5 put a tick under the\nright answer. Here is an example.\nA: How many people were at the meeting? Were there many people at the meeting?\nB: About thirty\nA: not no many\nB: No, but more than last time.\nThe answer is 30. So there is a tick in box C.\nNow we are ready to start. Look at question 1.\nHow will Jill go to the football match? \nA: Are you going to drive to the football match, Jill?\nB: I was going to, but I think parking will be difficult.\nA:That's what I thought. I'm going to walk if you want to come with me.\nB: OK then. That's cheaper than the bus and it's always late anyway.\nNow listen again.\nAre you going to drive to the football match, Jill?\nI was going to, but I think parking will be difficult.\nThat's what I thought. I'm going to walk if you want to come with me.\nOK then. That's cheaper than the bus and it's always late anyway.\n2. Who's going to visit the woman?\nMy sister's son is coming to stay with me tomorrow.\nOh, that's nice. I met him a long time ago when he was 10 years old, didn't I?\nWell, he's a father now, you know, but he's not bringing the baby with him.\nOh, what a pity.\nNow listen again.\nMy sister's son is coming to stay with me tomorrow.\nOh, that's nice. I met him a long time ago when he was 10 years old, didn't I?\nWell, he's a father now, you know, but he's not bringing the baby with him.\nOh, what a pity.\n3. What will Ruby do tonight?\nMum, Kate's just phoned. She wants me to go to the cinema this evening.\nYou can't go out, Ruby, if you haven't finished your schoolwork.\nBut I have, and I've even cleaned my shoes.\nThat's alright then.\nNow listen again.\nMum, Kate's just phoned. She wants me to go to the cinema this evening.\nYou can't go out, Ruby, if you haven't finished your schoolwork.\nBut I have, and I've even cleaned my shoes.\nThat's alright then.\n4. How much did the woman's desk cost?\nI've just spent £60.50 on a new desk. Very expensive.\nWell, I paid £66.50 for mine.\nI saw one for £55, but it wasn't very good.\nA good desk cost more than £55.\nNow listen again.\nI've just spent £60.50 on a new desk. Very expensive.\nWell, I paid £66.50 for mine.\nI saw one for £55, but it wasn't very good.\nA good desk cost more than £55.\n5. Where's the man's watch?\nI can't find my watch anywhere.\nDid you take it off when you did the washing up last night?\nI've looked in the kitchen, and it's not there.\nHere it is.\nYou left it on the bath before you went to bed.\nNow listen again.\nI can't find my watch anywhere.\nDid you take it off when you did the washing up last night?\nI've looked in the kitchen, and it's not there.\nHere it is.\nYou left it on the bath before you went to bed.\nThis is the end of part one.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-5-test-1-part-2",
+          "title": "KET 5 – Test 1 – Part 2 (Questions 6–10)",
+          "content": "Listen to Lena talking to a friend about some restaurants. What is the problem with each one? (Example: 0. Rose Garden – B. cold)",
+          "audioUrl": "/assets/audio/ket-5/test-1-part-2.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-5-test-1-part-3",
+          "title": "KET 5 – Test 1 – Part 3 (Questions 11–15)",
+          "content": "Listen to Helen talking to her friend, Sam, about being in a rock band. (Example: 0. In Nick's band, Helen – B. sings.)",
+          "audioUrl": "/assets/audio/ket-5/test-1-part-3.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-1-part-1",
+          "prompt": "Question 1: How will Jill go to the football match?",
+          "mediaUrl": "/assets/images/listening/ket-5-t1-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 1 câu 1: A.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-1-part-1",
+          "prompt": "Question 2: Who's going to visit the woman?",
+          "mediaUrl": "/assets/images/listening/ket-5-t1-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 1 câu 2: C.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-1-part-1",
+          "prompt": "Question 3: What will Ruby do tonight?",
+          "mediaUrl": "/assets/images/listening/ket-5-t1-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 1 câu 3: C.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-1-part-1",
+          "prompt": "Question 4: How much did the woman's desk cost?",
+          "mediaUrl": "/assets/images/listening/ket-5-t1-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 1 câu 4: A.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-1-part-1",
+          "prompt": "Question 5: Where is the man's watch?",
+          "mediaUrl": "/assets/images/listening/ket-5-t1-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 1 câu 5: B.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-1-part-2",
+          "prompt": "Question 6: Carla's Café",
+          "optionsJson": [
+            "A. closed",
+            "B. cold",
+            "C. dark",
+            "D. expensive",
+            "E. full",
+            "F. noisy",
+            "G. small",
+            "H. unfriendly"
+          ],
+          "correctAnswer": "G",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 2 câu 6 (Carla's Café): G. small.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-1-part-2",
+          "prompt": "Question 7: Pizza Place",
+          "optionsJson": [
+            "A. closed",
+            "B. cold",
+            "C. dark",
+            "D. expensive",
+            "E. full",
+            "F. noisy",
+            "G. small",
+            "H. unfriendly"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 2 câu 7 (Pizza Place): C. dark.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-1-part-2",
+          "prompt": "Question 8: Curry House",
+          "optionsJson": [
+            "A. closed",
+            "B. cold",
+            "C. dark",
+            "D. expensive",
+            "E. full",
+            "F. noisy",
+            "G. small",
+            "H. unfriendly"
+          ],
+          "correctAnswer": "E",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 2 câu 8 (Curry House): E. full.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-1-part-2",
+          "prompt": "Question 9: Captain Crab",
+          "optionsJson": [
+            "A. closed",
+            "B. cold",
+            "C. dark",
+            "D. expensive",
+            "E. full",
+            "F. noisy",
+            "G. small",
+            "H. unfriendly"
+          ],
+          "correctAnswer": "F",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 2 câu 9 (Captain Crab): F. noisy.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-1-part-2",
+          "prompt": "Question 10: Carlton Hotel",
+          "optionsJson": [
+            "A. closed",
+            "B. cold",
+            "C. dark",
+            "D. expensive",
+            "E. full",
+            "F. noisy",
+            "G. small",
+            "H. unfriendly"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 2 câu 10 (Carlton Hotel): D. expensive.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-1-part-3",
+          "prompt": "Question 11: Sam agrees to play the guitar on",
+          "optionsJson": [
+            "A. Wednesday.",
+            "B. Thursday.",
+            "C. Friday."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 3 câu 11: B. Thursday..",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-1-part-3",
+          "prompt": "Question 12: Where does Nick's band practise?",
+          "optionsJson": [
+            "A. in a garage",
+            "B. at Helen's flat",
+            "C. in Nick's bedroom"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 3 câu 12: A. in a garage.",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-1-part-3",
+          "prompt": "Question 13: Sam should bring",
+          "optionsJson": [
+            "A. sandwiches.",
+            "B. CDs.",
+            "C. a sweater."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 3 câu 13: C. a sweater..",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-1-part-3",
+          "prompt": "Question 14: The band will next play at",
+          "optionsJson": [
+            "A. a party.",
+            "B. a club.",
+            "C. a college."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 3 câu 14: C. a college..",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-1-part-3",
+          "prompt": "Question 15: How much does Helen earn, per night, in the band?",
+          "optionsJson": [
+            "A. £10",
+            "B. £25",
+            "C. £110"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 1 Part 3 câu 15: B. £25.",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-5-test-2",
+      "order": 2,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 5 – Test 2 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 5,
+        "testNumber": 2,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-5-test-2-part-1",
+          "title": "KET 5 – Test 2 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-5/test-2-part-1.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-5-test-2-part-2",
+          "title": "KET 5 – Test 2 – Part 2 (Questions 6–10)",
+          "content": "Listen to Amy telling her father about her shopping trip. What did she and her friends buy? (Example: 0. Amy – H. video)",
+          "audioUrl": "/assets/audio/ket-5/test-2-part-2.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-5-test-2-part-3",
+          "title": "KET 5 – Test 2 – Part 3 (Questions 11–15)",
+          "content": "Listen to Jamie talking to his mother about a flat. (Example: 0. At the moment, Jamie is living – B. in the university.)",
+          "audioUrl": "/assets/audio/ket-5/test-2-part-3.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-2-part-1",
+          "prompt": "Question 1: Where will the man and woman meet?",
+          "mediaUrl": "/assets/images/listening/ket-5-t2-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 1 câu 1: A.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-2-part-1",
+          "prompt": "Question 2: What's the date of Emma's birthday party?",
+          "mediaUrl": "/assets/images/listening/ket-5-t2-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 1 câu 2: C.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-2-part-1",
+          "prompt": "Question 3: Where is Norah's watch?",
+          "mediaUrl": "/assets/images/listening/ket-5-t2-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 1 câu 3: A.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-2-part-1",
+          "prompt": "Question 4: How much is a ticket for tonight's match?",
+          "mediaUrl": "/assets/images/listening/ket-5-t2-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 1 câu 4: A.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-2-part-1",
+          "prompt": "Question 5: Which is the boy's brother?",
+          "mediaUrl": "/assets/images/listening/ket-5-t2-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 1 câu 5: B.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-2-part-2",
+          "prompt": "Question 6: Alison",
+          "optionsJson": [
+            "A. CD",
+            "B. magazine",
+            "C. mobile phone",
+            "D. picture",
+            "E. shoes",
+            "F. suitcase",
+            "G. sweater",
+            "H. video"
+          ],
+          "correctAnswer": "F",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 2 câu 6 (Alison): F. suitcase.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-2-part-2",
+          "prompt": "Question 7: Helen",
+          "optionsJson": [
+            "A. CD",
+            "B. magazine",
+            "C. mobile phone",
+            "D. picture",
+            "E. shoes",
+            "F. suitcase",
+            "G. sweater",
+            "H. video"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 2 câu 7 (Helen): B. magazine.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-2-part-2",
+          "prompt": "Question 8: Lucy",
+          "optionsJson": [
+            "A. CD",
+            "B. magazine",
+            "C. mobile phone",
+            "D. picture",
+            "E. shoes",
+            "F. suitcase",
+            "G. sweater",
+            "H. video"
+          ],
+          "correctAnswer": "G",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 2 câu 8 (Lucy): G. sweater.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-2-part-2",
+          "prompt": "Question 9: Kerry",
+          "optionsJson": [
+            "A. CD",
+            "B. magazine",
+            "C. mobile phone",
+            "D. picture",
+            "E. shoes",
+            "F. suitcase",
+            "G. sweater",
+            "H. video"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 2 câu 9 (Kerry): D. picture.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-2-part-2",
+          "prompt": "Question 10: Jo",
+          "optionsJson": [
+            "A. CD",
+            "B. magazine",
+            "C. mobile phone",
+            "D. picture",
+            "E. shoes",
+            "F. suitcase",
+            "G. sweater",
+            "H. video"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 2 câu 10 (Jo): A. CD.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-2-part-3",
+          "prompt": "Question 11: Jamie will go to university from the new flat",
+          "optionsJson": [
+            "A. by bicycle.",
+            "B. by bus.",
+            "C. on foot."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 3 câu 11: C. on foot..",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-2-part-3",
+          "prompt": "Question 12: The new flat is",
+          "optionsJson": [
+            "A. over a shop.",
+            "B. on a noisy road.",
+            "C. next to a café."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 3 câu 12: A. over a shop..",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-2-part-3",
+          "prompt": "Question 13: How much will Jamie pay a week for the flat?",
+          "optionsJson": [
+            "A. £200",
+            "B. £40",
+            "C. £14"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 3 câu 13: B. £40.",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-2-part-3",
+          "prompt": "Question 14: What doesn't the flat have?",
+          "optionsJson": [
+            "A. a cooker",
+            "B. a fridge",
+            "C. a washing machine"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 3 câu 14: C. a washing machine.",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-2-part-3",
+          "prompt": "Question 15: Jamie agrees to move into the new flat on",
+          "optionsJson": [
+            "A. Saturday.",
+            "B. Sunday.",
+            "C. Monday."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 2 Part 3 câu 15: B. Sunday..",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-5-test-3",
+      "order": 3,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 5 – Test 3 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 5,
+        "testNumber": 3,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-5-test-3-part-1",
+          "title": "KET 5 – Test 3 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-5/test-3-part-1.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-5-test-3-part-2",
+          "title": "KET 5 – Test 3 – Part 2 (Questions 6–10)",
+          "content": "Listen to Janet talking to her friend about a party. What did each person wear? (Example: 0. Janet – E. skirt)",
+          "audioUrl": "/assets/audio/ket-5/test-3-part-2.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-5-test-3-part-3",
+          "title": "KET 5 – Test 3 – Part 3 (Questions 11–15)",
+          "content": "Listen to Zak talking to Maria about his sports bag. (Example: 0. What colour is Zak's bag? – A. blue)",
+          "audioUrl": "/assets/audio/ket-5/test-3-part-3.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-3-part-1",
+          "prompt": "Question 1: Which boy is Peter?",
+          "mediaUrl": "/assets/images/listening/ket-5-t3-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 1 câu 1: B.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-3-part-1",
+          "prompt": "Question 2: Which day will they go to the cinema?",
+          "mediaUrl": "/assets/images/listening/ket-5-t3-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 1 câu 2: A.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-3-part-1",
+          "prompt": "Question 3: What are they going to do on Saturday?",
+          "mediaUrl": "/assets/images/listening/ket-5-t3-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 1 câu 3: A.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-3-part-1",
+          "prompt": "Question 4: Where does Paul live?",
+          "mediaUrl": "/assets/images/listening/ket-5-t3-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 1 câu 4: C.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-3-part-1",
+          "prompt": "Question 5: Where are they going to put the computer?",
+          "mediaUrl": "/assets/images/listening/ket-5-t3-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 1 câu 5: A.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-3-part-2",
+          "prompt": "Question 6: Emma",
+          "optionsJson": [
+            "A. blouse",
+            "B. dress",
+            "C. jacket",
+            "D. jeans",
+            "E. skirt",
+            "F. suit",
+            "G. sweater",
+            "H. T-shirt"
+          ],
+          "correctAnswer": "G",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 2 câu 6 (Emma): G. sweater.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-3-part-2",
+          "prompt": "Question 7: Mike",
+          "optionsJson": [
+            "A. blouse",
+            "B. dress",
+            "C. jacket",
+            "D. jeans",
+            "E. skirt",
+            "F. suit",
+            "G. sweater",
+            "H. T-shirt"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 2 câu 7 (Mike): D. jeans.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-3-part-2",
+          "prompt": "Question 8: Michelle",
+          "optionsJson": [
+            "A. blouse",
+            "B. dress",
+            "C. jacket",
+            "D. jeans",
+            "E. skirt",
+            "F. suit",
+            "G. sweater",
+            "H. T-shirt"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 2 câu 8 (Michelle): B. dress.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-3-part-2",
+          "prompt": "Question 9: Rachel",
+          "optionsJson": [
+            "A. blouse",
+            "B. dress",
+            "C. jacket",
+            "D. jeans",
+            "E. skirt",
+            "F. suit",
+            "G. sweater",
+            "H. T-shirt"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 2 câu 9 (Rachel): A. blouse.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-3-part-2",
+          "prompt": "Question 10: Jason",
+          "optionsJson": [
+            "A. blouse",
+            "B. dress",
+            "C. jacket",
+            "D. jeans",
+            "E. skirt",
+            "F. suit",
+            "G. sweater",
+            "H. T-shirt"
+          ],
+          "correctAnswer": "H",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 2 câu 10 (Jason): H. T-shirt.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-3-part-3",
+          "prompt": "Question 11: The bag is",
+          "optionsJson": [
+            "A. small.",
+            "B. old.",
+            "C. dirty."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 3 câu 11: C. dirty..",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-3-part-3",
+          "prompt": "Question 12: Where is the bag?",
+          "optionsJson": [
+            "A. in the classroom",
+            "B. on the sports field",
+            "C. at the hospital"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 3 câu 12: A. in the classroom.",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-3-part-3",
+          "prompt": "Question 13: What is inside the bag?",
+          "optionsJson": [
+            "A. money",
+            "B. a watch",
+            "C. clothes"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 3 câu 13: C. clothes.",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-3-part-3",
+          "prompt": "Question 14: Maria should take the bag to Zak",
+          "optionsJson": [
+            "A. this afternoon.",
+            "B. this evening.",
+            "C. tomorrow morning."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 3 câu 14: B. this evening..",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-3-part-3",
+          "prompt": "Question 15: Zak hurt himself when he was",
+          "optionsJson": [
+            "A. playing football.",
+            "B. running.",
+            "C. changing his clothes."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 3 Part 3 câu 15: B. running..",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-5-test-4",
+      "order": 4,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 5 – Test 4 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 5,
+        "testNumber": 4,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-5-test-4-part-1",
+          "title": "KET 5 – Test 4 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-5/test-4-part-1.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-5-test-4-part-2",
+          "title": "KET 5 – Test 4 – Part 2 (Questions 6–10)",
+          "content": "Listen to Kerri talking to a friend about her new room. Where do they decide to put her things? (Example: 0. computer – D. desk)",
+          "audioUrl": "/assets/audio/ket-5/test-4-part-2.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-5-test-4-part-3",
+          "title": "KET 5 – Test 4 – Part 3 (Questions 11–15)",
+          "content": "Listen to Jim talking to Sarah about things to take on holiday. (Example: 0. Last month, Jim went to – C. Austria.)",
+          "audioUrl": "/assets/audio/ket-5/test-4-part-3.mp3",
+          "transcript": null,
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-4-part-1",
+          "prompt": "Question 1: What are the boys going to do?",
+          "mediaUrl": "/assets/images/listening/ket-5-t4-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 1 câu 1: B.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-4-part-1",
+          "prompt": "Question 2: Which tent does the girl choose?",
+          "mediaUrl": "/assets/images/listening/ket-5-t4-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 1 câu 2: A.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-4-part-1",
+          "prompt": "Question 3: Which one is Ruth's bike?",
+          "mediaUrl": "/assets/images/listening/ket-5-t4-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 1 câu 3: C.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-4-part-1",
+          "prompt": "Question 4: What does Sarah's dad do?",
+          "mediaUrl": "/assets/images/listening/ket-5-t4-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 1 câu 4: A.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-5-test-4-part-1",
+          "prompt": "Question 5: Which picture is the woman asking about?",
+          "mediaUrl": "/assets/images/listening/ket-5-t4-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 1 câu 5: B.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-4-part-2",
+          "prompt": "Question 6: books",
+          "optionsJson": [
+            "A. bed",
+            "B. big cupboard",
+            "C. small cupboard",
+            "D. desk",
+            "E. floor",
+            "F. shelf",
+            "G. sofa",
+            "H. table"
+          ],
+          "correctAnswer": "E",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 2 câu 6 (books): E. floor.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-4-part-2",
+          "prompt": "Question 7: plant",
+          "optionsJson": [
+            "A. bed",
+            "B. big cupboard",
+            "C. small cupboard",
+            "D. desk",
+            "E. floor",
+            "F. shelf",
+            "G. sofa",
+            "H. table"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 2 câu 7 (plant): B. big cupboard.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-4-part-2",
+          "prompt": "Question 8: lamp",
+          "optionsJson": [
+            "A. bed",
+            "B. big cupboard",
+            "C. small cupboard",
+            "D. desk",
+            "E. floor",
+            "F. shelf",
+            "G. sofa",
+            "H. table"
+          ],
+          "correctAnswer": "H",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 2 câu 8 (lamp): H. table.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-4-part-2",
+          "prompt": "Question 9: pillow",
+          "optionsJson": [
+            "A. bed",
+            "B. big cupboard",
+            "C. small cupboard",
+            "D. desk",
+            "E. floor",
+            "F. shelf",
+            "G. sofa",
+            "H. table"
+          ],
+          "correctAnswer": "G",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 2 câu 9 (pillow): G. sofa.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-5-test-4-part-2",
+          "prompt": "Question 10: toy bear",
+          "optionsJson": [
+            "A. bed",
+            "B. big cupboard",
+            "C. small cupboard",
+            "D. desk",
+            "E. floor",
+            "F. shelf",
+            "G. sofa",
+            "H. table"
+          ],
+          "correctAnswer": "F",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 2 câu 10 (toy bear): F. shelf.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-4-part-3",
+          "prompt": "Question 11: Where did Jim buy his walking shoes?",
+          "optionsJson": [
+            "A. at the market",
+            "B. in a supermarket",
+            "C. in a shoe shop"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 3 câu 11: A. at the market.",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-4-part-3",
+          "prompt": "Question 12: The shoes cost Jim",
+          "optionsJson": [
+            "A. £20.",
+            "B. £48.",
+            "C. £68."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 3 câu 12: B. £48..",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-4-part-3",
+          "prompt": "Question 13: Jim says Sarah should take",
+          "optionsJson": [
+            "A. a jacket.",
+            "B. a sweater.",
+            "C. a sun hat."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 3 câu 13: C. a sun hat..",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-4-part-3",
+          "prompt": "Question 14: How many T-shirts should Sarah take?",
+          "optionsJson": [
+            "A. one",
+            "B. five",
+            "C. seven"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 3 câu 14: B. five.",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-5-test-4-part-3",
+          "prompt": "Question 15: Sarah should take her phone because she may want to",
+          "optionsJson": [
+            "A. phone the hotel.",
+            "B. phone home.",
+            "C. phone for help."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 5 Test 4 Part 3 câu 15: C. phone for help..",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-6-test-1",
+      "order": 5,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 6 – Test 1 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 6,
+        "testNumber": 1,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-6-test-1-part-1",
+          "title": "KET 6 – Test 1 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-6/test-1-part-1.mp3",
+          "transcript": "Now look at the instructions for Part One.\n[pause]\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. For questions 1—5, put a tick under\nthe right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is thirty, so there is a tick in box C.\nNow we are ready to start. Look at question one.\n[pause]\nOne. What must the man turn off?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nLet's go or we'll be late. Did you turn off the lights upstairs?\nYes, but wait a minute — I can hear the radio in the kitchen.\nOh dear. That's the television. I was watching the news. Can you go\nand turn it off and I'll start the car?\n0K.\nNow listen again.\n[repeat]\n[pause]\nTwo. Where's the girl's pen?\nGirl:\nBoy:\nGirl:\nBoy:\n[pause]\nWhere's my blue pen? I'm sure I put it in my bag.\nOh, sorry. I used it to do my homework and I left it on the table in\nthe kitchen.\nI can't see it.\nOh, I know, it's by the phone — I used it again to take a message and\nforgot to put it back in your bag. I'll get it for you.\nNow listen again.\n[repeat]\n[pause]\nThree. What will the boy do this evening?\nWoman:\nBoy:\nWoman:\nBoy:\n[pause]\nAre you going to practise your guitar with your friends here this\nevening?\nMatthew's playing in a football match tonight so we're going to do it\ntomorrow.\nWill you wash the car for me then? It's very dirty.\nSorry, Mum, I'm going to go and watch Matthew play. I'll do the car\nfor you at the weekend.\nNow listen again.\n[repeat]\n[pause]\nFour. What animals did they see on their holiday?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nDid you see any monkeys when you were on holiday in Kenya?\nLots of them! But we weren't so lucky with the lions.\nOh, that's a pity! What about elephants?\nNot this time, but we're going back next year so maybe we'll see\nsome elephants then.\nNow listen again.\n[pause]\nFive. What does the man want to buy?\nMan:\nDo you think this sweater will look nice with my jacket?\nWoman: The colour isn't quite right. What about that lovely blue shirt over\nMan:\nthere?\nIt is nice, but I've got lots of shirts already. I need something warm\nto wear under my jacket.\nWoman: Well, let's look in another shop then.\n[pause]\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part One.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-6-test-1-part-2",
+          "title": "KET 6 – Test 1 – Part 2 (Questions 6–10)",
+          "content": "Listen to David and Eva talking about a school art lesson. Where did they and their friends go to draw their pictures? (Example: 0. David – E. museum)",
+          "audioUrl": "/assets/audio/ket-6/test-1-part-2.mp3",
+          "transcript": "look at Part Two.\n[pause]\nListen to David and Eva talking about a school art lesson. Where did they and\ntheir friends go to draw their pictures? For questions 6—10, write a letter, A—H,\nnext to each person. You will hear the conversation twice.\n[pause]\nDavid:\nEva:\nDavid:\nEva:\nDavid:\nEva:\nDavid:\nEva:\nDavid:\nEva:\n[pause]\nI really enjoyed the art lesson yesterday, Eva.\nMe too, David. I liked going into the city to draw different places. Is\nthis your picture of the museum?\nYes. What did you draw?\nI couldn't decide between the castle and the market. In the end, I\ndid a drawing of people buying vegetables. Do you know what Luke\ndrew?\nYes, I met him in a café after the lesson. His picture was of some\npeople in the park having a picnic.\nI know Mary loves drawing water. Did she go to the river?\nShe went to the sports centre and drew some children having a\nswimming lesson. What about Patrick?\nWe were walking to the market together but then he saw someone\ncleaning windows in the bank and he stopped to draw that.\nCristina is the best artist. I saw her in Bridge Street sitting at a table\nhaving a drink. She was drawing a waiter talking to a customer. The\npicture looked really good.\nWhat a great an lesson!\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part Two.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-6-test-1-part-3",
+          "title": "KET 6 – Test 1 – Part 3 (Questions 11–15)",
+          "content": "Listen to Dawn talking about her trip to California. (Example: 0. Dawn went to California – A. last week.)",
+          "audioUrl": "/assets/audio/ket-6/test-1-part-3.mp3",
+          "transcript": "look at Part Three.\n[pause]\nListen to Dawn talking about her trip to California. For questions 11—15, tick A,\nB or C. You will hear the conversation twice. Look at questions 11—15 now. You\nhave 20 seconds.\n[pause]\nNow listen to the conversation.\nMan:\nDawn:\nMan:\nDawn:\nMan:\nDawn:\nMan:\nDawn:\nMan:\nHello, Dawn, I haven't seen you for weeks.\nWell, last month I went to California for a concert.\nHow did you get the concert ticket?\nMy computer wasn't working, so I couldn't use the internet, and the\npost takes too long, so I called the ticket office and booked one that\nway.\nReally? Was your plane ticket expensive?\nWell, most people pay three hundred and fifty pounds, but my\nstudent ticket was only two hundred and thirty pounds. Even flights\nbooked on the internet cost three hundred pounds.\nGreat! Did you stay in a student hotel?\nI was so lucky! My mother's old schoolfriend let me use her\napartment. That was nicer than going to a student place or a\ncampsite.\nTell me about the concert.\nDawn:\nMan:\nDawn:\nMan:\n[pause]\nWell, one group didn't come so it finished an hour early. That made\nme angry! But the music was great and very loud - I loved it!\nDid you go to the beach?\nWell, it was a long bus trip to get there so I only went once. Anyway,\nI spent most days buying clothes.\nIt all sounds great!\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part Three.",
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-1-part-1",
+          "prompt": "Question 1: What must the man turn off?",
+          "mediaUrl": "/assets/images/listening/ket-6-t1-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 1 câu 1: A.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-1-part-1",
+          "prompt": "Question 2: Where's the girl's pen?",
+          "mediaUrl": "/assets/images/listening/ket-6-t1-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 1 câu 2: C.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-1-part-1",
+          "prompt": "Question 3: What will the boy do this evening?",
+          "mediaUrl": "/assets/images/listening/ket-6-t1-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 1 câu 3: B.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-1-part-1",
+          "prompt": "Question 4: What animals did they see on their holiday?",
+          "mediaUrl": "/assets/images/listening/ket-6-t1-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 1 câu 4: C.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-1-part-1",
+          "prompt": "Question 5: What does the man want to buy?",
+          "mediaUrl": "/assets/images/listening/ket-6-t1-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 1 câu 5: C.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-1-part-2",
+          "prompt": "Question 6: Eva",
+          "optionsJson": [
+            "A. bank",
+            "B. café",
+            "C. castle",
+            "D. market",
+            "E. museum",
+            "F. park",
+            "G. river",
+            "H. swimming pool"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 2 câu 6 (Eva): D. market.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-1-part-2",
+          "prompt": "Question 7: Luke",
+          "optionsJson": [
+            "A. bank",
+            "B. café",
+            "C. castle",
+            "D. market",
+            "E. museum",
+            "F. park",
+            "G. river",
+            "H. swimming pool"
+          ],
+          "correctAnswer": "F",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 2 câu 7 (Luke): F. park.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-1-part-2",
+          "prompt": "Question 8: Mary",
+          "optionsJson": [
+            "A. bank",
+            "B. café",
+            "C. castle",
+            "D. market",
+            "E. museum",
+            "F. park",
+            "G. river",
+            "H. swimming pool"
+          ],
+          "correctAnswer": "H",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 2 câu 8 (Mary): H. swimming pool.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-1-part-2",
+          "prompt": "Question 9: Patrick",
+          "optionsJson": [
+            "A. bank",
+            "B. café",
+            "C. castle",
+            "D. market",
+            "E. museum",
+            "F. park",
+            "G. river",
+            "H. swimming pool"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 2 câu 9 (Patrick): A. bank.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-1-part-2",
+          "prompt": "Question 10: Cristina",
+          "optionsJson": [
+            "A. bank",
+            "B. café",
+            "C. castle",
+            "D. market",
+            "E. museum",
+            "F. park",
+            "G. river",
+            "H. swimming pool"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 2 câu 10 (Cristina): B. café.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-1-part-3",
+          "prompt": "Question 11: Dawn booked the concert ticket",
+          "optionsJson": [
+            "A. on the internet.",
+            "B. over the phone.",
+            "C. by post."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 3 câu 11: B. over the phone..",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-1-part-3",
+          "prompt": "Question 12: Dawn's plane ticket cost",
+          "optionsJson": [
+            "A. £230.",
+            "B. £300.",
+            "C. £350."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 3 câu 12: A. £230..",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-1-part-3",
+          "prompt": "Question 13: Dawn stayed in",
+          "optionsJson": [
+            "A. a student hotel.",
+            "B. a family friend's home.",
+            "C. a campsite."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 3 câu 13: B. a family friend's home..",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-1-part-3",
+          "prompt": "Question 14: Dawn thought the concert was",
+          "optionsJson": [
+            "A. not very good.",
+            "B. too short.",
+            "C. too noisy."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 3 câu 14: B. too short..",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-1-part-3",
+          "prompt": "Question 15: Most of the time, Dawn was",
+          "optionsJson": [
+            "A. on the beach.",
+            "B. on a tour bus.",
+            "C. in the shops."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 1 Part 3 câu 15: C. in the shops..",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-6-test-2",
+      "order": 6,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 6 – Test 2 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 6,
+        "testNumber": 2,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-6-test-2-part-1",
+          "title": "KET 6 – Test 2 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-6/test-2-part-1.mp3",
+          "transcript": "Now look at the instructions for Part One.\n[pause]\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. For questions 1—5, put a tick under\nthe right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is thirty, so there is a tick in box C.\nNow we are ready to start. Look at question one.\n[pause]\nOne. Which day is the man's appointment?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nI'd like to make an appointment to see Dr Owen tomorrow morning, please.\nThat's Thursday. He's not free at all tomorrow. What about Friday\nafternoon? If not, it will have to be Monday morning.\nI can't come any afternoon. I suppose I'll have to have the morning\nappointment then.\n0K, we'll see you at nine. What's your ...\nNow listen again.\n[repeat]\n[pause]\nTwo. What is the woman going to eat?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nI'm going to have chicken and salad. What would you like?\nIJm, the soup looks good, but the weather's a bit too warm for\nanything hot.\nWhy don't you have sandwiches?\nThey don't look very nice. I think I'll have the same as you.\nNow listen again.\n[repeat]\n[pause]\np ART 2\nThree. Which train will the woman take?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWhen is the next train to Ashford?\nI'm afraid you're just too late for the eleven thirty. The next one is\ntwelve forty-five, but you'll have to change trains. The two fifteen is\nquicker because it goes straight to Ashford.\nI don't mind changing trains — I'll have a return ticket, please.\nThere you are.\nNow listen again.\n[repeat]\n[pause]\nFour. How much did the man pay for the camera?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nI've bought a new camera.\nIt looks expensive. Cameras like that cost about a hundred and fifty\npounds, don't they?\nThis was a hundred and seventy-five pounds but the man in the\nshop took fifteen pounds off the price because it was in the shop\nwindow and there was no box for it.\nA hundred and sixty pounds is still a lot of money. I hope it takes\ngood pictures!\nNow listen again.\n[repeat]\n[pause]\nFive. Which race did the girl win?\nGirl:\nBoy:\nGirl:\nBoy:\n[pause]\nWere you at the sports competition on Saturday?\nYes. I saw you come first in your bicycle race. But your best sport is\nswimming, isn't it?\nYes — but I was second in that. Next year I'm going to try running in\nthe eight hundred metres too.\nWow! You are good at sports!\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part One.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-6-test-2-part-2",
+          "title": "KET 6 – Test 2 – Part 2 (Questions 6–10)",
+          "content": "Listen to Rosie talking to a friend about places for a party. What is the problem with each place? (Example: 0. University Hotel – G. old)",
+          "audioUrl": "/assets/audio/ket-6/test-2-part-2.mp3",
+          "transcript": "look at Part Two.\n[pause]\nListen to Rosie talking to a friend about places fora party. What is the problem\nwith each place? For questions 6—10, write a letter, A—H, next to each place. You\nwill hear the conversation twice.\n[pause]\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\n[pause]\nHave you found a room for your birthday party yet, Rosie?\nYes, at the University Hotel. It's old but the room's nice and big.\nDid you look at any other places?\nYes, five! And there was something wrong with all of them!\nWhy didn't you like Brown's Café?\nI loved it but they're putting in a new kitchen so they won't be open\nfor two months.\nOh. And the Rivers Hotel? It was very cold when I went there last\nyear.\nIt's quite warm now but it's not very clean!\nPity! What about the Bridge Restaurant? Or is it too dark there?\nNo, but the problem is none of their rooms is free on my birthday.\nAnd it's expensive.\nNot really, but the Garden House is.\nOh yes, I know! I had a great dinner party at the Opera Café last\nweek.\nIt's fine for a dinner but it's not big enough for a party.\nSo, the University Hotel it is then?\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part Two.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-6-test-2-part-3",
+          "title": "KET 6 – Test 2 – Part 3 (Questions 11–15)",
+          "content": "Listen to Joe asking about a French language course. (Example: 0. Lessons for beginners are on – B. Wednesday.)",
+          "audioUrl": "/assets/audio/ket-6/test-2-part-3.mp3",
+          "transcript": "look at Part Three.\n[pause]\nListen to Joe asking about a French language course. For questions 11—15, tick\nA, B or C. You will hear the conversation twice. Look at questions 11—15 now.\nYou have 20 seconds.\n[pause]\nNow listen to the conversation.\nJoe:\nWoman:\nJoe:\nWoman:\nHello. I'd like some information about French courses, please.\nCertainly. Beginners classes are on Wednesdays, other classes are\non Mondays or Fridays.\nI'm a beginner and I'm going to France on holiday. I want to speak\nto people in shops and read information in museums and other\nplaces.\nDo 'French for Tourists' then. It'll be better than our Business class\nand you want more than French Conversation.\nJoe:\nWoman:\nJoe:\nWoman:\nJoe:\nWoman:\nJoe:\nWoman:\nJoe:\nWoman:\n[pause]\nGreat. I can only come in the evening.\nFine, it starts at half past six, there's a break at quarter past seven\nand you go on until half past eight.\nIs it a big class?\nWe never have fewer than nine students or more than fifteen and .\nlet me see, there are fourteen at the moment, so with you, the class\nwill be full.\n0K. What about the coursebook?\nYou'll get that in the first class and a special notebook. Bring a\ndictionary — that's always useful.\nFine. Oh, how much is the course?\nIt's a hundred and seventy pounds for people from outside the city,\nbut it's twenty-five pounds less, or a hundred and forty-five pounds,\nif you live here.\nOh, I do.\nGood. So let me just take your name ...\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part Three.",
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-2-part-1",
+          "prompt": "Question 1: Which day is the man's appointment?",
+          "mediaUrl": "/assets/images/listening/ket-6-t2-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 1 câu 1: C.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-2-part-1",
+          "prompt": "Question 2: What is the woman going to eat?",
+          "mediaUrl": "/assets/images/listening/ket-6-t2-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 1 câu 2: B.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-2-part-1",
+          "prompt": "Question 3: Which train will the woman take?",
+          "mediaUrl": "/assets/images/listening/ket-6-t2-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 1 câu 3: B.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-2-part-1",
+          "prompt": "Question 4: How much did the man pay for the camera?",
+          "mediaUrl": "/assets/images/listening/ket-6-t2-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 1 câu 4: B.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-2-part-1",
+          "prompt": "Question 5: Which race did the girl win?",
+          "mediaUrl": "/assets/images/listening/ket-6-t2-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 1 câu 5: A.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-2-part-2",
+          "prompt": "Question 6: Brown's Café",
+          "optionsJson": [
+            "A. closed",
+            "B. cold",
+            "C. dark",
+            "D. dirty",
+            "E. expensive",
+            "F. full",
+            "G. old",
+            "H. small"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 2 câu 6 (Brown's Café): A. closed.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-2-part-2",
+          "prompt": "Question 7: Rivers Hotel",
+          "optionsJson": [
+            "A. closed",
+            "B. cold",
+            "C. dark",
+            "D. dirty",
+            "E. expensive",
+            "F. full",
+            "G. old",
+            "H. small"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 2 câu 7 (Rivers Hotel): D. dirty.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-2-part-2",
+          "prompt": "Question 8: Bridge Restaurant",
+          "optionsJson": [
+            "A. closed",
+            "B. cold",
+            "C. dark",
+            "D. dirty",
+            "E. expensive",
+            "F. full",
+            "G. old",
+            "H. small"
+          ],
+          "correctAnswer": "F",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 2 câu 8 (Bridge Restaurant): F. full.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-2-part-2",
+          "prompt": "Question 9: Garden House",
+          "optionsJson": [
+            "A. closed",
+            "B. cold",
+            "C. dark",
+            "D. dirty",
+            "E. expensive",
+            "F. full",
+            "G. old",
+            "H. small"
+          ],
+          "correctAnswer": "E",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 2 câu 9 (Garden House): E. expensive.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-2-part-2",
+          "prompt": "Question 10: Opera Café",
+          "optionsJson": [
+            "A. closed",
+            "B. cold",
+            "C. dark",
+            "D. dirty",
+            "E. expensive",
+            "F. full",
+            "G. old",
+            "H. small"
+          ],
+          "correctAnswer": "H",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 2 câu 10 (Opera Café): H. small.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-2-part-3",
+          "prompt": "Question 11: The best class for Joe is",
+          "optionsJson": [
+            "A. French Conversation.",
+            "B. Business French.",
+            "C. French for Tourists."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 3 câu 11: C. French for Tourists..",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-2-part-3",
+          "prompt": "Question 12: Joe's class begins at",
+          "optionsJson": [
+            "A. 6.30.",
+            "B. 7.15.",
+            "C. 8.30."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 3 câu 12: A. 6.30..",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-2-part-3",
+          "prompt": "Question 13: How many other students will there be in Joe's class?",
+          "optionsJson": [
+            "A. 9",
+            "B. 14",
+            "C. 15"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 3 câu 13: B. 14.",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-2-part-3",
+          "prompt": "Question 14: What should Joe take to his first class?",
+          "optionsJson": [
+            "A. a dictionary",
+            "B. a coursebook",
+            "C. a notebook"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 3 câu 14: A. a dictionary.",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-2-part-3",
+          "prompt": "Question 15: Joe will pay",
+          "optionsJson": [
+            "A. £25.",
+            "B. £145.",
+            "C. £170."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 2 Part 3 câu 15: B. £145..",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-6-test-3",
+      "order": 7,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 6 – Test 3 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 6,
+        "testNumber": 3,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-6-test-3-part-1",
+          "title": "KET 6 – Test 3 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-6/test-3-part-1.mp3",
+          "transcript": "Now look at the instructions for Part One.\n[pause]\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. For questions 1—5, put a tick under\nthe right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is thirty, so there is a tick in box C.\nNow we are ready to start. Look at question one.\n[pause]\nOne. Where is the photograph now?\nMan:\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWhere's our photograph gone?\nI put it on the wall next to the window. It didn't look good where you\nput it above the cupboard.\nBut you can't see it by the window. Shall I put it next to the phone?\nIt'll fall off there. Let's leave it where it is.\n0K then.\nNow listen again.\n[repeat]\n[pause]\nTwo. When can Suzy come to dinner?\nDiane:\nSuzy:\nDiane:\nSuzy:\n[pause]\nHello, Suzy. It's Diane. I'm just calling to see if you're free for dinner\nnext Saturday, the ninth, or the Saturday after, the sixteenth.\nThe ninth is fine. We're away from the sixteenth until the twenty-third.\nSo, next weekend then.\nYes, that will be lovely. What time ...\nNow listen again.\n[repeat]\n[pause]\nThree. Where did Jane go on holiday?\nBoy:\nJane:\nBoy:\nJane:\n[pause]\nDid you go camping again this year, Jane?\nOur tent is too old so we stayed with my Aunt Vera. She lives in an\napartment by the beach. I don't like swimming but we went walking\nand horse riding a lot. It was great!\nDoesn't your aunt live in the mountains?\nShe moved last year.\nNow listen again.\n[repeat]\n[pause]\nFour. What has Maria hurt?\nMan:\nMaria:\nMan:\nMaria:\n[pause]\nAre you all right, Maria? What's wrong with your neck?\nAh, I've just fallen over in the snow and I've got a terrible pain in my\narm, not my neck.\nGive me your hand and I'll help you up.\n0K. Thanks.\nNow listen again.\n[pause]\nFive. What time will Clare meet Jack at the station?\nClare:\nJack:\nClare:\nJack:\n[pause]\nWhat time will you arrive at the station, Jack? I'll come and meet\nyou.\nWell, Clare, the train leaves London at half past four.\nSo you should be here at quarter to six.\nThat's right. It takes one hour and fifteen minutes.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part One.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-6-test-3-part-2",
+          "title": "KET 6 – Test 3 – Part 2 (Questions 6–10)",
+          "content": "Listen to Diana talking to a friend about the days they can do some courses. (Example: 0. Monday – F. Guitar)",
+          "audioUrl": "/assets/audio/ket-6/test-3-part-2.mp3",
+          "transcript": "look at Part Two.\n[pause]\nListen to Diana talking to a friend about the days they can do some courses.\nFor questions 6—10, write a letter, A—H, next to each day. You will hear the\nconversation twice.\n[pause]\nMan:\nDiana:\nMan:\nDiana:\nMan:\nDiana:\nMan:\nDiana:\nMan:\nDiana:\nMan:\nDiana:\n[pause]\nHello, Diana. I've just got this information about some new evening\ncourses. On Monday evenings, they've got some guitar classes.\nI'm busy on Mondays. What can you do on Tuesdays?\nWell, there's a course to teach you how to make easy meals from\ndifferent parts of the world. The teacher's Terry Wood. He's in the\nrestaurant business.\nThat sounds good. What about Wednesdays?\nThat class is about the cinema in Italy and France.\nOh, I'd like that. Is there a course for you — something on business\nperhaps?\nWell, on Thursdays, there's one looking at different companies\naround the world. If you do it, you spend a lot of time on the college\ncomputers, which is good.\nOh.\nThere's another interesting course on Friday. You learn about the\nmoon and all the different stars.\nReally? Is there anything on Saturday?\nYes, then you can learn about the lives and work of the world's\ngreatest painters.\nI think the Wednesday course sounds best.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Two.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-6-test-3-part-3",
+          "title": "KET 6 – Test 3 – Part 3 (Questions 11–15)",
+          "content": "Listen to a girl asking for information about a coach trip to Edinburgh. (Example: 0. The girl wants to go to Edinburgh – C. tomorrow morning.)",
+          "audioUrl": "/assets/audio/ket-6/test-3-part-3.mp3",
+          "transcript": "look at Part Three.\n[pause]\nListen to a girl asking for information about a coach trip to Edinburgh. For\nquestions 11—15, tick A, B or C. You will hear the conversation twice. Look at\nquestions 11—15 now. You have 20 seconds.\n[pause]\nNow listen to the conversation.\nGirl:\nMan:\nGirl:\nMan:\nGirl:\nMan:\nGirl:\nMan:\nGirl:\nGood morning. Can I book a coach trip to Edinburgh?\nYes, there are two every day, morning and afternoon.\nTomorrow morning, please. It's my free day. How much is it?\nIt's nine pounds for adults, five for children, and seven for students.\nThat's good. I'm at the university. Here's the money and my student\ncard.\nThanks. Here's your ticket.\nWhere can I catch the coach?\nIn Bridge Street or outside the Grand Hotel, or there's a stop at the\nlibrary if you want to wait there.\nGood idea, I'll do that. What time does it leave?\nMan:\nGirl:\nMan:\nGirl:\nMan:\nGirl:\n[pause]\nIt leaves Bridge Street at quarter to nine and gets to you at five to\nnine. It takes ten minutes going through town.\nIs there time to see the castle in Edinburgh?\nYes, we go there after the cathedral. We don't visit the shops or\nmuseums, I'm afraid.\nFine. How long is the trip?\nThe journey there and back is about two and a quarter hours and\nyou spend two hours in Edinburgh. So that's four hours and fifteen\nminutes. You'll be back by lunchtime.\nGreat!\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Three.",
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-3-part-1",
+          "prompt": "Question 1: Where is the photograph now?",
+          "mediaUrl": "/assets/images/listening/ket-6-t3-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 1 câu 1: C.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-3-part-1",
+          "prompt": "Question 2: When can Suzy come to dinner?",
+          "mediaUrl": "/assets/images/listening/ket-6-t3-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 1 câu 2: A.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-3-part-1",
+          "prompt": "Question 3: Where did Jane go on holiday?",
+          "mediaUrl": "/assets/images/listening/ket-6-t3-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 1 câu 3: B.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-3-part-1",
+          "prompt": "Question 4: What has Maria hurt?",
+          "mediaUrl": "/assets/images/listening/ket-6-t3-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 1 câu 4: B.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-3-part-1",
+          "prompt": "Question 5: What time will Clare meet Jack at the station?",
+          "mediaUrl": "/assets/images/listening/ket-6-t3-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 1 câu 5: C.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-3-part-2",
+          "prompt": "Question 6: Tuesday",
+          "optionsJson": [
+            "A. Business Studies",
+            "B. Computer Studies",
+            "C. Cooking",
+            "D. Film Studies",
+            "E. Geography",
+            "F. Guitar",
+            "G. History of Art",
+            "H. The Night Sky"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 2 câu 6 (Tuesday): C. Cooking.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-3-part-2",
+          "prompt": "Question 7: Wednesday",
+          "optionsJson": [
+            "A. Business Studies",
+            "B. Computer Studies",
+            "C. Cooking",
+            "D. Film Studies",
+            "E. Geography",
+            "F. Guitar",
+            "G. History of Art",
+            "H. The Night Sky"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 2 câu 7 (Wednesday): D. Film Studies.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-3-part-2",
+          "prompt": "Question 8: Thursday",
+          "optionsJson": [
+            "A. Business Studies",
+            "B. Computer Studies",
+            "C. Cooking",
+            "D. Film Studies",
+            "E. Geography",
+            "F. Guitar",
+            "G. History of Art",
+            "H. The Night Sky"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 2 câu 8 (Thursday): A. Business Studies.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-3-part-2",
+          "prompt": "Question 9: Friday",
+          "optionsJson": [
+            "A. Business Studies",
+            "B. Computer Studies",
+            "C. Cooking",
+            "D. Film Studies",
+            "E. Geography",
+            "F. Guitar",
+            "G. History of Art",
+            "H. The Night Sky"
+          ],
+          "correctAnswer": "H",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 2 câu 9 (Friday): H. The Night Sky.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-3-part-2",
+          "prompt": "Question 10: Saturday",
+          "optionsJson": [
+            "A. Business Studies",
+            "B. Computer Studies",
+            "C. Cooking",
+            "D. Film Studies",
+            "E. Geography",
+            "F. Guitar",
+            "G. History of Art",
+            "H. The Night Sky"
+          ],
+          "correctAnswer": "G",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 2 câu 10 (Saturday): G. History of Art.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-3-part-3",
+          "prompt": "Question 11: The girl will pay",
+          "optionsJson": [
+            "A. £5.",
+            "B. £7.",
+            "C. £9."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 3 câu 11: B. £7..",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-3-part-3",
+          "prompt": "Question 12: The girl will get on the coach",
+          "optionsJson": [
+            "A. outside the library.",
+            "B. in front of the Grand Hotel.",
+            "C. in Bridge Street."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 3 câu 12: A. outside the library..",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-3-part-3",
+          "prompt": "Question 13: The coach will be at the girl's stop at",
+          "optionsJson": [
+            "A. 8.45 am.",
+            "B. 8.55 am.",
+            "C. 9.05 am."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 3 câu 13: B. 8.55 am..",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-3-part-3",
+          "prompt": "Question 14: In Edinburgh, the girl will visit",
+          "optionsJson": [
+            "A. the castle and shops.",
+            "B. the cathedral and museums.",
+            "C. the castle and cathedral."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 3 câu 14: C. the castle and cathedral..",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-3-part-3",
+          "prompt": "Question 15: The whole trip takes",
+          "optionsJson": [
+            "A. 2 hours.",
+            "B. 2¼ hours.",
+            "C. 4¼ hours."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 3 Part 3 câu 15: C. 4¼ hours..",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-6-test-4",
+      "order": 8,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 6 – Test 4 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 6,
+        "testNumber": 4,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-6-test-4-part-1",
+          "title": "KET 6 – Test 4 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-6/test-4-part-1.mp3",
+          "transcript": "Now look at the instructions for Part One.\n[pause]\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. For questions 1—5, put a tick under\nthe right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is thitty, so there is a tick in box C.\nNow we are ready to stan. Look at question one.\n[pause]\nOne. What is the man going to take to the repair shop?\nWoman:\nPete:\nWoman:\n[pause]\nWhat are you doing today, Pete?\nI'm going into town to get a better lamp for my desk. Then I'm going\nto the repair shop — my CD player is broken.\nDo you think they'll be able to make it work?\nYes. I took my old television there. It's as good as new now!\nNow listen again.\n[repeat]\n[pause]\nTwo. How will Nancy and Joe get to the spons centre?\nJoe:\nNancy:\nJoe:\nNancy:\n[pause]\nNancy, shall we go to the sports centre by car or by bus?\nI think we should walk, Joe. The traffic will be bad, and the walk will\nbe good for us.\nI suppose you're right. It's not that far. Can we get the bus back?\nLet's see how tired we are when we've finished.\nNow listen again.\n[repeat]\n[pause]\nThree. How much is the prize for the competition?\nGirl:\nMarco:\nGirl:\nMarco:\n[pause]\nWhat are you writing, Marco?\nIt's a story. I want to win a competition. I need three hundred\npounds for my holiday.\nHow much can you win?\nTwo hundred pounds. I've already got a hundred pounds, so if I win,\nI can go.\nNow listen again.\n[repeat]\n[pause]\nFour. What will the weather be like tomorrow lunchtime?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nHave you got the newspaper there? Can you read me the weather\nforecast for tomorrow? I hope it isn't going to rain for our picnic\nlunch.\n'There will be fog early in the day but it will go by the middle of the\nmorning, with winds from the east.'\nGreat!\nYes, but the wind will get stronger through the day.\nNow listen again.\n[repeat]\n[pause]\nFive. What time will they leave home?\nWoman:\nPaul:\nWoman:\nPaul:\n[pause]\nPaul, when do you want to go? It's seven thirty already.\nBe ready at ten to eight — we should leave then.\nYou booked the table for eight fifteen, didn't you?\nYes, and we mustn't be late.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part One.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-6-test-4-part-2",
+          "title": "KET 6 – Test 4 – Part 2 (Questions 6–10)",
+          "content": "Listen to Ben talking to his wife about the clothes in his suitcase. Which clothes will he wear each day? (Example: 0. Sunday – D. jeans)",
+          "audioUrl": "/assets/audio/ket-6/test-4-part-2.mp3",
+          "transcript": "look at Part Two.\n[pause]\nListen to Ben talking to his wife about the clothes in his suitcase. Which clothes\nwill he wear each day? For questions 6—10, write a letter, A—H, next to each day.\nYou will hear the conversation twice.\n[pause]\nBen's wife: You've packed so many clothes, Ben!\nBen:\nBen's wife:\nBen:\nBen's wife:\nBen:\nBen's wife:\nBen:\nBen's wife:\nBen:\nBen's wife:\nBen:\nBen's wife:\n[pause]\nWell, it is a business trip — and the weather will be different\neverywhere I go.\nI suppose on Sunday you'll travel in your jeans.\nYes. Then on Monday I'm going to meet the company boss, so I'll\nneed my suit then. I can't wear jeans.\nWhat's happening on Tuesday?\nI'm visiting a factory in the south, so I've packed these grey trousers.\nThey're light and I won't need a jacket — it'll be thirty-five degrees!\nOh! Then you're in the mountains on Wednesday.\nYes. A jacket won't be warm enough. I've got my coat for that day.\nAre you taking a sweater as well?\nThere isn't room in the suitcase. On Thursday I'll be by the sea, so\nI'm taking my swimming shorts.\nAnd what about Friday?\nI'm having lunch with some colleagues. I'll wear that blue shirt you\ngave me. Look, here it is, under the suit.\nOh good.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Two.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-6-test-4-part-3",
+          "title": "KET 6 – Test 4 – Part 3 (Questions 11–15)",
+          "content": "Listen to Duncan talking to a friend about a tennis course. (Example: 0. How long was the tennis course? – B. two days)",
+          "audioUrl": "/assets/audio/ket-6/test-4-part-3.mp3",
+          "transcript": "look at Part Three.\n[pause]\nListen to Duncan talking to a friend about a tennis course. For questions 11—15,\ntick A, B or C. You will hear the conversation twice. Look at questions 11—15\nnow. You have 20 seconds.\n[pause]\nNow listen to the conversation.\nGirl:\nDuncan:\nGirl:\nDuncan:\nGirl:\nDuncan:\nGirl:\nDuncan:\nGirl:\nHi Duncan. How was your tennis course at the weekend?\nWell, I was actually there for five days, not two.\nOh! Was the hotel nice?\nBeautiful! We were high up in the mountains. We looked down on\nthe lake, where we swam every morning, and across to the town on\nthe other side.\nWas the teacher good?\nExcellent. He's worked here in England for ages but he was born in\nCanada, so he speaks French and English.\nI'd like to do the course. Was it very expensive?\nIJm, the full price in the summer is two hundred and sixty-five\npounds, but it only cost me two hundred and five pounds because\nI'm a student. In the autumn it's less — a hundred and eighty-five\npounds.\nHmm. Did you have to buy anything special?\nDuncan:\nGirl:\nDuncan:\n[pause]\nI already had tennis clothes, and the hotel had racquets and balls,\nbut I got some new shoes because my old tennis ones were too\nsmall.\nWhat did you do in the evenings?\nSometimes we watched videos of tennis matches, but on the last\nnight we danced and sang songs in the hotel garden. That was\ngreat!\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Three.",
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-4-part-1",
+          "prompt": "Question 1: What is the man going to take to the repair shop?",
+          "mediaUrl": "/assets/images/listening/ket-6-t4-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 1 câu 1: A.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-4-part-1",
+          "prompt": "Question 2: How will Nancy and Joe get to the sports centre?",
+          "mediaUrl": "/assets/images/listening/ket-6-t4-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 1 câu 2: B.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-4-part-1",
+          "prompt": "Question 3: How much is the prize for the competition?",
+          "mediaUrl": "/assets/images/listening/ket-6-t4-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 1 câu 3: B.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-4-part-1",
+          "prompt": "Question 4: What will the weather be like tomorrow lunchtime?",
+          "mediaUrl": "/assets/images/listening/ket-6-t4-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 1 câu 4: C.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-6-test-4-part-1",
+          "prompt": "Question 5: What time will they leave home?",
+          "mediaUrl": "/assets/images/listening/ket-6-t4-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 1 câu 5: B.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-4-part-2",
+          "prompt": "Question 6: Monday",
+          "optionsJson": [
+            "A. blue shirt",
+            "B. coat",
+            "C. jacket",
+            "D. jeans",
+            "E. light trousers",
+            "F. shorts",
+            "G. suit",
+            "H. sweater"
+          ],
+          "correctAnswer": "G",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 2 câu 6 (Monday): G. suit.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-4-part-2",
+          "prompt": "Question 7: Tuesday",
+          "optionsJson": [
+            "A. blue shirt",
+            "B. coat",
+            "C. jacket",
+            "D. jeans",
+            "E. light trousers",
+            "F. shorts",
+            "G. suit",
+            "H. sweater"
+          ],
+          "correctAnswer": "E",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 2 câu 7 (Tuesday): E. light trousers.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-4-part-2",
+          "prompt": "Question 8: Wednesday",
+          "optionsJson": [
+            "A. blue shirt",
+            "B. coat",
+            "C. jacket",
+            "D. jeans",
+            "E. light trousers",
+            "F. shorts",
+            "G. suit",
+            "H. sweater"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 2 câu 8 (Wednesday): B. coat.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-4-part-2",
+          "prompt": "Question 9: Thursday",
+          "optionsJson": [
+            "A. blue shirt",
+            "B. coat",
+            "C. jacket",
+            "D. jeans",
+            "E. light trousers",
+            "F. shorts",
+            "G. suit",
+            "H. sweater"
+          ],
+          "correctAnswer": "F",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 2 câu 9 (Thursday): F. shorts.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-6-test-4-part-2",
+          "prompt": "Question 10: Friday",
+          "optionsJson": [
+            "A. blue shirt",
+            "B. coat",
+            "C. jacket",
+            "D. jeans",
+            "E. light trousers",
+            "F. shorts",
+            "G. suit",
+            "H. sweater"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 2 câu 10 (Friday): A. blue shirt.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-4-part-3",
+          "prompt": "Question 11: Duncan stayed in a hotel",
+          "optionsJson": [
+            "A. in a town.",
+            "B. near the sea.",
+            "C. in the mountains."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 3 câu 11: C. in the mountains..",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-4-part-3",
+          "prompt": "Question 12: Duncan's teacher comes from",
+          "optionsJson": [
+            "A. England.",
+            "B. France.",
+            "C. Canada."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 3 câu 12: C. Canada..",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-4-part-3",
+          "prompt": "Question 13: How much did Duncan pay for the course?",
+          "optionsJson": [
+            "A. £185",
+            "B. £205",
+            "C. £265"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 3 câu 13: B. £205.",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-4-part-3",
+          "prompt": "Question 14: Before the course, Duncan bought himself some tennis",
+          "optionsJson": [
+            "A. shoes.",
+            "B. clothes.",
+            "C. balls."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 3 câu 14: A. shoes..",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-6-test-4-part-3",
+          "prompt": "Question 15: On the last evening, there was",
+          "optionsJson": [
+            "A. a party.",
+            "B. a film show.",
+            "C. a tennis match."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 6 Test 4 Part 3 câu 15: A. a party..",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-7-test-1",
+      "order": 9,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 7 – Test 1 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 7,
+        "testNumber": 1,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-7-test-1-part-1",
+          "title": "KET 7 – Test 1 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-7/test-1-part-1.mp3",
+          "transcript": "Now, look at the instructions for Part One.\n[pause]\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. For questions 1 to 5, put a tick\nunder the right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is C.\nNow we are ready to start. Look at question one.\n[pause]\nOne. Which T-shirt does the woman buy?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nExcuse me, have you got any T-shirts for around El O?\nWe've got this one with a flower on for 28 and some with stars on\nfor E7.\nI'll take the first one you showed me.\n0K, I'll put that in a bag for you.\nNow listen again.\n[repeat]\n[pause]\nTwo. When is the girl's swimming lesson next week?\nGirl:\nMan:\nGirl:\nMan:\n[pause]\nWhat time are the swimming lessons next week? Are they at\nIO o'clock as usual?\nSorry, there's a swimming competition from 9 0'clock and it won't\nfinish until 11.\nWill my lesson start after that?\nOf course, all lessons will start as soon as the competition finishes.\nNow listen again.\n[repeat]\n[pause]\nThree. Which bus stop does the woman need?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nExcuse me, I want to catch a bus to go to the hospital. Which bus\ndo I need? Is it the one in front of the supermarket?\nBuses go to the sports centre from there. The one you want is by\nthe train station on West Street.\nOh, thank you very much.\nYou're welcome.\nNow listen again.\n[repeat]\n[pause]\nFour. Which is the man's raincoat?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nExcuse me, I left my raincoat on the bus. Did anyone find it?\nLet me see. We have a few raincoats. I've got one here. It's long\nand has a belt.\nOh, mine's short. I lost the belt, so it hasn't got one.\nOh yes, here it is. It's your lucky day!\nNow listen again.\n[repeat]\n[pause]\nFive. Which is the office manager?\nWoman:\nWoman 2:\nWoman:\nWoman 2:\n[pause]\nIs that the new office manager over there?\nOh yes, with the short hair. When I last saw her, her hair was long.\nAnd didn't she wear glasses as well?\nYes she did. She looks quite different now doesn't she?\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part One.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-7-test-1-part-2",
+          "title": "KET 7 – Test 1 – Part 2 (Questions 6–10)",
+          "content": "Listen to Amy and James talking about planning a birthday party. What job is each person going to do? (Example: 0. Chris – H. put up balloons)",
+          "audioUrl": "/assets/audio/ket-7/test-1-part-2.mp3",
+          "transcript": "look at Part Two.\n[pause]\nListen to Amy and James talking about planning a birthday party. What job is\neach person going to do? For questions 6 to 10, write a letter A to H next to\neach person. You will hear the conversation twice.\n[pause]\nAmy:\nJames:\nAmy:\nJames:\nJames:\nAmy:\nJames:\nAmy:\n[pause]\nAre we nearly ready for Sally's party, James? Chris is making the\ncake, of course.\nI know, it's going to be amazing! What are you doing Amy?\nI've found a nice room above a restaurant and I'm booking it\ntomorrow. There's space for fifty guests so we'll be fine. And what\nabout you, James? Are you getting the present?\nI'm no good at choosing presents, Amy! I'm going to call all Sally's\nfriends and ask them to come to the party. Oh, and I spoke to Claire\nyesterday.\nWhat's she doing? If she's free, she can put up some balloons.\nShe's thinking about the music, actually. I know Tom usually plans\nthe music, but this time he's bringing juice and lemonade. There was\na big discount at the supermarket so he got lots.\nExcellent! So, that just leaves Jane.\nShe's getting a pair of earrings we can all give Sally for her birthday.\nThat's a great idea. It's going to be an amazing party!\nNow listen again.\n[repeat]\n[pause)\nThat is the end of Part Two.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-7-test-1-part-3",
+          "title": "KET 7 – Test 1 – Part 3 (Questions 11–15)",
+          "content": "Listen to Jessica talking to Frank about a dance class. (Example: 0. What time does the class start? – B. 8 p.m.)",
+          "audioUrl": "/assets/audio/ket-7/test-1-part-3.mp3",
+          "transcript": "look at Part Three.\n[pause]\nListen to Jessica talking to Frank about a dance class. For questions 11 to 15,\ntick A, B or C. You will hear the conversation twice. Look at questions I I to 15\nnow. You have twenty seconds.\n[pause]\nNow listen to the conversation.\nJessica:\nFrank:\nJessica:\nFrank:\nJessica:\nFrank:\nJessica:\nFrank:\nHi Frank. Are you coming to the dance class at eight o'clock this\nevening?\nHi Jessica. Yes, I finish work at half past seven, but I need to be\nhome by nine. How long is the class?\nOh don't worry. The class is forty-five minutes long, not an hour.\nSome people stay later to do half an hour extra exercise, but you\ndon't have to.\n0K. What do I need to bring?\nJust wear comfortable sports clothes. You can leave your trainers\nat home, because the teacher doesn't want us to wear shoes. And\nbring lots to drink.\nI'm not very fit. Is that a problem?\nNo, there are people of all ages there and lots of them aren't very fit.\nBut tell the teacher if you have never done dance classes before.\nAre the classes expensive?\nJessica:\nFrank:\nJessica:\nFrank:\n[pause]\nThe price has just changed from five pounds to six pounds. It's still\na good price, though, because other classes at the sports centre\ncost eight pounds.\n0K, shall I come to your house at half past seven?\nI'm going straight from college. There's a café in the sports centre\nso let's meet there.\n0K, see you later.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Three.",
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-1-part-1",
+          "prompt": "Question 1: Which T-shirt does the woman buy?",
+          "mediaUrl": "/assets/images/listening/ket-7-t1-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 1 câu 1: A.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-1-part-1",
+          "prompt": "Question 2: When is the girl's swimming lesson next week?",
+          "mediaUrl": "/assets/images/listening/ket-7-t1-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 1 câu 2: C.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-1-part-1",
+          "prompt": "Question 3: Which bus stop does the woman need?",
+          "mediaUrl": "/assets/images/listening/ket-7-t1-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 1 câu 3: A.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-1-part-1",
+          "prompt": "Question 4: Which is the man's raincoat?",
+          "mediaUrl": "/assets/images/listening/ket-7-t1-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 1 câu 4: B.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-1-part-1",
+          "prompt": "Question 5: Which is the office manager?",
+          "mediaUrl": "/assets/images/listening/ket-7-t1-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 1 câu 5: C.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-1-part-2",
+          "prompt": "Question 6: Amy",
+          "optionsJson": [
+            "A. book the room",
+            "B. buy a present",
+            "C. buy party food",
+            "D. get drinks",
+            "E. invite guests",
+            "F. make cake",
+            "G. plan the music",
+            "H. put up balloons"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 2 câu 6 (Amy): A. book the room.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-1-part-2",
+          "prompt": "Question 7: James",
+          "optionsJson": [
+            "A. book the room",
+            "B. buy a present",
+            "C. buy party food",
+            "D. get drinks",
+            "E. invite guests",
+            "F. make cake",
+            "G. plan the music",
+            "H. put up balloons"
+          ],
+          "correctAnswer": "E",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 2 câu 7 (James): E. invite guests.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-1-part-2",
+          "prompt": "Question 8: Claire",
+          "optionsJson": [
+            "A. book the room",
+            "B. buy a present",
+            "C. buy party food",
+            "D. get drinks",
+            "E. invite guests",
+            "F. make cake",
+            "G. plan the music",
+            "H. put up balloons"
+          ],
+          "correctAnswer": "G",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 2 câu 8 (Claire): G. plan the music.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-1-part-2",
+          "prompt": "Question 9: Tom",
+          "optionsJson": [
+            "A. book the room",
+            "B. buy a present",
+            "C. buy party food",
+            "D. get drinks",
+            "E. invite guests",
+            "F. make cake",
+            "G. plan the music",
+            "H. put up balloons"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 2 câu 9 (Tom): D. get drinks.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-1-part-2",
+          "prompt": "Question 10: Jane",
+          "optionsJson": [
+            "A. book the room",
+            "B. buy a present",
+            "C. buy party food",
+            "D. get drinks",
+            "E. invite guests",
+            "F. make cake",
+            "G. plan the music",
+            "H. put up balloons"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 2 câu 10 (Jane): B. buy a present.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-1-part-3",
+          "prompt": "Question 11: The class takes",
+          "optionsJson": [
+            "A. half an hour.",
+            "B. three quarters of an hour.",
+            "C. an hour."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 3 câu 11: B. three quarters of an hour..",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-1-part-3",
+          "prompt": "Question 12: What doesn't Frank need to take?",
+          "optionsJson": [
+            "A. trainers",
+            "B. sports clothes",
+            "C. drink"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 3 câu 12: A. trainers.",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-1-part-3",
+          "prompt": "Question 13: The teacher needs to know",
+          "optionsJson": [
+            "A. if people are beginners.",
+            "B. how fit people are.",
+            "C. people's age."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 3 câu 13: A. if people are beginners..",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-1-part-3",
+          "prompt": "Question 14: The normal price of classes is",
+          "optionsJson": [
+            "A. £5.",
+            "B. £6.",
+            "C. £8."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 3 câu 14: B. £6..",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-1-part-3",
+          "prompt": "Question 15: They will meet",
+          "optionsJson": [
+            "A. at Jessica's house.",
+            "B. at college.",
+            "C. in the café."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 1 Part 3 câu 15: C. in the café..",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-7-test-2",
+      "order": 10,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 7 – Test 2 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 7,
+        "testNumber": 2,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-7-test-2-part-1",
+          "title": "KET 7 – Test 2 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-7/test-2-part-1.mp3",
+          "transcript": "Now, look at the instructions for Part One.\n[pause]\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. For questions 1 to 5, put a tick\nunder the right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is C.\nNow we are ready to start. Look at question one.\n[pause]\nOne. What does the woman order?\nMan:\nAre you ready to order?\nWoman: The burger looks good. Does it come with anything?\nMan:\nYou can have it with salad or chips. If you'd like both, it's a bit extra.\nWoman: I'll do that. I don't mind paying a bit more.\n[pause]\nNow listen again.\n[repeat]\n[pause]\nTwo. What size boots is the woman going to try on next?\nWoman: Do you have these boots in a bigger size? I've tried them in a thifty-\nMan:\nWoman:\nMan:\nseven, but they're too small.\nDo you want to try them in a thirty-eight or a thirty-nine? I can get\nthem for you.\nI think the thirty-nine will be too big.\n0K. I'll be back in a moment.\nNow listen again.\n[repeat]\n[pause]\nThree. Where will the man get off the bus?\nMan:\nI'm going to the college. Where should I get off the bus?\nWoman: There's a stop by the supermarket and another next to the park.\nMan:\nWoman:\n[pause]\nThey're both near the college.\nI've got plenty of time, so the stop by the park is best. I can go for a\nwalk first before I go to the college.\n0K, I'll tell you when we get there.\nNow listen again.\n[repeat]\n[pause]\nFour. How many books does the boy want to bomow now?\nBoy:\nWoman:\nBoy:\nWoman:\n[pause]\nCan I borrow these three books, please?\nLet me see. You have already borrowed six books and you can't\nborrow more than eight.\nThat's 0K. I have two books to retum as well.\n0K, please return those books first before you borrow any more.\nNow listen again.\n[repeat]\n[pause]\nFive. What job does Mark's brother do?\nWoman:\nMark:\nWoman:\nMark:\n[pause]\nMark, does your brother still work at that expensive hotel?\nHe's still there but he's not a receptionist any more.\nReally? Why not? He was really good at it!\nI know! He's a waiter at the moment, and he hopes to be a chef one\nday, because he really loves cooking.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part One.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-7-test-2-part-2",
+          "title": "KET 7 – Test 2 – Part 2 (Questions 6–10)",
+          "content": "Listen to Emily and John talking about activities they did last weekend. Which activity did each person do? (Example: 0. John – C. fishing)",
+          "audioUrl": "/assets/audio/ket-7/test-2-part-2.mp3",
+          "transcript": "look at Part Two.\n[pause]\nListen to Emily and John talking about activities they did last weekend. Which\nactivity did each person do? For questions 6 to 10, write a letter A to H next to\neach person. You will hear the conversation twice.\n[pause]\nEmily:\nJohn:\nEmily:\nJohn:\nEmily:\nJohn:\nEmily:\nJohn:\nEmily:\n[pause)\nDid you have a good weekend, John? I heard you went on a\nsailing trip.\nIt was too expensive, so I just went fishing. I saw Pete on his bike a\nlot. He went all the way to the beach! What did you do, Emily?\nI played tennis with my brother. I wanted to play basketball, but I\ncouldn't find anyone to play with.\nWhy didn't you ask Jenny? Oh no, that's right, she was busy at the\npark. There was a skateboarding competition.\nI hope she won a prize. Did you hear about Joe? He broke his leg\nplaying football!\nOh no. that will stop him going swimming with me next weekend!\nAre you going to the beach? I'll come with you — I love it there.\n0K, we can ask Andy as well. He played a lot of table-tennis\nthis weekend, but he says he wants to do something outside\nnext weekend.\nGreat, I'll ask him if he wants to come. We can go to East Beach.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Two.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-7-test-2-part-3",
+          "title": "KET 7 – Test 2 – Part 3 (Questions 11–15)",
+          "content": "Listen to Suzy talking to a friend about a new shop. (Example: 0. When did the new shop open? – B. yesterday)",
+          "audioUrl": "/assets/audio/ket-7/test-2-part-3.mp3",
+          "transcript": "look at Part Three.\n[pause]\nListen to Suzy talking to a friend about a new shop. For questions 11 to 15, tick\nA, B or C. You will hear the conversation twice. Look at questions 11 to 15 now.\nYou have twenty seconds.\n[pause)\nNow listen to the conversation.\nSuzy:\nWoman:\nSuzy:\nWoman:\nSuzy:\nWoman:\nA new clothes shop opened in the town last week. I went there\nyesterday and I'm going back again today!\nDo you mean the one near your college, Suzy?\nThat's been there a long time, in fact they're opening another one\nin the shopping centre. The one I'm talking about is across the road\nfrom the newsagent's.\nWhat does it sell?\nIt sells shoes and boots as well as clothes. The only thing missing\nis bags!\nWhat time does it open?\nSuzy:\nWoman:\nSuzy:\nWoman:\nSuzy:\nWoman:\n[pause)\nIt's normally open from ten 'til six, but it stays open until eight p.m.\non a Thursday.\nSo, is it open every day of the week? I'd like to go on Tuesday.\nThat's fine. The only day it's closed at the moment is Monday, but it\nwill open every day if it's popular enough.\nOh, 0K. I'm looking for some work. Do they need any staff?\nYes, they need shop assistants. The sign in the window says, if you\nare interested, go in and talk to the manager. Don't phone, because\nthey're very busy.\nOh great, I'll just write that down. Thanks, Suzy.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Three.",
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-2-part-1",
+          "prompt": "Question 1: What does the woman order?",
+          "mediaUrl": "/assets/images/listening/ket-7-t2-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 1 câu 1: C.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-2-part-1",
+          "prompt": "Question 2: What size boots is the woman going to try on next?",
+          "mediaUrl": "/assets/images/listening/ket-7-t2-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 1 câu 2: B.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-2-part-1",
+          "prompt": "Question 3: Where will the man get off the bus?",
+          "mediaUrl": "/assets/images/listening/ket-7-t2-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 1 câu 3: C.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-2-part-1",
+          "prompt": "Question 4: How many books does the boy want to borrow now?",
+          "mediaUrl": "/assets/images/listening/ket-7-t2-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 1 câu 4: A.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-2-part-1",
+          "prompt": "Question 5: What job does Mark's brother do?",
+          "mediaUrl": "/assets/images/listening/ket-7-t2-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 1 câu 5: A.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-2-part-2",
+          "prompt": "Question 6: Pete",
+          "optionsJson": [
+            "A. basketball",
+            "B. cycling",
+            "C. fishing",
+            "D. football",
+            "E. skateboarding",
+            "F. swimming",
+            "G. table-tennis",
+            "H. tennis"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 2 câu 6 (Pete): B. cycling.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-2-part-2",
+          "prompt": "Question 7: Emily",
+          "optionsJson": [
+            "A. basketball",
+            "B. cycling",
+            "C. fishing",
+            "D. football",
+            "E. skateboarding",
+            "F. swimming",
+            "G. table-tennis",
+            "H. tennis"
+          ],
+          "correctAnswer": "H",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 2 câu 7 (Emily): H. tennis.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-2-part-2",
+          "prompt": "Question 8: Jenny",
+          "optionsJson": [
+            "A. basketball",
+            "B. cycling",
+            "C. fishing",
+            "D. football",
+            "E. skateboarding",
+            "F. swimming",
+            "G. table-tennis",
+            "H. tennis"
+          ],
+          "correctAnswer": "E",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 2 câu 8 (Jenny): E. skateboarding.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-2-part-2",
+          "prompt": "Question 9: Joe",
+          "optionsJson": [
+            "A. basketball",
+            "B. cycling",
+            "C. fishing",
+            "D. football",
+            "E. skateboarding",
+            "F. swimming",
+            "G. table-tennis",
+            "H. tennis"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 2 câu 9 (Joe): D. football.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-2-part-2",
+          "prompt": "Question 10: Andy",
+          "optionsJson": [
+            "A. basketball",
+            "B. cycling",
+            "C. fishing",
+            "D. football",
+            "E. skateboarding",
+            "F. swimming",
+            "G. table-tennis",
+            "H. tennis"
+          ],
+          "correctAnswer": "G",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 2 câu 10 (Andy): G. table-tennis.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-2-part-3",
+          "prompt": "Question 11: Where is the new shop?",
+          "optionsJson": [
+            "A. near the college",
+            "B. outside the town centre",
+            "C. opposite the newsagent's"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 3 câu 11: C. opposite the newsagent's.",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-2-part-3",
+          "prompt": "Question 12: In the shop you cannot buy",
+          "optionsJson": [
+            "A. clothes.",
+            "B. bags.",
+            "C. boots."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 3 câu 12: B. bags..",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-2-part-3",
+          "prompt": "Question 13: What time does the shop close on a Thursday?",
+          "optionsJson": [
+            "A. 6 p.m.",
+            "B. 8 p.m.",
+            "C. 10 p.m."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 3 câu 13: B. 8 p.m..",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-2-part-3",
+          "prompt": "Question 14: What days does the shop open?",
+          "optionsJson": [
+            "A. Tuesday to Sunday",
+            "B. every day",
+            "C. Monday to Friday"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 3 câu 14: A. Tuesday to Sunday.",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-2-part-3",
+          "prompt": "Question 15: What should Suzy's friend do if she wants a job?",
+          "optionsJson": [
+            "A. phone the manager",
+            "B. go to the shop",
+            "C. write a letter"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 2 Part 3 câu 15: B. go to the shop.",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-7-test-3",
+      "order": 11,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 7 – Test 3 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 7,
+        "testNumber": 3,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-7-test-3-part-1",
+          "title": "KET 7 – Test 3 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-7/test-3-part-1.mp3",
+          "transcript": "Now, look at the instructions for Part One.\n[pause]\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. For questions 1 to 5, put a tick\nunder the right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is C.\nNow we are ready to start. Look at question one.\n[pause]\nOne. What instrument is Edward leaming to play?\nWoman:\nEdward:\nWoman:\nEdward:\n[pause]\nDo you want to come to a piano concert with me this evening,\nEdward?\nI'd like to, Aunt Lucy, but I can't. I've got my music lesson.\nOh, 0K. I hear you're still learning the guitar. It's a pity you stopped\nlearning the piano.\nIt was so hard. I really want to play the drums, but Mum thinks\nthey're too noisy.\nNow listen again.\n[repeat]\n[pause]\nTwo. What will Anna have for breakfast today?\nMan:\nAnna:\nMan:\nMorning, Anna. What would you like for breakfast? Some cereal and\nfruit?\nI have that every day. Can I have an omelette today?\nSorry — I've just eaten the last egg. Do you want some bread and\njam instead?\nAnna:\n[pause]\nWell 0K, I suppose so. Maybe I can have an omelette tomorrow.\nNow listen again.\n[repeat]\n[pause]\nThree. How much is the watch?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nHow much is this watch? I'm looking for one that's around twenty\neuros.\nThat one's in the sale. It's eighteen euros now.\nOh, what was the full price?\nIt was twenty-two euros until this moming.\nNow listen again.\n[repeat]\n[pause]\nFour. What does Mandy's brother do?\nMan:\nMandy:\nMan:\nMandy:\n[pause]\nHello Mandy! I saw your brother at the university yesterday. He was\ntalking to the receptionist. Is he still studying there?\nHe finished studying last year and they asked him to teach some\nclasses.\nThat's interesting. Is he enjoying it?\nHe loves it!\nNow listen again.\n[repeat]\n(pause]\nFive. Who is coming to stay this weekend?\nBoy:\nWoman:\nBoy:\nWoman:\n[pause]\nMum, can my friend Josh come and stay this weekend?\nThere won't be space, I'm sorry. Auntie Susie's coming with her\nbaby. And you'll want to spend some time with your new cousin.\n0K. You're right. What about next weekend?\nThat'll be fine. Grandma's coming but that's not a problem.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part One.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-7-test-3-part-2",
+          "title": "KET 7 – Test 3 – Part 2 (Questions 6–10)",
+          "content": "Listen to the conversation between Sally and her father about a computer course. How many free places are there on the computer course each day? (Example: 0. Monday – D. three)",
+          "audioUrl": "/assets/audio/ket-7/test-3-part-2.mp3",
+          "transcript": "look at Part Two.\n[pause]\nListen to the conversation between Sally and her father about a computer\ncourse. How many free places are there on the computer course each day?\nFor questions 6 to IO, write a letter A to H next to each day. You will hear the\nconversation twice.\n[pause]\nMan:\nsally:\nMan:\nsally:\nMan:\nSally:\nMan:\nsally:\nMan:\nSally:\nSally:\n[pause]\nSally, let's look on the Intemet and see if there are any free places\nfor you and Emma to do that computer course one day next week.\n0K, Dad. Here's the information. Let's try Monday ...\nThey've got three places then, so that's possible.\nTuesday will be better. Emma works on Mondays. Oh dear, the\ncourse is full that day.\nWhat about Wednesday? I'm free then so I can drive you there.\nLet's see. It says seven places are taken and there are five left.\nGood. Let's ask Emma if that's 0K.\nLet me just check the other days first. So, Thursday ...\nOnly one left and you need two places. So that's no good. Are you\nbusy on Friday?\nNot until seven. Oh. They've only got room for two more students.\nYou must decide quickly or it may be full. Oh look. There are\ncourses on Saturday too, in smaller groups of six.\nAnd there is space for four more people then. I'll see what Emma\nthinks.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Two.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-7-test-3-part-3",
+          "title": "KET 7 – Test 3 – Part 3 (Questions 11–15)",
+          "content": "Listen to Stephen talking to Jenny about making some soup. (Example: 0. To make the soup, Jenny uses – C. a can of tomatoes.)",
+          "audioUrl": "/assets/audio/ket-7/test-3-part-3.mp3",
+          "transcript": "look at Part Three.\n[pause]\nListen to Stephen talking to Jenny about making some soup. For questions 11 to\n15, tick A, B or C. You will hear the conversation twice. Look at questions 1 1 to\n15 now. You have twenty seconds.\n[pause]\nNow listen to the conversation.\nStephen:\nJenny•.\nStephen:\nThis soup is amazing, Jenny. Do you use fresh tomatoes to make it?\nNo, Stephen. I just use a can of tomatoes. Some people think roast\ntomatoes are best, but that's too much hard work for me.\nWho taught you how to make it?\nJenny:\nStephen:\nJenny:\nStephen:\nJenny:\nStephen:\nJenny:\nStephen:\nJenny:\nStephen:\n[pause]\nMy aunt's friend gave the instructions to my mother, who changed\nthem a bit, then taught me.\nIt's not too thin, is it?\nThat's because I don't use much water. At first, I used four cups,\nthen three, but I think two is best really.\nSo, what else is in it?\nSome butter, an onion, the tomatoes, salt and pepper, and to make\nit really nice, a cup of milk. It's much cheaper than cream, you know.\nMmm. How long does it take to make?\nNo longer than twenty minutes. You fry the onion for five minutes,\nadd everything else, then boil for about ten.\nSo, what are we having for the main course?\nWell, we're having fruit cake for dessert, and for main course we've\ngot pasta. I wanted to do lemon chicken, but I didn't have time.\nLovely!\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Three.",
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-3-part-1",
+          "prompt": "Question 1: What instrument is Edward learning to play?",
+          "mediaUrl": "/assets/images/listening/ket-7-t3-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 1 câu 1: A.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-3-part-1",
+          "prompt": "Question 2: What will Anna have for breakfast today?",
+          "mediaUrl": "/assets/images/listening/ket-7-t3-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 1 câu 2: C.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-3-part-1",
+          "prompt": "Question 3: How much is the watch?",
+          "mediaUrl": "/assets/images/listening/ket-7-t3-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 1 câu 3: A.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-3-part-1",
+          "prompt": "Question 4: What does Mandy's brother do?",
+          "mediaUrl": "/assets/images/listening/ket-7-t3-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 1 câu 4: A.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-3-part-1",
+          "prompt": "Question 5: Who is coming to stay this weekend?",
+          "mediaUrl": "/assets/images/listening/ket-7-t3-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 1 câu 5: B.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-3-part-2",
+          "prompt": "Question 6: Tuesday",
+          "optionsJson": [
+            "A. none",
+            "B. one",
+            "C. two",
+            "D. three",
+            "E. four",
+            "F. five",
+            "G. six",
+            "H. seven"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 2 câu 6 (Tuesday): A. none.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-3-part-2",
+          "prompt": "Question 7: Wednesday",
+          "optionsJson": [
+            "A. none",
+            "B. one",
+            "C. two",
+            "D. three",
+            "E. four",
+            "F. five",
+            "G. six",
+            "H. seven"
+          ],
+          "correctAnswer": "F",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 2 câu 7 (Wednesday): F. five.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-3-part-2",
+          "prompt": "Question 8: Thursday",
+          "optionsJson": [
+            "A. none",
+            "B. one",
+            "C. two",
+            "D. three",
+            "E. four",
+            "F. five",
+            "G. six",
+            "H. seven"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 2 câu 8 (Thursday): B. one.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-3-part-2",
+          "prompt": "Question 9: Friday",
+          "optionsJson": [
+            "A. none",
+            "B. one",
+            "C. two",
+            "D. three",
+            "E. four",
+            "F. five",
+            "G. six",
+            "H. seven"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 2 câu 9 (Friday): C. two.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-3-part-2",
+          "prompt": "Question 10: Saturday",
+          "optionsJson": [
+            "A. none",
+            "B. one",
+            "C. two",
+            "D. three",
+            "E. four",
+            "F. five",
+            "G. six",
+            "H. seven"
+          ],
+          "correctAnswer": "E",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 2 câu 10 (Saturday): E. four.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-3-part-3",
+          "prompt": "Question 11: Jenny was shown how to make the soup by",
+          "optionsJson": [
+            "A. her aunt.",
+            "B. her friend.",
+            "C. her mother."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 3 câu 11: C. her mother..",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-3-part-3",
+          "prompt": "Question 12: How has Jenny improved the soup?",
+          "optionsJson": [
+            "A. She adds less water.",
+            "B. She makes it thinner.",
+            "C. She uses bigger cups."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 3 câu 12: A. She adds less water..",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-3-part-3",
+          "prompt": "Question 13: To make it really good, Jenny adds",
+          "optionsJson": [
+            "A. milk.",
+            "B. butter.",
+            "C. cream."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 3 câu 13: A. milk..",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-3-part-3",
+          "prompt": "Question 14: How long does the soup take to make?",
+          "optionsJson": [
+            "A. about 5 minutes",
+            "B. about 10 minutes",
+            "C. about 20 minutes"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 3 câu 14: C. about 20 minutes.",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-3-part-3",
+          "prompt": "Question 15: What will they eat next?",
+          "optionsJson": [
+            "A. fruit cake",
+            "B. pasta",
+            "C. lemon chicken"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 3 Part 3 câu 15: B. pasta.",
+          "points": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "stage3-ket-7-test-4",
+      "order": 12,
+      "type": "LISTENING",
+      "title": "Luyện nghe KET 7 – Test 4 (3 Parts – 15 câu)",
+      "metadataJson": {
+        "ketBook": 7,
+        "testNumber": 4,
+        "totalPoints": 20,
+        "durationMinutes": 15
+      },
+      "passages": [
+        {
+          "slug": "ket-7-test-4-part-1",
+          "title": "KET 7 – Test 4 – Part 1 (Questions 1–5)",
+          "content": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+          "audioUrl": "/assets/audio/ket-7/test-4-part-1.mp3",
+          "transcript": "Now, look at the instructions for Part One.\n[pause)\nYou will hear five short conversations. You will hear each conversation twice. There is one\nquestion for each conversation. For questions I to 5, put a tick under the right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is C.\nNow we are ready to start. Look at question one.\n[pause]\nOne. How will they travel to the pop concert?\nSusan:\nBoy:\nSusan:\n[pause]\nI'm really excited about the pop concert tonight, Susan. Is your dad\ntaking us by car?\nHe can't — he's going out.\nNever mind. What about the bus? I think it stops near the stadium.\nGreat idea! And it'll be much cheaper than a taxi.\nNow listen again,\n[repeat]\n[pause]\nTwo. What was the weather like on Beth 's holiday?\nMan:\nHi Beth! How was your holiday at the beach?\nMan:\n[pause]\nWe had a great time, but it was more cloudy than it usually is in July.\nI prefer it when it's really sunny.\nThat's a shame!\nIt was 0K. At least it didn't rain.\nNow listen again.\n[repeat]\n[pause]\nThree. Where has the teacher put the dictionaries?\nBoy. Mrs Fletcher, I need a dictionary for this question, but there aren't\nany on the shelf.\nTeacher: I've moved them to the library, Peter. Students were taking them\nfrom the classroom and leaving them in the café after lunch.\nBoy: 0K. Can I go and get one?\nTeacher: Yes, of course. Bring it back to the classroom.\n[pause]\nNow listen again\n[repeat]\n[pause]\nFour. Where did Paul go running yesterday?\nWoman:\nPaul:\nWoman:\nPaul:\n[pause]\nYou left your trainers outside yesterday evening, Paul. They're very\ndirty! Did you run home through the farmer's fields?\nThat way takes too long. I followed a path through the woods. It was quite wet.\nIsn't your normal way by the river?\nIt is, but they closed the path to repair it. It's open again today.\nNow listen again.\n[repeat]\n[pause]\nFive. What does Karen still need to get for the school play?\nKaren:\nMan:\nKaren:\nMan:\n[pause]\nDad, can I borrow something from you for the school play? I've got\nto be a film star who's running away from some photographers.\nSure, Karen. What about my black hat?\nI've got a dark hat already. But can I take your sunglasses? They'll\nlook good together.\nFine. With your long coat, you'll have a great costume.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part One.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-7-test-4-part-2",
+          "title": "KET 7 – Test 4 – Part 2 (Questions 6–10)",
+          "content": "Listen to Gemma telling a friend about her visits to different countries. What did she like most about each country? (Example: 0. France – H. weather)",
+          "audioUrl": "/assets/audio/ket-7/test-4-part-2.mp3",
+          "transcript": "look at Part Two.\n[pause]\nListen to Gemma telling a friend about her visits to different countries. What did\nshe like most about each country? For questions 6 to IO, write a letter A to H\nnext to each country. You will hear the conversation twice.\n[pause]\nBoy:\nGemma:\nBoy:\nGemma:\nBoy:\nGemma:\nBoy:\nGemma:\nBoy:\nGemma:\nBoy:\nGemma:\nBoy:\nGemma:\nBoy:\nGemma:\nBoy:\nGemma:\nBoy:\nGemma:\n[pause]\nHi Gemma. How was France?\nThe hotel was a bit small but the weather was great.\nYou're always going away.\nWell, my dad's a journalist, so we travel a lot.\nWhat did you like most about Italy?\nThe shopping! My mum bought me a really cool swimming costume\nthere!\nWhere else have you been?\nMexico ...\nWow!\nWe had some amazing meals there. I enjoyed that more than being\non the beach!\nAnd you've visited India. You told us that in Geography class.\nYes. My mum's cousin is a tennis coach — he works in a hotel there.\nIs that where you stayed?\nYes, but then we visited the countryside in the north. I loved being\nthere. But it was a bit too hot for me.\nI've been to Australia too! We visited a famous zoo. That was the\nbest part of the trip. Dad had to write an article about it.\nHa I'd like to visit Canada.\nI've been there. The mountains are beautiful, but I loved being at our\nhotel most. It was wonderful.\nYou're so lucky!\nI know.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Two.",
+          "maxPlays": 2
+        },
+        {
+          "slug": "ket-7-test-4-part-3",
+          "title": "KET 7 – Test 4 – Part 3 (Questions 11–15)",
+          "content": "Listen to Tony talking to Lisa about a science club competition. (Example: 0. Tony says the competition is on – C. Wednesday.)",
+          "audioUrl": "/assets/audio/ket-7/test-4-part-3.mp3",
+          "transcript": "look at Part Three.\n[pause]\nListen to Tony talking to Lisa about a science club competition. For questions I I\nto 15, tick A, B or C. You will hear the conversation twice. Look at questions 11\nto 15 now. You have twenty seconds.\n[pause]\nNow listen to the conversation.\nTony:\nLisa:\nTony:\nLisa:\nTony:\nLisa:\nTony:\nLisa:\nTony:\nTony:\nLisa:\nTony:\nLisa:\nTony:\n[pause)\nYou know my after-school science club, Lisa? There's a competition\nwith another school, and I'm in the team!\nWell done! When is it?\nThe club meets on Monday, but the competition is on Wednesday.\nWe're going to practise on Tuesday.\nCan I come and watch the competition?\nYes, but it's not at the school — it's at the university, in the building\nnear the town hall.\nSo, how will you get there?\nIt's too far to walk, so we'll take the bus. The underground is\nquicker, but it's expensive.\nI know. So, is it a quiz?\nYes. It'll take about forty-five minutes for five questions on five\nsubjects — that's twenty-five questions. There's a fifteen minute\nbreak in the middle.\nWhat subjects are you hoping for?\nI'm not great at biology! I enjoy physics the most. But I think this\ncompetition will have lots of questions on chemistry.\nIs there a prize?\nYes. First prize is cinema tickets for everyone in the team. Much\nbetter than a box of chocolates. And even if we don't win, we can all\nkeep our special T-shirts.\nCool! Good luck!\nThanks!\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Three.",
+          "maxPlays": 2
+        }
+      ],
+      "questions": [
+        {
+          "order": 1,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-4-part-1",
+          "prompt": "Question 1: How will they travel to the pop concert?",
+          "mediaUrl": "/assets/images/listening/ket-7-t4-q1.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 1 câu 1: A.",
+          "points": 1.5
+        },
+        {
+          "order": 2,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-4-part-1",
+          "prompt": "Question 2: What was the weather like on Beth's holiday?",
+          "mediaUrl": "/assets/images/listening/ket-7-t4-q2.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 1 câu 2: B.",
+          "points": 1.5
+        },
+        {
+          "order": 3,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-4-part-1",
+          "prompt": "Question 3: Where has the teacher put the dictionaries?",
+          "mediaUrl": "/assets/images/listening/ket-7-t4-q3.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 1 câu 3: B.",
+          "points": 1.5
+        },
+        {
+          "order": 4,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-4-part-1",
+          "prompt": "Question 4: Where did Paul go running yesterday?",
+          "mediaUrl": "/assets/images/listening/ket-7-t4-q4.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 1 câu 4: C.",
+          "points": 1.5
+        },
+        {
+          "order": 5,
+          "partType": "LISTENING_PART_1",
+          "passageSlug": "ket-7-test-4-part-1",
+          "prompt": "Question 5: What does Karen still need to get for the school play?",
+          "mediaUrl": "/assets/images/listening/ket-7-t4-q5.png",
+          "optionsJson": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 1 câu 5: B.",
+          "points": 1.5
+        },
+        {
+          "order": 6,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-4-part-2",
+          "prompt": "Question 6: Italy",
+          "optionsJson": [
+            "A. animals",
+            "B. beach",
+            "C. countryside",
+            "D. food",
+            "E. hotel",
+            "F. shops",
+            "G. sport",
+            "H. weather"
+          ],
+          "correctAnswer": "F",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 2 câu 6 (Italy): F. shops.",
+          "points": 1.25
+        },
+        {
+          "order": 7,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-4-part-2",
+          "prompt": "Question 7: Mexico",
+          "optionsJson": [
+            "A. animals",
+            "B. beach",
+            "C. countryside",
+            "D. food",
+            "E. hotel",
+            "F. shops",
+            "G. sport",
+            "H. weather"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 2 câu 7 (Mexico): D. food.",
+          "points": 1.25
+        },
+        {
+          "order": 8,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-4-part-2",
+          "prompt": "Question 8: India",
+          "optionsJson": [
+            "A. animals",
+            "B. beach",
+            "C. countryside",
+            "D. food",
+            "E. hotel",
+            "F. shops",
+            "G. sport",
+            "H. weather"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 2 câu 8 (India): C. countryside.",
+          "points": 1.25
+        },
+        {
+          "order": 9,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-4-part-2",
+          "prompt": "Question 9: Australia",
+          "optionsJson": [
+            "A. animals",
+            "B. beach",
+            "C. countryside",
+            "D. food",
+            "E. hotel",
+            "F. shops",
+            "G. sport",
+            "H. weather"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 2 câu 9 (Australia): A. animals.",
+          "points": 1.25
+        },
+        {
+          "order": 10,
+          "partType": "LISTENING_PART_2",
+          "passageSlug": "ket-7-test-4-part-2",
+          "prompt": "Question 10: Canada",
+          "optionsJson": [
+            "A. animals",
+            "B. beach",
+            "C. countryside",
+            "D. food",
+            "E. hotel",
+            "F. shops",
+            "G. sport",
+            "H. weather"
+          ],
+          "correctAnswer": "E",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 2 câu 10 (Canada): E. hotel.",
+          "points": 1.25
+        },
+        {
+          "order": 11,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-4-part-3",
+          "prompt": "Question 11: Which building will the competition be in?",
+          "optionsJson": [
+            "A. the school",
+            "B. the town hall",
+            "C. the university"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 3 câu 11: C. the university.",
+          "points": 1.25
+        },
+        {
+          "order": 12,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-4-part-3",
+          "prompt": "Question 12: How has the team decided to get there?",
+          "optionsJson": [
+            "A. They will catch a bus.",
+            "B. They will walk.",
+            "C. They will go on the underground."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 3 câu 12: A. They will catch a bus..",
+          "points": 1.25
+        },
+        {
+          "order": 13,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-4-part-3",
+          "prompt": "Question 13: The total number of questions in the quiz will be",
+          "optionsJson": [
+            "A. five.",
+            "B. fifteen.",
+            "C. twenty-five."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 3 câu 13: C. twenty-five..",
+          "points": 1.25
+        },
+        {
+          "order": 14,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-4-part-3",
+          "prompt": "Question 14: Tony's favourite area of science is",
+          "optionsJson": [
+            "A. biology.",
+            "B. chemistry.",
+            "C. physics."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 3 câu 14: C. physics..",
+          "points": 1.25
+        },
+        {
+          "order": 15,
+          "partType": "LISTENING_PART_3",
+          "passageSlug": "ket-7-test-4-part-3",
+          "prompt": "Question 15: Winners of the competition get",
+          "optionsJson": [
+            "A. T-shirts.",
+            "B. cinema tickets.",
+            "C. a box of chocolates."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án chính thức KET 7 Test 4 Part 3 câu 15: B. cinema tickets..",
+          "points": 1.25
+        }
+      ]
+    }
+  ]
+}

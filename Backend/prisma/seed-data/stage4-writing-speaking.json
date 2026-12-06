@@ -1,0 +1,1503 @@
+{
+  "stage": {
+    "order": 4,
+    "slug": "writing-speaking",
+    "title": "Chặng 4: Viết & Nói B1 (Chuyển đổi câu, Viết thư & 10 Chủ đề Nói)",
+    "description": "Luyện 85 câu chuyển đổi câu thuộc 7 dạng trọng tâm, hướng dẫn & bài mẫu viết thư 80–100 từ, và bộ 10 chủ đề thi Nói chính thức kèm bài mẫu Part 3 của Đại học Thủy Lợi.",
+    "passThreshold": 70
+  },
+  "lessons": [
+    {
+      "slug": "stage4-transform-01-past-to-present-perfect",
+      "order": 1,
+      "type": "WRITING_TRANSFORM",
+      "title": "Viết lại câu – Dạng 1: Past Simple → Present Perfect (10 câu)",
+      "metadataJson": {
+        "typeNumber": 1,
+        "source": "B1_WRITING PART 1 - Chuyển đổi câu_Gửi SV.pdf Section I"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "WRITING_PART_1",
+          "prompt": "My uncle last painted his house last year.\n→ My uncle ______",
+          "correctAnswer": "My uncle hasn't painted his house since last year.",
+          "acceptedAnswersJson": [
+            "My uncle hasn't painted his house since last year.",
+            "My uncle has not painted his house since last year."
+          ],
+          "explanation": "Cấu trúc: S + last + V2/ed + (mốc thời gian) ↔ S + haven't/hasn't + V3/ed + since + (mốc thời gian).",
+          "points": 2
+        },
+        {
+          "order": 2,
+          "partType": "WRITING_PART_1",
+          "prompt": "They last visited me 5 years ago.\n→ They ______",
+          "correctAnswer": "They haven't visited me for 5 years.",
+          "acceptedAnswersJson": [
+            "They haven't visited me for 5 years.",
+            "They have not visited me for 5 years.",
+            "They haven't visited me for five years.",
+            "They have not visited me for five years."
+          ],
+          "explanation": "Khoảng thời gian '5 years ago' đổi thành 'for 5 years' với thì Hiện tại hoàn thành phủ định.",
+          "points": 2
+        },
+        {
+          "order": 3,
+          "partType": "WRITING_PART_1",
+          "prompt": "Mary last took some pictures when she was on holiday last year.\n→ Mary ______",
+          "correctAnswer": "Mary hasn't taken any pictures since she was on holiday last year.",
+          "acceptedAnswersJson": [
+            "Mary hasn't taken any pictures since she was on holiday last year.",
+            "Mary has not taken any pictures since she was on holiday last year.",
+            "Mary hasn't taken some pictures since she was on holiday last year."
+          ],
+          "explanation": "Đổi 'last took' -> 'hasn't taken', 'when' -> 'since', và 'some' -> 'any' trong câu phủ định.",
+          "points": 2
+        },
+        {
+          "order": 4,
+          "partType": "WRITING_PART_1",
+          "prompt": "My children last ate ice cream last summer.\n→ My children ______",
+          "correctAnswer": "My children haven't eaten ice cream since last summer.",
+          "acceptedAnswersJson": [
+            "My children haven't eaten ice cream since last summer.",
+            "My children have not eaten ice cream since last summer."
+          ],
+          "explanation": "Chủ ngữ số nhiều 'My children' dùng 'haven't + V3 (eaten)' + 'since last summer'.",
+          "points": 2
+        },
+        {
+          "order": 5,
+          "partType": "WRITING_PART_1",
+          "prompt": "The last time my sister bought some clothes was 9 months ago.\n→ My sister ______",
+          "correctAnswer": "My sister hasn't bought any clothes for 9 months.",
+          "acceptedAnswersJson": [
+            "My sister hasn't bought any clothes for 9 months.",
+            "My sister has not bought any clothes for 9 months.",
+            "My sister hasn't bought any clothes for nine months.",
+            "My sister hasn't bought some clothes for 9 months."
+          ],
+          "explanation": "The last time S + V2/ed + was + ... ago ↔ S + hasn't/haven't + V3/ed + for + khoảng thời gian.",
+          "points": 2
+        },
+        {
+          "order": 6,
+          "partType": "WRITING_PART_1",
+          "prompt": "He last wrote to his parents 6 months ago.\n→ He ______",
+          "correctAnswer": "He hasn't written to his parents for 6 months.",
+          "acceptedAnswersJson": [
+            "He hasn't written to his parents for 6 months.",
+            "He has not written to his parents for 6 months.",
+            "He hasn't written to his parents for six months."
+          ],
+          "explanation": "Động từ bất quy tắc: write – wrote – written; '6 months ago' -> 'for 6 months'.",
+          "points": 2
+        },
+        {
+          "order": 7,
+          "partType": "WRITING_PART_1",
+          "prompt": "They last had a holiday abroad in 2019.\n→ They ______",
+          "correctAnswer": "They haven't had a holiday abroad since 2019.",
+          "acceptedAnswersJson": [
+            "They haven't had a holiday abroad since 2019.",
+            "They have not had a holiday abroad since 2019."
+          ],
+          "explanation": "Mốc thời gian 'in 2019' đổi thành 'since 2019' với 'haven't had'.",
+          "points": 2
+        },
+        {
+          "order": 8,
+          "partType": "WRITING_PART_1",
+          "prompt": "Janet started playing the piano when she was in grade 5.\n→ Janet ______",
+          "correctAnswer": "Janet has played the piano since she was in grade 5.",
+          "acceptedAnswersJson": [
+            "Janet has played the piano since she was in grade 5.",
+            "Janet has been playing the piano since she was in grade 5."
+          ],
+          "explanation": "Cấu trúc: S + started/began + V-ing + when... ↔ S + have/has + V3/ed + since...",
+          "points": 2
+        },
+        {
+          "order": 9,
+          "partType": "WRITING_PART_1",
+          "prompt": "These workers began working in that factory in 2001.\n→ These workers ______",
+          "correctAnswer": "These workers have worked in that factory since 2001.",
+          "acceptedAnswersJson": [
+            "These workers have worked in that factory since 2001.",
+            "These workers have been working in that factory since 2001."
+          ],
+          "explanation": "Chủ ngữ số nhiều 'These workers' -> 'have worked ... since 2001'.",
+          "points": 2
+        },
+        {
+          "order": 10,
+          "partType": "WRITING_PART_1",
+          "prompt": "My friends began studying English 15 years ago.\n→ My friends ______",
+          "correctAnswer": "My friends have studied English for 15 years.",
+          "acceptedAnswersJson": [
+            "My friends have studied English for 15 years.",
+            "My friends have been studying English for 15 years.",
+            "My friends have studied English for fifteen years."
+          ],
+          "explanation": "'began studying ... 15 years ago' -> 'have studied ... for 15 years'.",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "slug": "stage4-transform-02-comparison",
+      "order": 2,
+      "type": "WRITING_TRANSFORM",
+      "title": "Viết lại câu – Dạng 2: Comparison (So sánh hơn / nhất / bằng – 10 câu)",
+      "metadataJson": {
+        "typeNumber": 2,
+        "source": "B1_WRITING PART 1 - Chuyển đổi câu_Gửi SV.pdf Section II"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "WRITING_PART_1",
+          "prompt": "No student in the class is as smart as Bill.\n→ Bill ______",
+          "correctAnswer": "Bill is the smartest student in the class.",
+          "acceptedAnswersJson": [
+            "Bill is the smartest student in the class."
+          ],
+          "explanation": "Chuyển từ so sánh không bằng ('No ... is as + adj + as') sang so sánh nhất ('is the + adj-est').",
+          "points": 2
+        },
+        {
+          "order": 2,
+          "partType": "WRITING_PART_1",
+          "prompt": "The countryside is more peaceful than the city.\n→ The city ______",
+          "correctAnswer": "The city is not as peaceful as the countryside.",
+          "acceptedAnswersJson": [
+            "The city is not as peaceful as the countryside.",
+            "The city isn't as peaceful as the countryside.",
+            "The city is less peaceful than the countryside."
+          ],
+          "explanation": "Đảo chủ ngữ từ so sánh hơn sang so sánh không bằng: 'is not as peaceful as' hoặc 'is less peaceful than'.",
+          "points": 2
+        },
+        {
+          "order": 3,
+          "partType": "WRITING_PART_1",
+          "prompt": "The seats at the front are more expensive than the seats at the back.\n→ The seats at the back ______",
+          "correctAnswer": "The seats at the back are not as expensive as the seats at the front.",
+          "acceptedAnswersJson": [
+            "The seats at the back are not as expensive as the seats at the front.",
+            "The seats at the back aren't as expensive as the seats at the front.",
+            "The seats at the back are cheaper than the seats at the front.",
+            "The seats at the back are less expensive than the seats at the front."
+          ],
+          "explanation": "Đảo chủ ngữ sang so sánh không bằng ('are not as expensive as') hoặc dùng tính từ trái nghĩa ('are cheaper than').",
+          "points": 2
+        },
+        {
+          "order": 4,
+          "partType": "WRITING_PART_1",
+          "prompt": "No city in Britain is as exciting as Liverpool.\n→ Liverpool ______",
+          "correctAnswer": "Liverpool is the most exciting city in Britain.",
+          "acceptedAnswersJson": [
+            "Liverpool is the most exciting city in Britain."
+          ],
+          "explanation": "Tính từ dài 'exciting' -> so sánh nhất 'the most exciting city in Britain'.",
+          "points": 2
+        },
+        {
+          "order": 5,
+          "partType": "WRITING_PART_1",
+          "prompt": "Speaking Japanese is easier than writing Japanese.\n→ Writing Japanese ______",
+          "correctAnswer": "Writing Japanese is not as easy as speaking Japanese.",
+          "acceptedAnswersJson": [
+            "Writing Japanese is not as easy as speaking Japanese.",
+            "Writing Japanese isn't as easy as speaking Japanese.",
+            "Writing Japanese is more difficult than speaking Japanese.",
+            "Writing Japanese is harder than speaking Japanese."
+          ],
+          "explanation": "Đảo chủ ngữ: 'Writing Japanese is not as easy as speaking Japanese' hoặc 'is more difficult than'.",
+          "points": 2
+        },
+        {
+          "order": 6,
+          "partType": "WRITING_PART_1",
+          "prompt": "Travelling by plane is more comfortable than by train.\n→ Travelling by train ______",
+          "correctAnswer": "Travelling by train is not as comfortable as travelling by plane.",
+          "acceptedAnswersJson": [
+            "Travelling by train is not as comfortable as travelling by plane.",
+            "Travelling by train isn't as comfortable as travelling by plane.",
+            "Travelling by train is not as comfortable as by plane.",
+            "Travelling by train is less comfortable than travelling by plane."
+          ],
+          "explanation": "Đảo chủ ngữ từ so sánh hơn sang so sánh không bằng ('is not as comfortable as').",
+          "points": 2
+        },
+        {
+          "order": 7,
+          "partType": "WRITING_PART_1",
+          "prompt": "The countryside is not as noisy as the city.\n→ The city ______",
+          "correctAnswer": "The city is noisier than the countryside.",
+          "acceptedAnswersJson": [
+            "The city is noisier than the countryside."
+          ],
+          "explanation": "Tính từ 2 âm tiết kết thúc bằng -y ('noisy') đổi thành 'noisier than'.",
+          "points": 2
+        },
+        {
+          "order": 8,
+          "partType": "WRITING_PART_1",
+          "prompt": "Many people say that no city in the world is as romantic as Venice.\n→ Many people say that Venice is ______",
+          "correctAnswer": "Many people say that Venice is the most romantic city in the world.",
+          "acceptedAnswersJson": [
+            "Many people say that Venice is the most romantic city in the world."
+          ],
+          "explanation": "So sánh nhất của tính từ dài 'romantic' -> 'the most romantic city in the world'.",
+          "points": 2
+        },
+        {
+          "order": 9,
+          "partType": "WRITING_PART_1",
+          "prompt": "No place on the Earth is as cold as Antarctica.\n→ Antarctica ______",
+          "correctAnswer": "Antarctica is the coldest place on the Earth.",
+          "acceptedAnswersJson": [
+            "Antarctica is the coldest place on the Earth.",
+            "Antarctica is the coldest place on Earth."
+          ],
+          "explanation": "So sánh nhất của tính từ ngắn 'cold' -> 'the coldest place on (the) Earth'.",
+          "points": 2
+        },
+        {
+          "order": 10,
+          "partType": "WRITING_PART_1",
+          "prompt": "Central Park in New York is bigger than Hyde Park in London.\n→ Hyde Park in London ______",
+          "correctAnswer": "Hyde Park in London is not as big as Central Park in New York.",
+          "acceptedAnswersJson": [
+            "Hyde Park in London is not as big as Central Park in New York.",
+            "Hyde Park in London isn't as big as Central Park in New York.",
+            "Hyde Park in London is smaller than Central Park in New York."
+          ],
+          "explanation": "Đảo chủ ngữ sang so sánh không bằng ('is not as big as') hoặc tính từ trái nghĩa ('is smaller than').",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "slug": "stage4-transform-03-relative-clauses",
+      "order": 3,
+      "type": "WRITING_TRANSFORM",
+      "title": "Viết lại câu – Dạng 3: Relative Clauses (who / which / where – 10 câu)",
+      "metadataJson": {
+        "typeNumber": 3,
+        "source": "B1_WRITING PART 1 - Chuyển đổi câu_Gửi SV.pdf Section III"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "WRITING_PART_1",
+          "prompt": "He worked for a woman. She used to be an artist. (Combine using who/which/where)",
+          "correctAnswer": "He worked for a woman who used to be an artist.",
+          "acceptedAnswersJson": [
+            "He worked for a woman who used to be an artist.",
+            "He worked for a woman that used to be an artist."
+          ],
+          "explanation": "'a woman' là danh từ chỉ người -> dùng đại từ quan hệ 'who' thay cho 'She'.",
+          "points": 2
+        },
+        {
+          "order": 2,
+          "partType": "WRITING_PART_1",
+          "prompt": "They called a doctor. He lived nearby. (Combine using who/which/where)",
+          "correctAnswer": "They called a doctor who lived nearby.",
+          "acceptedAnswersJson": [
+            "They called a doctor who lived nearby.",
+            "They called a doctor that lived nearby."
+          ],
+          "explanation": "'a doctor' chỉ người -> dùng 'who' thay cho 'He'.",
+          "points": 2
+        },
+        {
+          "order": 3,
+          "partType": "WRITING_PART_1",
+          "prompt": "I wrote an email to my sister. She lives in Italy. (Combine using who/which/where)",
+          "correctAnswer": "I wrote an email to my sister who lives in Italy.",
+          "acceptedAnswersJson": [
+            "I wrote an email to my sister who lives in Italy.",
+            "I wrote an email to my sister, who lives in Italy."
+          ],
+          "explanation": "'my sister' chỉ người -> dùng 'who' thay cho 'She'.",
+          "points": 2
+        },
+        {
+          "order": 4,
+          "partType": "WRITING_PART_1",
+          "prompt": "The police officer has just arrested a man. He robbed the bank. (Combine using who/which/where)",
+          "correctAnswer": "The police officer has just arrested a man who robbed the bank.",
+          "acceptedAnswersJson": [
+            "The police officer has just arrested a man who robbed the bank.",
+            "The police officer has just arrested a man that robbed the bank."
+          ],
+          "explanation": "'a man' chỉ người -> dùng 'who' thay cho 'He'.",
+          "points": 2
+        },
+        {
+          "order": 5,
+          "partType": "WRITING_PART_1",
+          "prompt": "We broke a car. It belonged to my uncle. (Combine using who/which/where)",
+          "correctAnswer": "We broke a car which belonged to my uncle.",
+          "acceptedAnswersJson": [
+            "We broke a car which belonged to my uncle.",
+            "We broke a car that belonged to my uncle."
+          ],
+          "explanation": "'a car' chỉ vật -> dùng 'which' thay cho 'It'.",
+          "points": 2
+        },
+        {
+          "order": 6,
+          "partType": "WRITING_PART_1",
+          "prompt": "Nam loves books. They have happy endings. (Combine using who/which/where)",
+          "correctAnswer": "Nam loves books which have happy endings.",
+          "acceptedAnswersJson": [
+            "Nam loves books which have happy endings.",
+            "Nam loves books that have happy endings."
+          ],
+          "explanation": "'books' chỉ vật -> dùng 'which' thay cho 'They'.",
+          "points": 2
+        },
+        {
+          "order": 7,
+          "partType": "WRITING_PART_1",
+          "prompt": "I first learned English from a book. I've just reread it. (Combine using who/which/where)",
+          "correctAnswer": "I first learned English from a book which I've just reread.",
+          "acceptedAnswersJson": [
+            "I first learned English from a book which I've just reread.",
+            "I first learned English from a book that I've just reread.",
+            "I first learned English from a book which I have just reread."
+          ],
+          "explanation": "'a book' chỉ vật làm tân ngữ -> dùng 'which' và bỏ tân ngữ 'it' ở cuối câu.",
+          "points": 2
+        },
+        {
+          "order": 8,
+          "partType": "WRITING_PART_1",
+          "prompt": "She opened the cupboard. She kept her best glasses in there. (Combine using who/which/where)",
+          "correctAnswer": "She opened the cupboard where she kept her best glasses.",
+          "acceptedAnswersJson": [
+            "She opened the cupboard where she kept her best glasses."
+          ],
+          "explanation": "'the cupboard' chỉ nơi chốn -> dùng trạng từ quan hệ 'where' và bỏ 'in there'.",
+          "points": 2
+        },
+        {
+          "order": 9,
+          "partType": "WRITING_PART_1",
+          "prompt": "This is a very old house. General Giap lived here. (Combine using who/which/where)",
+          "correctAnswer": "This is a very old house where General Giap lived.",
+          "acceptedAnswersJson": [
+            "This is a very old house where General Giap lived."
+          ],
+          "explanation": "'a very old house' chỉ nơi chốn -> dùng 'where' và bỏ 'here'.",
+          "points": 2
+        },
+        {
+          "order": 10,
+          "partType": "WRITING_PART_1",
+          "prompt": "There's a great new bookshop in town. You can buy all the latest magazines there. (Combine using who/which/where)",
+          "correctAnswer": "There's a great new bookshop in town where you can buy all the latest magazines.",
+          "acceptedAnswersJson": [
+            "There's a great new bookshop in town where you can buy all the latest magazines.",
+            "There is a great new bookshop in town where you can buy all the latest magazines."
+          ],
+          "explanation": "'a great new bookshop in town' chỉ nơi chốn -> dùng 'where' và bỏ 'there'.",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "slug": "stage4-transform-04-conditionals",
+      "order": 4,
+      "type": "WRITING_TRANSFORM",
+      "title": "Viết lại câu – Dạng 4: First & Second Conditional (20 câu)",
+      "metadataJson": {
+        "typeNumber": 4,
+        "source": "B1_WRITING PART 1 - Chuyển đổi câu_Gửi SV.pdf Section IV.1 & IV.2"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "WRITING_PART_1",
+          "prompt": "I'll be very disappointed unless he passes his exam.\n→ If ______",
+          "correctAnswer": "If he doesn't pass his exam, I'll be very disappointed.",
+          "acceptedAnswersJson": [
+            "If he doesn't pass his exam, I'll be very disappointed.",
+            "If he does not pass his exam, I will be very disappointed.",
+            "If he doesn't pass his exam, I will be very disappointed."
+          ],
+          "explanation": "Unless + S + V(khẳng định) ↔ If + S + V(phủ định).",
+          "points": 2
+        },
+        {
+          "order": 2,
+          "partType": "WRITING_PART_1",
+          "prompt": "They won't let her into the concert if she doesn't have a ticket.\n→ Unless ______",
+          "correctAnswer": "Unless she has a ticket, they won't let her into the concert.",
+          "acceptedAnswersJson": [
+            "Unless she has a ticket, they won't let her into the concert.",
+            "Unless she has a ticket, they will not let her into the concert."
+          ],
+          "explanation": "If she doesn't have -> Unless she has (nhớ chia động từ 'has' cho ngôi thứ 3 số ít).",
+          "points": 2
+        },
+        {
+          "order": 3,
+          "partType": "WRITING_PART_1",
+          "prompt": "If she doesn't water these plants, they will die.\n→ Unless ______",
+          "correctAnswer": "Unless she waters these plants, they will die.",
+          "acceptedAnswersJson": [
+            "Unless she waters these plants, they will die."
+          ],
+          "explanation": "If she doesn't water -> Unless she waters.",
+          "points": 2
+        },
+        {
+          "order": 4,
+          "partType": "WRITING_PART_1",
+          "prompt": "I won't be able to do any work if I don't have a quiet room.\n→ Unless ______",
+          "correctAnswer": "Unless I have a quiet room, I won't be able to do any work.",
+          "acceptedAnswersJson": [
+            "Unless I have a quiet room, I won't be able to do any work.",
+            "Unless I have a quiet room, I will not be able to do any work."
+          ],
+          "explanation": "If I don't have -> Unless I have.",
+          "points": 2
+        },
+        {
+          "order": 5,
+          "partType": "WRITING_PART_1",
+          "prompt": "If you don't stop smoking, you will be seriously ill.\n→ Unless ______",
+          "correctAnswer": "Unless you stop smoking, you will be seriously ill.",
+          "acceptedAnswersJson": [
+            "Unless you stop smoking, you will be seriously ill."
+          ],
+          "explanation": "If you don't stop -> Unless you stop.",
+          "points": 2
+        },
+        {
+          "order": 6,
+          "partType": "WRITING_PART_1",
+          "prompt": "She won't agree to that unless you accept her suggestion.\n→ If ______",
+          "correctAnswer": "If you don't accept her suggestion, she won't agree to that.",
+          "acceptedAnswersJson": [
+            "If you don't accept her suggestion, she won't agree to that.",
+            "If you do not accept her suggestion, she will not agree to that.",
+            "If you don't accept her suggestion, she will not agree to that."
+          ],
+          "explanation": "Unless you accept -> If you don't accept.",
+          "points": 2
+        },
+        {
+          "order": 7,
+          "partType": "WRITING_PART_1",
+          "prompt": "If she doesn't pay up, we're going to be in real trouble.\n→ Unless ______",
+          "correctAnswer": "Unless she pays up, we're going to be in real trouble.",
+          "acceptedAnswersJson": [
+            "Unless she pays up, we're going to be in real trouble.",
+            "Unless she pays up, we are going to be in real trouble."
+          ],
+          "explanation": "If she doesn't pay up -> Unless she pays up.",
+          "points": 2
+        },
+        {
+          "order": 8,
+          "partType": "WRITING_PART_1",
+          "prompt": "If it doesn't rain this August, there will be water shortages.\n→ Unless ______",
+          "correctAnswer": "Unless it rains this August, there will be water shortages.",
+          "acceptedAnswersJson": [
+            "Unless it rains this August, there will be water shortages."
+          ],
+          "explanation": "If it doesn't rain -> Unless it rains.",
+          "points": 2
+        },
+        {
+          "order": 9,
+          "partType": "WRITING_PART_1",
+          "prompt": "Unless it stops raining, we will not have a picnic.\n→ If ______",
+          "correctAnswer": "If it doesn't stop raining, we will not have a picnic.",
+          "acceptedAnswersJson": [
+            "If it doesn't stop raining, we will not have a picnic.",
+            "If it doesn't stop raining, we won't have a picnic.",
+            "If it does not stop raining, we will not have a picnic."
+          ],
+          "explanation": "Unless it stops -> If it doesn't stop.",
+          "points": 2
+        },
+        {
+          "order": 10,
+          "partType": "WRITING_PART_1",
+          "prompt": "Unless you start now, you will not reach there in time.\n→ If ______",
+          "correctAnswer": "If you don't start now, you will not reach there in time.",
+          "acceptedAnswersJson": [
+            "If you don't start now, you will not reach there in time.",
+            "If you don't start now, you won't reach there in time.",
+            "If you do not start now, you will not reach there in time."
+          ],
+          "explanation": "Unless you start -> If you don't start.",
+          "points": 2
+        },
+        {
+          "order": 11,
+          "partType": "WRITING_PART_1",
+          "prompt": "I can't take you to the airport because I don't have a car. (Rewrite with the 2nd conditional)\n→ If ______",
+          "correctAnswer": "If I had a car, I could take you to the airport.",
+          "acceptedAnswersJson": [
+            "If I had a car, I could take you to the airport.",
+            "If I had a car, I would take you to the airport."
+          ],
+          "explanation": "Mệnh đề sau 'because' làm mệnh đề If; lùi thì về QKĐ và đảo phủ định thành khẳng định.",
+          "points": 2
+        },
+        {
+          "order": 12,
+          "partType": "WRITING_PART_1",
+          "prompt": "I have a headache. I can't go swimming. (Rewrite with the 2nd conditional)\n→ If ______",
+          "correctAnswer": "If I didn't have a headache, I could go swimming.",
+          "acceptedAnswersJson": [
+            "If I didn't have a headache, I could go swimming.",
+            "If I did not have a headache, I could go swimming.",
+            "If I didn't have a headache, I would go swimming."
+          ],
+          "explanation": "Hiện tại: have a headache (khẳng định) -> If loại 2: didn't have (phủ định); can't -> could.",
+          "points": 2
+        },
+        {
+          "order": 13,
+          "partType": "WRITING_PART_1",
+          "prompt": "We don't take a holiday this year because we haven't got any money. (Rewrite with the 2nd conditional)\n→ If ______",
+          "correctAnswer": "If we had some money, we would take a holiday this year.",
+          "acceptedAnswersJson": [
+            "If we had some money, we would take a holiday this year.",
+            "If we had money, we would take a holiday this year."
+          ],
+          "explanation": "Đảo phủ định thành khẳng định ('haven't got any money' -> 'had some money'; 'don't take' -> 'would take').",
+          "points": 2
+        },
+        {
+          "order": 14,
+          "partType": "WRITING_PART_1",
+          "prompt": "We don't live in a big house. We can't invite friends to stay. (Rewrite with the 2nd conditional)\n→ If ______",
+          "correctAnswer": "If we lived in a big house, we could invite friends to stay.",
+          "acceptedAnswersJson": [
+            "If we lived in a big house, we could invite friends to stay.",
+            "If we lived in a big house, we would invite friends to stay."
+          ],
+          "explanation": "don't live -> lived; can't invite -> could invite.",
+          "points": 2
+        },
+        {
+          "order": 15,
+          "partType": "WRITING_PART_1",
+          "prompt": "Kevin doesn't get good grades because he doesn't study much. (Rewrite with the 2nd conditional)\n→ If ______",
+          "correctAnswer": "If Kevin studied much, he would get good grades.",
+          "acceptedAnswersJson": [
+            "If Kevin studied much, he would get good grades.",
+            "If Kevin studied more, he would get good grades."
+          ],
+          "explanation": "Mệnh đề sau 'because' làm mệnh đề If: 'doesn't study' -> 'studied'; 'doesn't get' -> 'would get'.",
+          "points": 2
+        },
+        {
+          "order": 16,
+          "partType": "WRITING_PART_1",
+          "prompt": "Francis works very hard. He doesn't have time to spend with his family. (Rewrite with the 2nd conditional)\n→ If ______",
+          "correctAnswer": "If Francis didn't work very hard, he would have time to spend with his family.",
+          "acceptedAnswersJson": [
+            "If Francis didn't work very hard, he would have time to spend with his family.",
+            "If Francis did not work very hard, he would have time to spend with his family.",
+            "If Francis didn't work so hard, he would have time to spend with his family."
+          ],
+          "explanation": "works (khẳng định) -> didn't work (phủ định); doesn't have -> would have.",
+          "points": 2
+        },
+        {
+          "order": 17,
+          "partType": "WRITING_PART_1",
+          "prompt": "Andrea doesn't pay attention in class. Then she doesn't understand the homework. (Rewrite with the 2nd conditional)\n→ If ______",
+          "correctAnswer": "If Andrea paid attention in class, she would understand the homework.",
+          "acceptedAnswersJson": [
+            "If Andrea paid attention in class, she would understand the homework."
+          ],
+          "explanation": "doesn't pay -> paid; doesn't understand -> would understand.",
+          "points": 2
+        },
+        {
+          "order": 18,
+          "partType": "WRITING_PART_1",
+          "prompt": "Johnny's mom often gets angry with Johnny because he doesn't pick up his toys. (Rewrite with the 2nd conditional)\n→ If ______",
+          "correctAnswer": "If Johnny picked up his toys, his mom wouldn't often get angry with him.",
+          "acceptedAnswersJson": [
+            "If Johnny picked up his toys, his mom wouldn't often get angry with him.",
+            "If Johnny picked up his toys, his mom wouldn't get angry with him.",
+            "If Johnny picked up his toys, Johnny's mom wouldn't often get angry with him."
+          ],
+          "explanation": "Mệnh đề sau 'because' làm mệnh đề If: 'doesn't pick up' -> 'picked up'; 'gets angry' -> 'wouldn't get angry'.",
+          "points": 2
+        },
+        {
+          "order": 19,
+          "partType": "WRITING_PART_1",
+          "prompt": "Ben drives too fast so he gets a lot of speeding tickets. (Rewrite with the 2nd conditional)\n→ If ______",
+          "correctAnswer": "If Ben didn't drive too fast, he wouldn't get a lot of speeding tickets.",
+          "acceptedAnswersJson": [
+            "If Ben didn't drive too fast, he wouldn't get a lot of speeding tickets.",
+            "If Ben did not drive too fast, he would not get a lot of speeding tickets.",
+            "If Ben didn't drive so fast, he wouldn't get a lot of speeding tickets."
+          ],
+          "explanation": "Mệnh đề trước 'so' làm mệnh đề If: 'drives' -> 'didn't drive'; 'gets' -> 'wouldn't get'.",
+          "points": 2
+        },
+        {
+          "order": 20,
+          "partType": "WRITING_PART_1",
+          "prompt": "Andrew coughs a lot because he smokes. (Rewrite with the 2nd conditional)\n→ If ______",
+          "correctAnswer": "If Andrew didn't smoke, he wouldn't cough a lot.",
+          "acceptedAnswersJson": [
+            "If Andrew didn't smoke, he wouldn't cough a lot.",
+            "If Andrew did not smoke, he would not cough a lot."
+          ],
+          "explanation": "smokes -> didn't smoke; coughs -> wouldn't cough.",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "slug": "stage4-transform-05-reported-speech",
+      "order": 5,
+      "type": "WRITING_TRANSFORM",
+      "title": "Viết lại câu – Dạng 5: Direct → Reported Speech (10 câu)",
+      "metadataJson": {
+        "typeNumber": 5,
+        "source": "B1_WRITING PART 1 - Chuyển đổi câu_Gửi SV.pdf Section V"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "WRITING_PART_1",
+          "prompt": "Jane said, \"I want to study medicine, father.\"\n→ Jane told her father ______",
+          "correctAnswer": "Jane told her father that she wanted to study medicine.",
+          "acceptedAnswersJson": [
+            "Jane told her father that she wanted to study medicine.",
+            "Jane told her father she wanted to study medicine."
+          ],
+          "explanation": "Đổi ngôi 'I' -> 'she', lùi thì HTĐ 'want' -> QKĐ 'wanted'.",
+          "points": 2
+        },
+        {
+          "order": 2,
+          "partType": "WRITING_PART_1",
+          "prompt": "\"I studied music for five years,\" Alex said.\n→ Alex said ______",
+          "correctAnswer": "Alex said that he had studied music for five years.",
+          "acceptedAnswersJson": [
+            "Alex said that he had studied music for five years.",
+            "Alex said he had studied music for five years."
+          ],
+          "explanation": "Lùi thì QKĐ 'studied' -> QKHT 'had studied'; đổi 'I' -> 'he'.",
+          "points": 2
+        },
+        {
+          "order": 3,
+          "partType": "WRITING_PART_1",
+          "prompt": "\"I've been to Shanghai,\" she said.\n→ She said ______",
+          "correctAnswer": "She said that she had been to Shanghai.",
+          "acceptedAnswersJson": [
+            "She said that she had been to Shanghai.",
+            "She said she had been to Shanghai."
+          ],
+          "explanation": "Lùi thì HTHT 'have been' -> QKHT 'had been'; đổi 'I' -> 'she'.",
+          "points": 2
+        },
+        {
+          "order": 4,
+          "partType": "WRITING_PART_1",
+          "prompt": "\"We can help you,\" John said.\n→ John said ______",
+          "correctAnswer": "John said that they could help me.",
+          "acceptedAnswersJson": [
+            "John said that they could help me.",
+            "John said they could help me.",
+            "John said that they could help us."
+          ],
+          "explanation": "Đổi 'We' -> 'they', 'can' -> 'could', 'you' -> 'me' (hoặc 'us').",
+          "points": 2
+        },
+        {
+          "order": 5,
+          "partType": "WRITING_PART_1",
+          "prompt": "He said to me, \"I saw your friend at the cinema yesterday.\"\n→ He told me ______",
+          "correctAnswer": "He told me that he had seen my friend at the cinema the day before.",
+          "acceptedAnswersJson": [
+            "He told me that he had seen my friend at the cinema the day before.",
+            "He told me that he had seen my friend at the cinema the previous day.",
+            "He told me he had seen my friend at the cinema the day before."
+          ],
+          "explanation": "said to me -> told me; 'saw' -> 'had seen'; 'your' -> 'my'; 'yesterday' -> 'the day before / the previous day'.",
+          "points": 2
+        },
+        {
+          "order": 6,
+          "partType": "WRITING_PART_1",
+          "prompt": "Mr West said, \"I am very tired.\"\n→ Mr West said ______",
+          "correctAnswer": "Mr West said that he was very tired.",
+          "acceptedAnswersJson": [
+            "Mr West said that he was very tired.",
+            "Mr West said he was very tired."
+          ],
+          "explanation": "Đổi 'I' -> 'he', lùi thì 'am' -> 'was'.",
+          "points": 2
+        },
+        {
+          "order": 7,
+          "partType": "WRITING_PART_1",
+          "prompt": "He said, \"I am flying to Rome tomorrow.\"\n→ He said ______",
+          "correctAnswer": "He said that he was flying to Rome the next day.",
+          "acceptedAnswersJson": [
+            "He said that he was flying to Rome the next day.",
+            "He said that he was flying to Rome the following day.",
+            "He said he was flying to Rome the next day.",
+            "He said he was flying to Rome the following day."
+          ],
+          "explanation": "Lùi thì HTTD 'am flying' -> QKTD 'was flying'; 'tomorrow' -> 'the next day / the following day'.",
+          "points": 2
+        },
+        {
+          "order": 8,
+          "partType": "WRITING_PART_1",
+          "prompt": "George said, \"I have lived in this village all my life.\"\n→ George said ______",
+          "correctAnswer": "George said that he had lived in that village all his life.",
+          "acceptedAnswersJson": [
+            "George said that he had lived in that village all his life.",
+            "George said he had lived in that village all his life."
+          ],
+          "explanation": "'have lived' -> 'had lived'; 'this' -> 'that'; 'my' -> 'his'.",
+          "points": 2
+        },
+        {
+          "order": 9,
+          "partType": "WRITING_PART_1",
+          "prompt": "Peter said to me, \"I can't go out with you because I am not feeling well.\"\n→ Peter told me ______",
+          "correctAnswer": "Peter told me that he couldn't go out with me because he was not feeling well.",
+          "acceptedAnswersJson": [
+            "Peter told me that he couldn't go out with me because he was not feeling well.",
+            "Peter told me that he couldn't go out with me because he wasn't feeling well.",
+            "Peter told me he couldn't go out with me because he wasn't feeling well."
+          ],
+          "explanation": "'can't' -> 'couldn't'; 'you' -> 'me'; 'am not feeling' -> 'was not feeling'.",
+          "points": 2
+        },
+        {
+          "order": 10,
+          "partType": "WRITING_PART_1",
+          "prompt": "Helen said to me, \"I hope you have enjoyed yourself.\"\n→ Helen told me ______",
+          "correctAnswer": "Helen told me that she hoped I had enjoyed myself.",
+          "acceptedAnswersJson": [
+            "Helen told me that she hoped I had enjoyed myself.",
+            "Helen told me she hoped I had enjoyed myself."
+          ],
+          "explanation": "'hope' -> 'hoped'; 'you' -> 'I'; 'have enjoyed' -> 'had enjoyed'; 'yourself' -> 'myself'.",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "slug": "stage4-transform-06-modal-verbs",
+      "order": 6,
+      "type": "WRITING_TRANSFORM",
+      "title": "Viết lại câu – Dạng 6: Modal Verbs — must(n't) / should(n't) / have to (15 câu)",
+      "metadataJson": {
+        "typeNumber": 6,
+        "source": "B1_WRITING PART 1 - Chuyển đổi câu_Gửi SV.pdf Section VI"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "WRITING_PART_1",
+          "prompt": "Why was it necessary for you to go to school last Saturday?\n→ Why did you ______",
+          "correctAnswer": "Why did you have to go to school last Saturday?",
+          "acceptedAnswersJson": [
+            "Why did you have to go to school last Saturday?"
+          ],
+          "explanation": "'was it necessary' (quá khứ) -> dùng 'did you have to + V'.",
+          "points": 2
+        },
+        {
+          "order": 2,
+          "partType": "WRITING_PART_1",
+          "prompt": "I don't think it's a good idea for you to spend too much time playing games.\n→ You ______",
+          "correctAnswer": "You shouldn't spend too much time playing games.",
+          "acceptedAnswersJson": [
+            "You shouldn't spend too much time playing games.",
+            "You should not spend too much time playing games."
+          ],
+          "explanation": "'don't think it's a good idea' -> khuyên không nên làm gì: 'shouldn't + V'.",
+          "points": 2
+        },
+        {
+          "order": 3,
+          "partType": "WRITING_PART_1",
+          "prompt": "It's necessary for the children to wear a uniform.\n→ The children ______",
+          "correctAnswer": "The children have to wear a uniform.",
+          "acceptedAnswersJson": [
+            "The children have to wear a uniform.",
+            "The children must wear a uniform."
+          ],
+          "explanation": "'It's necessary' -> dùng 'have to + V' hoặc 'must + V'.",
+          "points": 2
+        },
+        {
+          "order": 4,
+          "partType": "WRITING_PART_1",
+          "prompt": "I think it would be a good idea to say sorry to your parents.\n→ You ______",
+          "correctAnswer": "You should say sorry to your parents.",
+          "acceptedAnswersJson": [
+            "You should say sorry to your parents."
+          ],
+          "explanation": "'would be a good idea' -> đưa ra lời khuyên: 'should + V'.",
+          "points": 2
+        },
+        {
+          "order": 5,
+          "partType": "WRITING_PART_1",
+          "prompt": "It is not a good idea for you to drink so much coffee.\n→ You ______",
+          "correctAnswer": "You shouldn't drink so much coffee.",
+          "acceptedAnswersJson": [
+            "You shouldn't drink so much coffee.",
+            "You should not drink so much coffee."
+          ],
+          "explanation": "'not a good idea' -> 'shouldn't + V'.",
+          "points": 2
+        },
+        {
+          "order": 6,
+          "partType": "WRITING_PART_1",
+          "prompt": "It is not necessary for him to apologize. He was absolutely right.\n→ He doesn't ______",
+          "correctAnswer": "He doesn't have to apologize.",
+          "acceptedAnswersJson": [
+            "He doesn't have to apologize.",
+            "He doesn't have to apologize. He was absolutely right."
+          ],
+          "explanation": "'It is not necessary' -> 'doesn't have to + V' (không cần thiết phải làm gì).",
+          "points": 2
+        },
+        {
+          "order": 7,
+          "partType": "WRITING_PART_1",
+          "prompt": "It is necessary for us to give him our answer today or we'll lose out on the contract.\n→ We have ______",
+          "correctAnswer": "We have to give him our answer today or we'll lose out on the contract.",
+          "acceptedAnswersJson": [
+            "We have to give him our answer today or we'll lose out on the contract.",
+            "We have to give him our answer today."
+          ],
+          "explanation": "'It is necessary for us' -> 'We have to + V'.",
+          "points": 2
+        },
+        {
+          "order": 8,
+          "partType": "WRITING_PART_1",
+          "prompt": "It's a good idea for you to go and lie down.\n→ You ______",
+          "correctAnswer": "You should go and lie down.",
+          "acceptedAnswersJson": [
+            "You should go and lie down."
+          ],
+          "explanation": "'It's a good idea' -> 'You should + V'.",
+          "points": 2
+        },
+        {
+          "order": 9,
+          "partType": "WRITING_PART_1",
+          "prompt": "It's not necessary for you to learn all the new words.\n→ You ______",
+          "correctAnswer": "You don't have to learn all the new words.",
+          "acceptedAnswersJson": [
+            "You don't have to learn all the new words.",
+            "You do not have to learn all the new words."
+          ],
+          "explanation": "'It's not necessary' -> 'You don't have to + V'.",
+          "points": 2
+        },
+        {
+          "order": 10,
+          "partType": "WRITING_PART_1",
+          "prompt": "Is it necessary for you to attend every English lesson?\n→ Do you ______",
+          "correctAnswer": "Do you have to attend every English lesson?",
+          "acceptedAnswersJson": [
+            "Do you have to attend every English lesson?"
+          ],
+          "explanation": "Câu hỏi hiện tại đơn với 'necessary' -> 'Do you have to + V?'.",
+          "points": 2
+        },
+        {
+          "order": 11,
+          "partType": "WRITING_PART_1",
+          "prompt": "It would be a good idea if Harry took a holiday.\n→ Harry ______",
+          "correctAnswer": "Harry should take a holiday.",
+          "acceptedAnswersJson": [
+            "Harry should take a holiday.",
+            "You should tell Harry to take a holiday."
+          ],
+          "explanation": "'It would be a good idea' -> 'Harry should take a holiday.'",
+          "points": 2
+        },
+        {
+          "order": 12,
+          "partType": "WRITING_PART_1",
+          "prompt": "It's not a good idea to leave a child unsupervised.\n→ You ______",
+          "correctAnswer": "You shouldn't leave a child unsupervised.",
+          "acceptedAnswersJson": [
+            "You shouldn't leave a child unsupervised.",
+            "You should not leave a child unsupervised."
+          ],
+          "explanation": "'It's not a good idea' -> 'You shouldn't + V'.",
+          "points": 2
+        },
+        {
+          "order": 13,
+          "partType": "WRITING_PART_1",
+          "prompt": "It is necessary to register in advance to take the course.\n→ You ______",
+          "correctAnswer": "You have to register in advance to take the course.",
+          "acceptedAnswersJson": [
+            "You have to register in advance to take the course.",
+            "You must register in advance to take the course."
+          ],
+          "explanation": "'It is necessary' -> 'You have to / must + V'.",
+          "points": 2
+        },
+        {
+          "order": 14,
+          "partType": "WRITING_PART_1",
+          "prompt": "It is not necessary to read all those books.\n→ You ______",
+          "correctAnswer": "You don't have to read all those books.",
+          "acceptedAnswersJson": [
+            "You don't have to read all those books.",
+            "You do not have to read all those books."
+          ],
+          "explanation": "'It is not necessary' -> 'You don't have to + V'.",
+          "points": 2
+        },
+        {
+          "order": 15,
+          "partType": "WRITING_PART_1",
+          "prompt": "I think she needs to spend more time with you.\n→ She ______",
+          "correctAnswer": "She should spend more time with you.",
+          "acceptedAnswersJson": [
+            "She should spend more time with you.",
+            "She has to spend more time with you."
+          ],
+          "explanation": "Đưa ra lời khuyên / sự cần thiết -> 'She should / has to spend more time with you.'",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "slug": "stage4-transform-07-although-despite",
+      "order": 7,
+      "type": "WRITING_TRANSFORM",
+      "title": "Viết lại câu – Dạng 7: Although ↔ Despite / In spite of (10 câu)",
+      "metadataJson": {
+        "typeNumber": 7,
+        "source": "B1_WRITING PART 1 - Chuyển đổi câu_Gửi SV.pdf Section VII"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "WRITING_PART_1",
+          "prompt": "Although she is beautiful, everybody hates her.\n→ In spite of ______",
+          "correctAnswer": "In spite of her beauty, everybody hates her.",
+          "acceptedAnswersJson": [
+            "In spite of her beauty, everybody hates her.",
+            "In spite of being beautiful, everybody hates her.",
+            "In spite of the fact that she is beautiful, everybody hates her."
+          ],
+          "explanation": "Although + S + be + adj -> In spite of + one's N ('her beauty') hoặc 'the fact that + S + V'.",
+          "points": 2
+        },
+        {
+          "order": 2,
+          "partType": "WRITING_PART_1",
+          "prompt": "Jane rarely sees Alan although they are neighbors.\n→ In spite of ______",
+          "correctAnswer": "In spite of being neighbors, Jane rarely sees Alan.",
+          "acceptedAnswersJson": [
+            "In spite of being neighbors, Jane rarely sees Alan.",
+            "In spite of the fact that they are neighbors, Jane rarely sees Alan."
+          ],
+          "explanation": "In spite of + V-ing ('being neighbors') hoặc 'the fact that they are neighbors'.",
+          "points": 2
+        },
+        {
+          "order": 3,
+          "partType": "WRITING_PART_1",
+          "prompt": "Kate did not do well in the exam in spite of working very hard.\n→ Although ______",
+          "correctAnswer": "Although Kate worked very hard, she did not do well in the exam.",
+          "acceptedAnswersJson": [
+            "Although Kate worked very hard, she did not do well in the exam.",
+            "Although Kate worked very hard, she didn't do well in the exam.",
+            "Although she worked very hard, Kate did not do well in the exam."
+          ],
+          "explanation": "Sau 'Although' dùng mệnh đề quá khứ đơn ('Kate worked very hard') đồng thì với 'did not do'.",
+          "points": 2
+        },
+        {
+          "order": 4,
+          "partType": "WRITING_PART_1",
+          "prompt": "Although I was very hungry, I couldn't eat.\n→ In spite of ______",
+          "correctAnswer": "In spite of being very hungry, I couldn't eat.",
+          "acceptedAnswersJson": [
+            "In spite of being very hungry, I couldn't eat.",
+            "In spite of my hunger, I couldn't eat.",
+            "In spite of the fact that I was very hungry, I couldn't eat."
+          ],
+          "explanation": "Cùng chủ ngữ 'I' -> rút gọn về V-ing: 'In spite of being very hungry'.",
+          "points": 2
+        },
+        {
+          "order": 5,
+          "partType": "WRITING_PART_1",
+          "prompt": "In spite of the difficulty, they managed to solve the math problem.\n→ Although ______",
+          "correctAnswer": "Although it was difficult, they managed to solve the math problem.",
+          "acceptedAnswersJson": [
+            "Although it was difficult, they managed to solve the math problem.",
+            "Although the math problem was difficult, they managed to solve it."
+          ],
+          "explanation": "Đổi cụm danh từ 'the difficulty' thành mệnh đề 'it was difficult / the math problem was difficult'.",
+          "points": 2
+        },
+        {
+          "order": 6,
+          "partType": "WRITING_PART_1",
+          "prompt": "She decided to go abroad for a year in spite of loving her boyfriend very much.\n→ Although ______",
+          "correctAnswer": "Although she loved her boyfriend very much, she decided to go abroad for a year.",
+          "acceptedAnswersJson": [
+            "Although she loved her boyfriend very much, she decided to go abroad for a year."
+          ],
+          "explanation": "Đổi V-ing 'loving' về mệnh đề quá khứ đơn 'she loved' đồng thì với 'decided'.",
+          "points": 2
+        },
+        {
+          "order": 7,
+          "partType": "WRITING_PART_1",
+          "prompt": "Although it was cold, Marie didn't put on her coat.\n→ In spite of ______",
+          "correctAnswer": "In spite of the cold, Marie didn't put on her coat.",
+          "acceptedAnswersJson": [
+            "In spite of the cold, Marie didn't put on her coat.",
+            "In spite of the cold weather, Marie didn't put on her coat.",
+            "In spite of the fact that it was cold, Marie didn't put on her coat."
+          ],
+          "explanation": "Mẫu thời tiết 'Although it was + adj' -> 'In spite of the + N / the cold weather'.",
+          "points": 2
+        },
+        {
+          "order": 8,
+          "partType": "WRITING_PART_1",
+          "prompt": "Clare did the work in spite of being ill.\n→ Although ______",
+          "correctAnswer": "Although Clare was ill, she did the work.",
+          "acceptedAnswersJson": [
+            "Although Clare was ill, she did the work.",
+            "Although she was ill, Clare did the work."
+          ],
+          "explanation": "Đổi 'being ill' thành mệnh đề quá khứ đơn 'Clare was ill'.",
+          "points": 2
+        },
+        {
+          "order": 9,
+          "partType": "WRITING_PART_1",
+          "prompt": "Although the weather was bad, we enjoyed our trip.\n→ In spite of ______",
+          "correctAnswer": "In spite of the bad weather, we enjoyed our trip.",
+          "acceptedAnswersJson": [
+            "In spite of the bad weather, we enjoyed our trip.",
+            "In spite of the fact that the weather was bad, we enjoyed our trip."
+          ],
+          "explanation": "Mẫu 'Although + N + be + adj' -> bỏ 'be', đảo tính từ lên trước danh từ: 'the bad weather'.",
+          "points": 2
+        },
+        {
+          "order": 10,
+          "partType": "WRITING_PART_1",
+          "prompt": "The children slept well in spite of the noise.\n→ Although ______",
+          "correctAnswer": "Although it was noisy, the children slept well.",
+          "acceptedAnswersJson": [
+            "Although it was noisy, the children slept well.",
+            "Although there was noise, the children slept well."
+          ],
+          "explanation": "Đổi danh từ 'the noise' thành mệnh đề 'it was noisy' hoặc 'there was noise'.",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "slug": "stage4-writing-letter-guide-and-prompts",
+      "order": 8,
+      "type": "WRITING_LETTER",
+      "title": "Viết Part 2: Hướng dẫn & 5 Đề Viết thư B1 (80–100 từ kèm bài mẫu)",
+      "contentMarkdown": "# Hướng dẫn Viết Thư Thân Mật B1 (80–100 từ – 20 điểm)\n\nTổng hợp cấu trúc chuẩn theo tài liệu `TA2-K62-Bài tập ôn tập - Viết - gửi SV.pdf` của Bộ môn Tiếng Anh, Đại học Thủy Lợi.\n\n## 1. Cấu trúc 3 phần chuẩn\n1. **Mở thư (Opening):**\n   - `Hi [Name],` / `Dear [Name],`\n   - `How are you? I hope you're well.`\n   - `Thanks for your letter. It was nice to hear from you.`\n2. **Thân thư (Body — trả lời ĐỦ tất cả các câu hỏi trong đề bài):**\n   - **Cảm ơn (Thanking):** `Thanks for + N / V-ing.`\n   - **Gợi ý (Suggesting):** `How/What about + V-ing?` | `Why don't you + V?` | `You could + V...`\n   - **Khuyên bảo (Giving advice):** `You should/shouldn't + V...` | `If I were you, I would + V...`\n   - **Bổ sung ý tương đồng:** `Besides this, ...` | `What's more, ...` | `Also, ...`\n   - **Ý tương phản:** `However, ...` | `On the other hand, ...` | `... but ...`\n3. **Kết thư (Closing):**\n   - `I'm looking forward to hearing from you.` / `Write back soon.` / `See you soon.`\n   - `Best wishes,` / `All the best,` / `Love,` + `[Tên của bạn]`\n\n## 2. Lưu ý ăn điểm tối đa (20 điểm)\n- Độ dài chuẩn **80–100 từ** (không quá ngắn dưới 70 từ).\n- Trả lời **đầy đủ mọi ý hỏi** trong đoạn thư trích dẫn của người bạn Anh.\n- Dùng câu ghép/câu phức tự nhiên (`because`, `although`, `which`, `so`) và chia đúng thì.\n",
+      "metadataJson": {
+        "targetWordCount": {
+          "min": 80,
+          "max": 100
+        },
+        "maxPoints": 20,
+        "prompts": [
+          {
+            "id": 1,
+            "title": "Đề mẫu 1: Eating at Home vs. in Restaurants (Đề thi mẫu TLU)",
+            "prompt": "This is part of a letter you receive from a British friend:\n\"I went to a great restaurant with my family last night. Which do you prefer: eating at home or in restaurants? Tell me about your favourite place to eat.\"\nNow write a letter of about 80–100 words to your friend.",
+            "modelAnswer": "Hi Amber,\nThanks for your letter. I hope you are doing well! Personally, I prefer eating at home on weekdays because home-cooked meals are healthier and cheaper. However, at weekends I love going out to restaurants with my family and friends so nobody has to cook or wash up. My favourite place to eat is a small Vietnamese restaurant near my house called Sen Quan. It is cosy and clean, and the staff are very friendly. They serve delicious pho and grilled spring rolls at reasonable prices. You should visit it with me one day!\nBest wishes,\nMinh",
+            "tips": "Trả lời đủ 2 ý: (1) thích ăn ở nhà hay nhà hàng hơn và lý do, (2) mô tả địa điểm ăn uống yêu thích."
+          },
+          {
+            "id": 2,
+            "title": "Đề mẫu 2: Visiting a City vs. the Countryside (TA2-K62 Part 3)",
+            "prompt": "This is part of a letter you receive from some English friends:\n\"For our next holiday, we want to visit your country. Is it best to spend our time in a city or in the countryside? Which would you recommend and why?\"\nNow write a letter of about 80–100 words answering your friends' questions.",
+            "modelAnswer": "Dear Sandra,\nI received your letter last Monday. I hope you are well! I think it is best for you to visit a city first because there are lots of interesting places, such as museums, lakes, shops, and lively night markets. In the evening, you can try delicious local street food and enjoy the city lights. However, in the last few days of your holiday, you could also visit the countryside. It is very peaceful and has stunning natural scenery, where you can go walking in the mountains and relax.\nSee you soon,\nLove,\nNatasha",
+            "tips": "Đưa ra gợi ý rõ ràng (city / countryside hoặc kết hợp cả hai) kèm lý do thuyết phục."
+          },
+          {
+            "id": 3,
+            "title": "Đề mẫu 3: A Day Trip to the Countryside (TA2-K62 Part 1)",
+            "prompt": "This is part of a letter you receive from an English friend, Sam:\n\"I went to the mountains with my family last weekend. Do you like going into the countryside? Tell me about the last time you went there.\"\nNow write a letter of about 80–100 words to Sam.",
+            "modelAnswer": "Hi Sam,\nThanks for your letter. Going to the mountains sounds great! My family and I all love going into the countryside whenever we have free time. We last went there on Saturday because the weather was quite nice, although it was raining a bit in the morning. First, we prepared a picnic and then got into the car, which my dad drove. We went to a quiet place by the river and had our picnic together. Then we walked a long way until it got cold in the evening. After that, we drove home again. It was a great day!\nBest wishes,\nLan",
+            "tips": "Chia thì quá khứ đơn (went, prepared, drove, walked) khi kể lại chuyến đi gần nhất."
+          },
+          {
+            "id": 4,
+            "title": "Đề mẫu 4: How Often You Eat Out & Your Favourite Restaurant (TA2-K62 Part 4)",
+            "prompt": "This is part of a letter you receive from an English friend, Christine:\n\"We had dinner at a new restaurant yesterday. It was great! How often do you eat out? What's your favourite restaurant like?\"\nNow write a letter of about 80–100 words answering your friend's questions.",
+            "modelAnswer": "Dear Christine,\nI received your letter this morning and was really happy to hear from you. I really like going out for dinner with my friends, although I don't eat out very often—usually once or twice a month. One of my favourite restaurants is a cosy family place in the city centre. It has warm lighting, soft music, and very polite waiters. Their grilled fish and fresh salads are always delicious and affordable. If you visit my hometown one day, I will definitely take you there for dinner!\nWrite back soon,\nBest wishes,\nLinh",
+            "tips": "Trả lời tần suất ăn ngoài (once/twice a month) và mô tả không gian, đồ ăn, dịch vụ của nhà hàng yêu thích."
+          },
+          {
+            "id": 5,
+            "title": "Đề thi thật TLU: School Uniform & Favourite Clothes",
+            "prompt": "This is part of a letter you receive from a British friend:\n\"I started my new school year 3 months ago and I love my school uniform. What about you? Do you like wearing uniform? What are your favourite clothes? Please tell me more about them. What are they like? Why do you like them?\"\nNow write a letter of about 80–100 words to your friend.",
+            "modelAnswer": "Hi Emma,\nThanks for your letter! I'm glad you like your new school year. At university, we don't have to wear a uniform every day, and honestly I prefer choosing my own clothes. My favourite clothes are casual outfits like plain cotton T-shirts, dark blue jeans, and white trainers. They are simple, comfortable, and easy to move in when I walk around campus or hang out with friends. What's more, cotton clothes keep me cool in summer and never go out of fashion. Write back soon and send me a photo of your uniform!\nBest wishes,\nHuy",
+            "tips": "Trả lời đủ 4 ý: có thích mặc đồng phục không, quần áo yêu thích là gì, chúng trông như thế nào, và tại sao thích."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "stage4-speaking-10-official-topics",
+      "order": 9,
+      "type": "SPEAKING",
+      "title": "Thi Nói B1: Bộ 10 Chủ đề Chính thức (No.1 – No.10) & Đáp án mẫu Part 3",
+      "contentMarkdown": "# Luyện thi Nói B1 Đại học Thủy Lợi (10 Chủ đề Chính thức – 20 điểm)\n\nBài thi Phỏng vấn (Speaking) kéo dài **8–10 phút**, tổng **20 điểm**:\n- **Part 1 – Personal Information (6 điểm, ~2 phút):** Giới thiệu bản thân (Tên, ngày sinh, quê quán, nơi ở, chuyên ngành/năm học, sở thích, dự định tương lai).\n- **Part 2 – Long Turn (8 điểm, 3–4 phút):** Bốc thăm 1 trong **10 chủ đề chính thức**, có 30 giây chuẩn bị và nói theo các ý gợi ý (Cue Card).\n- **Part 3 – Two-way Discussion (6 điểm, 3–4 phút):** Trả lời 4–6 câu hỏi mở rộng liên quan đến chủ đề ở Part 2.\n\nChọn từng chủ đề bên dưới để xem đầy đủ Cue Card Part 2, danh sách câu hỏi Part 3 và bài trả lời mẫu chuẩn B1!\n",
+      "metadataJson": {
+        "durationMinutes": "8-10",
+        "maxPoints": 20,
+        "topics": [
+          {
+            "topicNumber": 1,
+            "title": "Topic No.1: Keep Healthy",
+            "part1": [
+              "Name",
+              "Date of birth",
+              "Place of birth",
+              "Address (Where you live: rented room / dorm / family / relatives...)",
+              "Study (What year / What major)",
+              "Hobbies",
+              "Future plan(s)"
+            ],
+            "part2": {
+              "prompt": "Describe an activity you do to keep healthy.",
+              "bullets": [
+                "What it is",
+                "How often you do it",
+                "Where you do it",
+                "Who you do it with",
+                "And say why you like doing it."
+              ]
+            },
+            "part3": [
+              "What are some unhealthy habits?",
+              "Can you name some kinds of healthy food?",
+              "What other healthy habit(s) would you like to have? Why?",
+              "Is it easy to find places to exercise in your hometown?",
+              "What are the most popular ways of keeping healthy in your country?"
+            ],
+            "part3ModelAnswer": "1. Unhealthy habits include smoking, drinking too much alcohol, eating too much junk food, and not getting enough exercise.\n2. Healthy foods include fruits (like apples and berries), vegetables (such as broccoli and spinach), whole grains (like oats), lean proteins (chicken and fish), nuts, and plenty of water.\n3. I'd like to get enough sleep every night because it improves energy, focus, and mood.\n4. Yes, it is. In my hometown, there are numerous gyms, parks, and recreational facilities, making it easy to find places to exercise.\n5. In my country, the most popular way to stay healthy is walking or jogging together in the park every morning, along with eating balanced meals."
+          },
+          {
+            "topicNumber": 2,
+            "title": "Topic No.2: A TV Programme You Like",
+            "part1": [
+              "Name",
+              "Date of birth",
+              "Place of birth",
+              "Address (Where you live: rented room / dorm / family / relatives...)",
+              "Study (What year / What major)",
+              "Hobbies",
+              "Future plan(s)"
+            ],
+            "part2": {
+              "prompt": "Describe a TV programme that you like.",
+              "bullets": [
+                "What kind of programme it is",
+                "When you started watching the programme",
+                "What TV channel the programme is on",
+                "How often & when you watch it",
+                "Who you watch the programme with",
+                "And say what you like about it."
+              ]
+            },
+            "part3": [
+              "Why do people watch TV?",
+              "What can people learn from watching TV?",
+              "What are some advantages of watching TV?",
+              "What are some disadvantages of watching TV?",
+              "Do you think that people will stop watching TV in the future?"
+            ],
+            "part3ModelAnswer": "1. People watch TV for entertainment, information, relaxation, and to connect with popular culture. It is a source of both leisure and knowledge.\n2. People can learn about different topics such as science, history, cooking, travel, and improve their language skills.\n3. TV offers entertainment, keeps you informed, provides educational content, and introduces you to different cultures.\n4. Watching too much TV can harm your health, expose you to inappropriate content, and reduce physical activity and social interaction.\n5. Traditional TV may decline, but people will still watch programmes through streaming platforms and online services."
+          },
+          {
+            "topicNumber": 3,
+            "title": "Topic No.3: The Most Interesting Film You've Seen",
+            "part1": [
+              "Name",
+              "Date of birth",
+              "Place of birth",
+              "Address (Where you live: rented room / dorm / family / relatives...)",
+              "Study (What year / What major)",
+              "Hobbies",
+              "Future plan(s)"
+            ],
+            "part2": {
+              "prompt": "Talk about the most interesting film you've seen.",
+              "bullets": [
+                "What kind of film it is",
+                "When and where you watched it",
+                "What it is about",
+                "How you felt when you watched it",
+                "And say what you like most about it."
+              ]
+            },
+            "part3": [
+              "Name some popular kinds of films.",
+              "What kinds of movies do you think young people like?",
+              "Do you prefer watching films on TV or at the cinema? Why?",
+              "Do you like to watch films alone or with your friends?",
+              "Why do you think people like watching films?"
+            ],
+            "part3ModelAnswer": "1. Some popular film genres include action, comedy, drama, romance, science fiction, and animated movies.\n2. Young people often enjoy action, adventure, superhero, fantasy, and animated films because they are exciting and visually appealing.\n3. I prefer watching films on TV because of the convenience and comfort, though the cinema has better sound and a bigger screen.\n4. I enjoy watching films with friends because we can discuss the story and share our reactions afterwards.\n5. People enjoy watching films for entertainment, emotional connection, storytelling, and the chance to explore different worlds and experiences."
+          },
+          {
+            "topicNumber": 4,
+            "title": "Topic No.4: An Important Technology Item",
+            "part1": [
+              "Name",
+              "Date of birth",
+              "Place of birth",
+              "Address (Where you live: rented room / dorm / family / relatives...)",
+              "Study (What year / What major)",
+              "Hobbies",
+              "Future plan(s)"
+            ],
+            "part2": {
+              "prompt": "Describe a technology item that you have that is important to you.",
+              "bullets": [
+                "What it is",
+                "When and where you got it",
+                "What it is like",
+                "How it helps you in your life / What you use it for",
+                "And say what you like best about it."
+              ]
+            },
+            "part3": [
+              "What do people often do with their smartphone?",
+              "Tell some disadvantages of smartphones.",
+              "Can you name some great inventions that people have made?",
+              "What do you think is the greatest invention?",
+              "What invention would you like to see in the future?"
+            ],
+            "part3ModelAnswer": "1. People commonly use smartphones for making calls, texting, browsing the internet, using social media, taking photos, and accessing study or work apps.\n2. Disadvantages include addiction, privacy concerns, reduced face-to-face interaction, negative impacts on eyesight and sleep, and distractions.\n3. Great inventions include the wheel, electricity, the printing press, the internet, and the smartphone.\n4. I think the greatest invention is the internet because it has transformed the way we live, work, learn, and connect globally.\n5. I hope for future inventions that solve environmental problems and create clean energy for a healthier world."
+          },
+          {
+            "topicNumber": 5,
+            "title": "Topic No.5: Your Favourite Item of Clothing",
+            "part1": [
+              "Name",
+              "Date of birth",
+              "Place of birth",
+              "Address (Where you live: rented room / dorm / family / relatives...)",
+              "Study (What year / What major)",
+              "Hobbies",
+              "Future plan(s)"
+            ],
+            "part2": {
+              "prompt": "Describe your favourite item of clothing.",
+              "bullets": [
+                "What the clothing is",
+                "What it is like",
+                "When and where you got it",
+                "How often you wear it",
+                "And explain why you like wearing it."
+              ]
+            },
+            "part3": [
+              "What clothes do you like wearing? Why?",
+              "Can you name some popular patterns of clothes? What patterns of clothes do you like best?",
+              "Where do you often get your clothes from?",
+              "Do you like buying clothes online? Explain.",
+              "Do you prefer shopping for clothes alone or with others? Why?",
+              "What kind of clothes do young people like wearing in your country?"
+            ],
+            "part3ModelAnswer": "1. I prefer comfortable clothes like T-shirts and jeans because they are easy to move in.\n2. Popular clothing patterns include stripes, plaid, flowers, polka dots, and plain styles. I like stripes because they are classic and versatile.\n3. I usually buy clothes from local stores and occasionally online platforms like Shopee or Lazada.\n4. Yes, I enjoy buying clothes online because it is convenient and saves time; for example, I recently bought a pair of sneakers online.\n5. I like shopping with friends because it is more fun and I can get their opinions on what looks good.\n6. In my country, young people tend to favor casual clothing like jeans, graphic T-shirts, and sneakers for comfort and style."
+          },
+          {
+            "topicNumber": 6,
+            "title": "Topic No.6: Your Best Friend",
+            "part1": [
+              "Name",
+              "Date of birth",
+              "Place of birth",
+              "Address (Where you live: rented room / dorm / family / relatives...)",
+              "Study (What year / What major)",
+              "Hobbies",
+              "Future plan(s)"
+            ],
+            "part2": {
+              "prompt": "Talk about your best friend.",
+              "bullets": [
+                "Who he/she is",
+                "How long you have been friends with him/her",
+                "What this person looks like",
+                "What you usually do or did with him/her",
+                "And explain why he/she is one of your best friends."
+              ]
+            },
+            "part3": [
+              "Do you have many friends?",
+              "Why are friends important in our life?",
+              "How often do you meet your old friends?",
+              "What are important qualities of a good friend?",
+              "What kinds of friends don't you like?"
+            ],
+            "part3ModelAnswer": "1. Yes, I have a few close friends whom I value greatly for their support and companionship.\n2. Friends are important for emotional support, sharing life experiences, and creating a sense of belonging and connection.\n3. I try to meet my old friends regularly, usually a few times a month, to maintain our bond.\n4. The most important qualities of a good friend include trustworthiness, loyalty, empathy, good communication, and understanding.\n5. I don't like friends who are dishonest, unreliable, or consistently negative."
+          },
+          {
+            "topicNumber": 7,
+            "title": "Topic No.7: A Famous Person",
+            "part1": [
+              "Name",
+              "Date of birth",
+              "Place of birth",
+              "Address (Where you live: rented room / dorm / family / relatives...)",
+              "Study (What year / What major)",
+              "Hobbies",
+              "Future plan(s)"
+            ],
+            "part2": {
+              "prompt": "Describe a famous person that you are interested in.",
+              "bullets": [
+                "Who this person is",
+                "How you know about this person",
+                "What this person is famous for",
+                "And explain why you are interested in this person."
+              ]
+            },
+            "part3": [
+              "What sorts of people are famous in your country?",
+              "What are advantages and disadvantages of being famous?",
+              "How will he/she feel if a celebrity (a famous person) suddenly loses everything?",
+              "Would you like to become famous in the future? Why?"
+            ],
+            "part3ModelAnswer": "1. In my country, famous people include actors, singers, musicians, athletes, politicians, and social media influencers.\n2. Advantages of fame include more opportunities, wealth, and the ability to inspire positive change. Disadvantages include loss of privacy, constant public scrutiny, and emotional stress.\n3. If a celebrity suddenly loses everything, they may experience shock, sadness, and a deep sense of loss.\n4. No, I wouldn't, because I prefer a peaceful, free, and comfortable life where I can enjoy my privacy."
+          },
+          {
+            "topicNumber": 8,
+            "title": "Topic No.8: A City, Town or Village You Know Well",
+            "part1": [
+              "Name",
+              "Date of birth",
+              "Place of birth",
+              "Address (Where you live: rented room / dorm / family / relatives...)",
+              "Study (What year / What major)",
+              "Hobbies",
+              "Future plan(s)"
+            ],
+            "part2": {
+              "prompt": "Describe a city, town or village you know well.",
+              "bullets": [
+                "Where it is & what the weather is like there",
+                "What the people are like",
+                "What visitors can see and do there",
+                "And say what you like best about that place."
+              ]
+            },
+            "part3": [
+              "Do you like living in the city or in the countryside? Why?",
+              "What are advantages and disadvantages of living in the city / countryside?",
+              "What are the best things about your hometown?",
+              "Which city/province/country would you like to live in?"
+            ],
+            "part3ModelAnswer": "1. I like living in the city because it offers many conveniences, job opportunities, cultural activities, and modern amenities.\n2. Cities offer jobs and modern facilities but suffer from pollution and traffic jams. The countryside is peaceful with natural beauty, though it has fewer services and job opportunities.\n3. The best things about my hometown are its beautiful landscapes, friendly people, and delicious traditional food.\n4. I would like to live in Ho Chi Minh City or Da Nang because they are dynamic cities with great career opportunities and rich cultural life."
+          },
+          {
+            "topicNumber": 9,
+            "title": "Topic No.9: A Memorable Holiday",
+            "part1": [
+              "Name",
+              "Date of birth",
+              "Place of birth",
+              "Address (Where you live: rented room / dorm / family / relatives...)",
+              "Study (What year / What major)",
+              "Hobbies",
+              "Future plan(s)"
+            ],
+            "part2": {
+              "prompt": "Describe a memorable holiday you have had.",
+              "bullets": [
+                "Where & when you went",
+                "How you travelled there",
+                "Where you stayed",
+                "Who you went with & what you did",
+                "And why you remember this holiday well."
+              ]
+            },
+            "part3": [
+              "Do you like going on holiday? Why or why not?",
+              "What are some famous places to visit in Vietnam?",
+              "What's the most interesting place you've ever visited?",
+              "What's your favourite way of travelling? Why?",
+              "What things do you often take with you when you go on a holiday?"
+            ],
+            "part3ModelAnswer": "1. Yes, I do, because going on holiday gives me a chance to relax, recharge, and explore new places and cultures.\n2. Famous places in Vietnam include Ha Long Bay, Hanoi, Hoi An, Da Nang, Ho Chi Minh City, and the Mekong Delta.\n3. The most interesting place I have visited is Da Nang, which is famous for its clean beaches and delicious local cuisine like mi quang and banh xeo.\n4. I enjoy flying for long distances because it is fast and convenient, while trains are great for enjoying the scenery.\n5. When going on holiday, I usually take clothes, toiletries, a smartphone or camera, sunscreen, and personal documents."
+          },
+          {
+            "topicNumber": 10,
+            "title": "Topic No.10: A Restaurant You Like to Go To",
+            "part1": [
+              "Name",
+              "Date of birth",
+              "Place of birth",
+              "Address (Where you live: rented room / dorm / family / relatives...)",
+              "Study (What year / What major)",
+              "Hobbies",
+              "Future plan(s)"
+            ],
+            "part2": {
+              "prompt": "Describe a restaurant that you like to go to.",
+              "bullets": [
+                "Where this restaurant is",
+                "What kind of food it serves",
+                "How often you go there",
+                "And say why you like eating there so much."
+              ]
+            },
+            "part3": [
+              "How often do you eat at a restaurant?",
+              "Do you prefer to eat at home or at a restaurant? Why?",
+              "What kinds of restaurants are popular in your area/neighbourhood?",
+              "How can we encourage people to eat more healthily?"
+            ],
+            "part3ModelAnswer": "1. I usually eat at a restaurant about twice a month, mostly on weekends or special occasions.\n2. I prefer eating at home most of the time because it is more cost-effective and healthier, though restaurants are convenient when I want to try new dishes.\n3. In my neighbourhood, local family-owned eateries, street food stalls, fast-food chains, and casual dining restaurants are all very popular.\n4. We can encourage healthy eating through public awareness campaigns, school nutrition programs, and making fresh, nutritious food more affordable."
+          }
+        ]
+      }
+    }
+  ]
+}

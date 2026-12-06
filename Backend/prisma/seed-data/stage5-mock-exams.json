@@ -1,0 +1,2537 @@
+{
+  "stage": {
+    "order": 5,
+    "slug": "mock-exams",
+    "title": "Chặng 5: Thi thử Chuẩn đầu ra B1 TLU (75 phút – 80 điểm)",
+    "description": "Bộ 3 đề thi thử mô phỏng chuẩn 100% cấu trúc bài thi Viết 3 kỹ năng (Nghe 15' / 20đ – Đọc 30' / 30đ – Viết 30' / 30đ) của Trường Đại học Thủy Lợi.",
+    "passThreshold": 70
+  },
+  "mockExams": [
+    {
+      "slug": "mock-exam-1-tlu-sample",
+      "title": "Đề thi thử B1 số 1 – Chuẩn Đề thi Mẫu TLU (KET 6 Test 1 + Sample Reading & Writing)",
+      "totalPoints": 80,
+      "maxAutoScore": 60,
+      "durationMinutes": 75,
+      "sections": [
+        {
+          "key": "LISTENING",
+          "title": "Phần thi Nghe hiểu (Listening)",
+          "durationMinutes": 15,
+          "maxPoints": 20,
+          "maxAutoScore": 20,
+          "parts": [
+            {
+              "partNumber": 1,
+              "title": "KET 6 – Test 1 – Part 1 (Questions 1–5)",
+              "instructions": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+              "audioUrl": "/assets/audio/ket-6/test-1-part-1.mp3",
+              "transcript": "Now look at the instructions for Part One.\n[pause]\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. For questions 1—5, put a tick under\nthe right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is thirty, so there is a tick in box C.\nNow we are ready to start. Look at question one.\n[pause]\nOne. What must the man turn off?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nLet's go or we'll be late. Did you turn off the lights upstairs?\nYes, but wait a minute — I can hear the radio in the kitchen.\nOh dear. That's the television. I was watching the news. Can you go\nand turn it off and I'll start the car?\n0K.\nNow listen again.\n[repeat]\n[pause]\nTwo. Where's the girl's pen?\nGirl:\nBoy:\nGirl:\nBoy:\n[pause]\nWhere's my blue pen? I'm sure I put it in my bag.\nOh, sorry. I used it to do my homework and I left it on the table in\nthe kitchen.\nI can't see it.\nOh, I know, it's by the phone — I used it again to take a message and\nforgot to put it back in your bag. I'll get it for you.\nNow listen again.\n[repeat]\n[pause]\nThree. What will the boy do this evening?\nWoman:\nBoy:\nWoman:\nBoy:\n[pause]\nAre you going to practise your guitar with your friends here this\nevening?\nMatthew's playing in a football match tonight so we're going to do it\ntomorrow.\nWill you wash the car for me then? It's very dirty.\nSorry, Mum, I'm going to go and watch Matthew play. I'll do the car\nfor you at the weekend.\nNow listen again.\n[repeat]\n[pause]\nFour. What animals did they see on their holiday?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nDid you see any monkeys when you were on holiday in Kenya?\nLots of them! But we weren't so lucky with the lions.\nOh, that's a pity! What about elephants?\nNot this time, but we're going back next year so maybe we'll see\nsome elephants then.\nNow listen again.\n[pause]\nFive. What does the man want to buy?\nMan:\nDo you think this sweater will look nice with my jacket?\nWoman: The colour isn't quite right. What about that lovely blue shirt over\nMan:\nthere?\nIt is nice, but I've got lots of shirts already. I need something warm\nto wear under my jacket.\nWoman: Well, let's look in another shop then.\n[pause]\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part One.",
+              "maxPlays": 2,
+              "questions": [
+                {
+                  "order": 1,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-6-test-1-part-1",
+                  "prompt": "Question 1: What must the man turn off?",
+                  "mediaUrl": "/assets/images/listening/ket-6-t1-q1.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 1 câu 1: A.",
+                  "points": 1.5
+                },
+                {
+                  "order": 2,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-6-test-1-part-1",
+                  "prompt": "Question 2: Where's the girl's pen?",
+                  "mediaUrl": "/assets/images/listening/ket-6-t1-q2.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 1 câu 2: C.",
+                  "points": 1.5
+                },
+                {
+                  "order": 3,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-6-test-1-part-1",
+                  "prompt": "Question 3: What will the boy do this evening?",
+                  "mediaUrl": "/assets/images/listening/ket-6-t1-q3.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 1 câu 3: B.",
+                  "points": 1.5
+                },
+                {
+                  "order": 4,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-6-test-1-part-1",
+                  "prompt": "Question 4: What animals did they see on their holiday?",
+                  "mediaUrl": "/assets/images/listening/ket-6-t1-q4.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 1 câu 4: C.",
+                  "points": 1.5
+                },
+                {
+                  "order": 5,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-6-test-1-part-1",
+                  "prompt": "Question 5: What does the man want to buy?",
+                  "mediaUrl": "/assets/images/listening/ket-6-t1-q5.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 1 câu 5: C.",
+                  "points": 1.5
+                }
+              ]
+            },
+            {
+              "partNumber": 2,
+              "title": "KET 6 – Test 1 – Part 2 (Questions 6–10)",
+              "instructions": "Listen to David and Eva talking about a school art lesson. Where did they and their friends go to draw their pictures? (Example: 0. David – E. museum)",
+              "audioUrl": "/assets/audio/ket-6/test-1-part-2.mp3",
+              "transcript": "look at Part Two.\n[pause]\nListen to David and Eva talking about a school art lesson. Where did they and\ntheir friends go to draw their pictures? For questions 6—10, write a letter, A—H,\nnext to each person. You will hear the conversation twice.\n[pause]\nDavid:\nEva:\nDavid:\nEva:\nDavid:\nEva:\nDavid:\nEva:\nDavid:\nEva:\n[pause]\nI really enjoyed the art lesson yesterday, Eva.\nMe too, David. I liked going into the city to draw different places. Is\nthis your picture of the museum?\nYes. What did you draw?\nI couldn't decide between the castle and the market. In the end, I\ndid a drawing of people buying vegetables. Do you know what Luke\ndrew?\nYes, I met him in a café after the lesson. His picture was of some\npeople in the park having a picnic.\nI know Mary loves drawing water. Did she go to the river?\nShe went to the sports centre and drew some children having a\nswimming lesson. What about Patrick?\nWe were walking to the market together but then he saw someone\ncleaning windows in the bank and he stopped to draw that.\nCristina is the best artist. I saw her in Bridge Street sitting at a table\nhaving a drink. She was drawing a waiter talking to a customer. The\npicture looked really good.\nWhat a great an lesson!\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part Two.",
+              "maxPlays": 2,
+              "questions": [
+                {
+                  "order": 6,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-6-test-1-part-2",
+                  "prompt": "Question 6: Eva",
+                  "optionsJson": [
+                    "A. bank",
+                    "B. café",
+                    "C. castle",
+                    "D. market",
+                    "E. museum",
+                    "F. park",
+                    "G. river",
+                    "H. swimming pool"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 2 câu 6 (Eva): D. market.",
+                  "points": 1.25
+                },
+                {
+                  "order": 7,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-6-test-1-part-2",
+                  "prompt": "Question 7: Luke",
+                  "optionsJson": [
+                    "A. bank",
+                    "B. café",
+                    "C. castle",
+                    "D. market",
+                    "E. museum",
+                    "F. park",
+                    "G. river",
+                    "H. swimming pool"
+                  ],
+                  "correctAnswer": "F",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 2 câu 7 (Luke): F. park.",
+                  "points": 1.25
+                },
+                {
+                  "order": 8,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-6-test-1-part-2",
+                  "prompt": "Question 8: Mary",
+                  "optionsJson": [
+                    "A. bank",
+                    "B. café",
+                    "C. castle",
+                    "D. market",
+                    "E. museum",
+                    "F. park",
+                    "G. river",
+                    "H. swimming pool"
+                  ],
+                  "correctAnswer": "H",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 2 câu 8 (Mary): H. swimming pool.",
+                  "points": 1.25
+                },
+                {
+                  "order": 9,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-6-test-1-part-2",
+                  "prompt": "Question 9: Patrick",
+                  "optionsJson": [
+                    "A. bank",
+                    "B. café",
+                    "C. castle",
+                    "D. market",
+                    "E. museum",
+                    "F. park",
+                    "G. river",
+                    "H. swimming pool"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 2 câu 9 (Patrick): A. bank.",
+                  "points": 1.25
+                },
+                {
+                  "order": 10,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-6-test-1-part-2",
+                  "prompt": "Question 10: Cristina",
+                  "optionsJson": [
+                    "A. bank",
+                    "B. café",
+                    "C. castle",
+                    "D. market",
+                    "E. museum",
+                    "F. park",
+                    "G. river",
+                    "H. swimming pool"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 2 câu 10 (Cristina): B. café.",
+                  "points": 1.25
+                }
+              ]
+            },
+            {
+              "partNumber": 3,
+              "title": "KET 6 – Test 1 – Part 3 (Questions 11–15)",
+              "instructions": "Listen to Dawn talking about her trip to California. (Example: 0. Dawn went to California – A. last week.)",
+              "audioUrl": "/assets/audio/ket-6/test-1-part-3.mp3",
+              "transcript": "look at Part Three.\n[pause]\nListen to Dawn talking about her trip to California. For questions 11—15, tick A,\nB or C. You will hear the conversation twice. Look at questions 11—15 now. You\nhave 20 seconds.\n[pause]\nNow listen to the conversation.\nMan:\nDawn:\nMan:\nDawn:\nMan:\nDawn:\nMan:\nDawn:\nMan:\nHello, Dawn, I haven't seen you for weeks.\nWell, last month I went to California for a concert.\nHow did you get the concert ticket?\nMy computer wasn't working, so I couldn't use the internet, and the\npost takes too long, so I called the ticket office and booked one that\nway.\nReally? Was your plane ticket expensive?\nWell, most people pay three hundred and fifty pounds, but my\nstudent ticket was only two hundred and thirty pounds. Even flights\nbooked on the internet cost three hundred pounds.\nGreat! Did you stay in a student hotel?\nI was so lucky! My mother's old schoolfriend let me use her\napartment. That was nicer than going to a student place or a\ncampsite.\nTell me about the concert.\nDawn:\nMan:\nDawn:\nMan:\n[pause]\nWell, one group didn't come so it finished an hour early. That made\nme angry! But the music was great and very loud - I loved it!\nDid you go to the beach?\nWell, it was a long bus trip to get there so I only went once. Anyway,\nI spent most days buying clothes.\nIt all sounds great!\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part Three.",
+              "maxPlays": 2,
+              "questions": [
+                {
+                  "order": 11,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-6-test-1-part-3",
+                  "prompt": "Question 11: Dawn booked the concert ticket",
+                  "optionsJson": [
+                    "A. on the internet.",
+                    "B. over the phone.",
+                    "C. by post."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 3 câu 11: B. over the phone..",
+                  "points": 1.25
+                },
+                {
+                  "order": 12,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-6-test-1-part-3",
+                  "prompt": "Question 12: Dawn's plane ticket cost",
+                  "optionsJson": [
+                    "A. £230.",
+                    "B. £300.",
+                    "C. £350."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 3 câu 12: A. £230..",
+                  "points": 1.25
+                },
+                {
+                  "order": 13,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-6-test-1-part-3",
+                  "prompt": "Question 13: Dawn stayed in",
+                  "optionsJson": [
+                    "A. a student hotel.",
+                    "B. a family friend's home.",
+                    "C. a campsite."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 3 câu 13: B. a family friend's home..",
+                  "points": 1.25
+                },
+                {
+                  "order": 14,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-6-test-1-part-3",
+                  "prompt": "Question 14: Dawn thought the concert was",
+                  "optionsJson": [
+                    "A. not very good.",
+                    "B. too short.",
+                    "C. too noisy."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 3 câu 14: B. too short..",
+                  "points": 1.25
+                },
+                {
+                  "order": 15,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-6-test-1-part-3",
+                  "prompt": "Question 15: Most of the time, Dawn was",
+                  "optionsJson": [
+                    "A. on the beach.",
+                    "B. on a tour bus.",
+                    "C. in the shops."
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đáp án chính thức KET 6 Test 1 Part 3 câu 15: C. in the shops..",
+                  "points": 1.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "READING",
+          "title": "Phần thi Đọc hiểu (Reading)",
+          "durationMinutes": 30,
+          "maxPoints": 30,
+          "maxAutoScore": 30,
+          "parts": [
+            {
+              "partNumber": 1,
+              "title": "Reading Part 1: Grammar & Vocabulary (10 câu × 1.0đ)",
+              "questions": [
+                {
+                  "order": 1,
+                  "partType": "READING_PART_1",
+                  "prompt": "She ______ quietly in her room when suddenly the lights ______ out.",
+                  "optionsJson": [
+                    "A. read/went",
+                    "B. read/were going",
+                    "C. was reading/went",
+                    "D. was reading/were going"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Hành động đang diễn ra (was reading - QKTD) bị hành động khác chen ngang (went out - QKĐ).",
+                  "points": 1
+                },
+                {
+                  "order": 2,
+                  "partType": "READING_PART_1",
+                  "prompt": "\"I haven't got enough money to pay for my ticket.\" – \"It's OK. I ______ you some.\"",
+                  "optionsJson": [
+                    "A. will lend",
+                    "B. lend",
+                    "C. am going to lend",
+                    "D. am lending"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Quyết định tức thì / lời đề nghị giúp đỡ ngay lúc nói -> 'will lend'.",
+                  "points": 1
+                },
+                {
+                  "order": 3,
+                  "partType": "READING_PART_1",
+                  "prompt": "My dad always throws away my ______ T-shirts without asking me first.",
+                  "optionsJson": [
+                    "A. old dirty cotton",
+                    "B. dirty cotton old",
+                    "C. cotton old dirty",
+                    "D. dirty old cotton"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Trật tự tính từ OSASCOMP: dirty (Opinion) -> old (Age) -> cotton (Material).",
+                  "points": 1
+                },
+                {
+                  "order": 4,
+                  "partType": "READING_PART_1",
+                  "prompt": "Don't worry if you ______ – you'll do better next time.",
+                  "optionsJson": [
+                    "A. attend classes",
+                    "B. go on school trips",
+                    "C. pass the exams",
+                    "D. get a bad grade"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Đừng lo lắng nếu bị điểm kém — lần sau sẽ làm tốt hơn ('get a bad grade').",
+                  "points": 1
+                },
+                {
+                  "order": 5,
+                  "partType": "READING_PART_1",
+                  "prompt": "I don't mind being ______ if I feel the other team deserves to win.",
+                  "optionsJson": [
+                    "A. defeated",
+                    "B. scored",
+                    "C. failed",
+                    "D. won"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Cấu trúc bị động 'being + V3/ed': bị đánh bại ('being defeated').",
+                  "points": 1
+                },
+                {
+                  "order": 6,
+                  "partType": "READING_PART_1",
+                  "prompt": "Customers are asked to try on clothes in the ______ in a store.",
+                  "optionsJson": [
+                    "A. changing room",
+                    "B. café",
+                    "C. market",
+                    "D. department store"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Thử quần áo trong phòng thử đồ -> 'changing room'.",
+                  "points": 1
+                },
+                {
+                  "order": 7,
+                  "partType": "READING_PART_1",
+                  "prompt": "Jenna's holiday home is ______, so it's easy to get to the beach.",
+                  "optionsJson": [
+                    "A. in the city",
+                    "B. in the countryside",
+                    "C. in the mountains",
+                    "D. on the coast"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Dễ dàng ra bãi biển -> nằm ven biển ('on the coast').",
+                  "points": 1
+                },
+                {
+                  "order": 8,
+                  "partType": "READING_PART_1",
+                  "prompt": "I still can't ______ up my mind which T-shirt to buy – blue or green?",
+                  "optionsJson": [
+                    "A. have",
+                    "B. do",
+                    "C. make",
+                    "D. go"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Cụm cố định: 'make up one's mind' (đưa ra quyết định).",
+                  "points": 1
+                },
+                {
+                  "order": 9,
+                  "partType": "READING_PART_1",
+                  "prompt": "The number of people watching TV is going ______ because people are spending more time online.",
+                  "optionsJson": [
+                    "A. on",
+                    "B. down",
+                    "C. up",
+                    "D. for"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "'go down' = giảm xuống (do mọi người xem online nhiều hơn).",
+                  "points": 1
+                },
+                {
+                  "order": 10,
+                  "partType": "READING_PART_1",
+                  "prompt": "Don't forget to collect your ______ when you get off a plane.",
+                  "optionsJson": [
+                    "A. boarding card",
+                    "B. luggage",
+                    "C. station",
+                    "D. security"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Xuống máy bay nhớ lấy hành lý -> 'luggage'.",
+                  "points": 1
+                }
+              ]
+            },
+            {
+              "partNumber": 2,
+              "title": "Reading Part 2: Signs & Notices (5 câu × 1.0đ)",
+              "questions": [
+                {
+                  "order": 11,
+                  "partType": "READING_PART_2",
+                  "prompt": "To: Emily | From: Katie\nIf you bring your student card tomorrow, your train ticket will cost less. I've found my card. See you in queue at ticket office.",
+                  "optionsJson": [
+                    "A. Katie will buy Emily's train ticket for her.",
+                    "B. Emily's train ticket will be cheaper than Katie's.",
+                    "C. Katie will meet Emily before they get on the train."
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "'See you in queue at ticket office' -> Katie sẽ gặp Emily tại quầy vé trước khi lên tàu.",
+                  "points": 1
+                },
+                {
+                  "order": 12,
+                  "partType": "READING_PART_2",
+                  "prompt": "SIGN:\nLOCKERS IN THIS AREA ARE RESERVED FOR USE BY VISITING TEAM ONLY",
+                  "optionsJson": [
+                    "A. Anyone who takes part in a swimming competition may use these lockers.",
+                    "B. Swimmers from visiting teams needn't pay to use lockers.",
+                    "C. Members of the local team can't use these lockers."
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Tủ đồ chỉ dành riêng cho đội khách ('visiting team only') -> thành viên đội chủ nhà ('local team') không được dùng.",
+                  "points": 1
+                },
+                {
+                  "order": 13,
+                  "partType": "READING_PART_2",
+                  "prompt": "NOTE:\nPaola,\nDo you want to go to the concert with James tonight? Ring him before six to tell him. He'll go with someone else if he doesn't hear from you by then.\nTim",
+                  "optionsJson": [
+                    "A. Paola won't be able to go to the concert unless she phones James by six.",
+                    "B. James wants Paola to find someone to go to the concert with him.",
+                    "C. James can no longer go to the concert with Paola at six."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Nếu không gọi cho James trước 6 giờ thì James sẽ đi với người khác -> Paola không thể đi cùng trừ khi gọi trước 6 giờ.",
+                  "points": 1
+                },
+                {
+                  "order": 14,
+                  "partType": "READING_PART_2",
+                  "prompt": "SIGN:\nEXIT\nTHIS DOOR MAY ONLY BE USED BY STAFF AFTER 5 P.M.",
+                  "optionsJson": [
+                    "A. You must ask a member of staff to unlock this door.",
+                    "B. People who work here must leave the building by 5 p.m.",
+                    "C. You may use this door in the evening if you work here."
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Cửa này chỉ nhân viên ('staff') mới được sử dụng sau 5 giờ chiều -> nếu bạn làm việc ở đây, bạn có thể dùng cửa vào buổi tối.",
+                  "points": 1
+                },
+                {
+                  "order": 15,
+                  "partType": "READING_PART_2",
+                  "prompt": "NOTE:\nChris,\nI've written this letter to Sam, but I can't find his address. Have you got it? If not, can you ring Mum and ask her? Then please post it.\nSarah",
+                  "optionsJson": [
+                    "A. Chris should phone Sam if he doesn't know the address.",
+                    "B. Chris should send the letter when he has found out the address.",
+                    "C. Chris should ask Mum to write the address and send the letter."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Chris cần tìm/hỏi địa chỉ (từ mẹ nếu không có), sau đó gửi thư đi ('Then please post it').",
+                  "points": 1
+                }
+              ]
+            },
+            {
+              "partNumber": 3,
+              "title": "Reading Part 3: Reading Comprehension (5 câu × 1.0đ)",
+              "passageTitle": "Passage 1: Once in a Blue Moon",
+              "passageContent": "Have you ever heard someone use the phrase \"once in a blue moon\"? People use this expression to describe something that they do not do very often. For example, someone might say that he tries to avoid eating sweets because they are unhealthy, but will eat chocolate \"once in a blue moon\". While many people use this phrase, not everyone knows the meaning behind it. The first thing to know is that the moon itself is never actually blue. This is just an expression. The phrase \"blue moon\" actually has to do with the shape of the moon, not the color.\n\nAs the moon travels around the earth, it appears to change shape. We have certain names with certain shapes of the moon. For example, when we can see a small part of the moon, it is called a crescent moon. A crescent is a shape that looks like the tip of a fingernail. When we cannot see the moon at all, it is called a new moon. When we can see the entire moon, it is called a full moon. Usually, there is only one full moon every month. Sometimes, however, there will be two full moons in one month. When this happens, the second full moon is called a \"blue moon\".\n\nOver the next 20 years, there will only be 15 blue moons. As you can see, a blue moon is a very rare event. This fact has led people to use the expression \"once in a blue moon\" to describe other very rare events in their lives.",
+              "questions": [
+                {
+                  "order": 16,
+                  "partType": "READING_PART_3",
+                  "prompt": "Which of the following would be a good example of someone doing something \"once in a blue moon\"?",
+                  "optionsJson": [
+                    "A. Mary likes to go to the mountains every weekend. Mary goes to the mountains once in a blue moon.",
+                    "B. Tom rarely remembers to take out the trash. Tom takes out the trash once in a blue moon.",
+                    "C. Cindy washes the dishes every day. Cindy washes the dishes once in a blue moon.",
+                    "D. Minh sometimes forgets to do his homework. Minh forgets to do his homework once in a blue moon."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "'Once in a blue moon' dùng để chỉ việc rất hiếm khi làm ('rarely'). Tom hiếm khi nhớ đổ rác -> đáp án B.",
+                  "points": 1,
+                  "passageSlug": "p3-once-in-a-blue-moon"
+                },
+                {
+                  "order": 17,
+                  "partType": "READING_PART_3",
+                  "prompt": "The word \"it\" in \"As the moon travels around the earth, it appears to change shape\" refers to ______.",
+                  "optionsJson": [
+                    "A. the earth",
+                    "B. the shape",
+                    "C. the name",
+                    "D. the moon"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Chủ ngữ của mệnh đề trước là 'the moon', nên 'it' thay thế cho 'the moon' (mặt trăng).",
+                  "points": 1,
+                  "passageSlug": "p3-once-in-a-blue-moon"
+                },
+                {
+                  "order": 18,
+                  "partType": "READING_PART_3",
+                  "prompt": "When does a blue moon happen in nature?",
+                  "optionsJson": [
+                    "A. When there are two full moons in one month.",
+                    "B. When we cannot see the moon at all.",
+                    "C. When the moon has a blue color.",
+                    "D. When we can only see a small part of the moon."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đoạn 2 nêu rõ: 'Sometimes, however, there will be two full moons in one month. When this happens, the second full moon is called a blue moon.'",
+                  "points": 1,
+                  "passageSlug": "p3-once-in-a-blue-moon"
+                },
+                {
+                  "order": 19,
+                  "partType": "READING_PART_3",
+                  "prompt": "What does the word \"entire\" in \"When we can see the entire moon\" mean?",
+                  "optionsJson": [
+                    "A. every",
+                    "B. some",
+                    "C. whole",
+                    "D. half"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "'entire' = toàn bộ, trọn vẹn -> đồng nghĩa với 'whole'.",
+                  "points": 1,
+                  "passageSlug": "p3-once-in-a-blue-moon"
+                },
+                {
+                  "order": 20,
+                  "partType": "READING_PART_3",
+                  "prompt": "In the final paragraph, the author states, \"Over the next 20 years, there will only be 15 blue moons.\" This means that over the next 20 years, a blue moon will happen ______.",
+                  "optionsJson": [
+                    "A. once a year",
+                    "B. once every two years",
+                    "C. more than once a year",
+                    "D. less than once a year"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "15 lần trong 20 năm (15/20 = 0,75 lần/năm) tức là ít hơn 1 lần mỗi năm ('less than once a year').",
+                  "points": 1,
+                  "passageSlug": "p3-once-in-a-blue-moon"
+                }
+              ]
+            },
+            {
+              "partNumber": 4,
+              "title": "Reading Part 4: Cloze Test (10 câu × 1.0đ)",
+              "passageTitle": "Cloze 1: The Secret Power of Music",
+              "passageContent": "In the book 'The Secret Power of Music', David Tame has written music is (21) ______ than a language and it is the language of languages. It can be said that music is of all the arts. There is none of other arts that more (22) ______ moves and changes the consciousness.\n\nIt can be said that music is a very powerful tool (23) ______ can have positive effects, virtually life-saving mentally and physically when (24) ______ in the right context, but has equally destructive and detrimental potential if used negatively.\n\nMusic has a definite effect (25) ______ people, animals and plants. (26) ______, it can have a powerful (27) ______ on our body, mind, and emotions. Music with a 'beat' can stimulate our body; music with powerful melodies and harmonies performed with feeling can make us weep or cry out with (28) ______; and music like the figures of Bach and Mozart can be mentally strong. Every Hollywood movie producer is (29) ______ of the power of music, and that is why it plays (30) ______ a key role in motion pictures. The music that accompanies movies grabs our feelings.",
+              "questions": [
+                {
+                  "order": 21,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (21): music is ______ than a language",
+                  "optionsJson": [
+                    "A. many",
+                    "B. much",
+                    "C. more",
+                    "D. as"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Cấu trúc cố định: 'more than a language' (hơn cả một ngôn ngữ).",
+                  "points": 1,
+                  "passageSlug": "p4-secret-power-of-music"
+                },
+                {
+                  "order": 22,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (22): that more ______ moves and changes the consciousness",
+                  "optionsJson": [
+                    "A. power",
+                    "B. powerful",
+                    "C. powerfully",
+                    "D. powerless"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Bổ nghĩa cho động từ 'moves and changes' -> cần trạng từ 'powerfully'.",
+                  "points": 1,
+                  "passageSlug": "p4-secret-power-of-music"
+                },
+                {
+                  "order": 23,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (23): a very powerful tool ______ can have positive effects",
+                  "optionsJson": [
+                    "A. that",
+                    "B. when",
+                    "C. where",
+                    "D. whose"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đại từ quan hệ thay thế cho danh từ chỉ vật 'tool' làm chủ ngữ -> 'that'.",
+                  "points": 1,
+                  "passageSlug": "p4-secret-power-of-music"
+                },
+                {
+                  "order": 24,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (24): when ______ in the right context",
+                  "optionsJson": [
+                    "A. it uses",
+                    "B. it is used",
+                    "C. it used to",
+                    "D. it is used to"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Âm nhạc được sử dụng trong đúng bối cảnh -> thể bị động 'it is used'.",
+                  "points": 1,
+                  "passageSlug": "p4-secret-power-of-music"
+                },
+                {
+                  "order": 25,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (25): Music has a definite effect ______ people, animals and plants.",
+                  "optionsJson": [
+                    "A. in",
+                    "B. on",
+                    "C. for",
+                    "D. of"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Cụm từ cố định: 'have an effect on sth/sb' (có tác động lên).",
+                  "points": 1,
+                  "passageSlug": "p4-secret-power-of-music"
+                },
+                {
+                  "order": 26,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (26): ______, it can have a powerful (27) ______ on our body...",
+                  "optionsJson": [
+                    "A. So that",
+                    "B. So as to",
+                    "C. So",
+                    "D. In fact"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Đứng đầu câu nhấn mạnh sự thật/chi tiết hơn -> 'In fact' (Thực tế là).",
+                  "points": 1,
+                  "passageSlug": "p4-secret-power-of-music"
+                },
+                {
+                  "order": 27,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (27): it can have a powerful ______ on our body, mind, and emotions.",
+                  "optionsJson": [
+                    "A. interest",
+                    "B. entertainment",
+                    "C. delight",
+                    "D. influence"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Cụm từ cố định: 'have a powerful influence on' (có ảnh hưởng mạnh mẽ lên).",
+                  "points": 1,
+                  "passageSlug": "p4-secret-power-of-music"
+                },
+                {
+                  "order": 28,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (28): make us weep or cry out with ______",
+                  "optionsJson": [
+                    "A. joy",
+                    "B. joyful",
+                    "C. joyfully",
+                    "D. joyless"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Sau giới từ 'with' cần danh từ -> 'cry out with joy' (vỡ òa trong niềm vui).",
+                  "points": 1,
+                  "passageSlug": "p4-secret-power-of-music"
+                },
+                {
+                  "order": 29,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (29): Every Hollywood movie producer is ______ of the power of music",
+                  "optionsJson": [
+                    "A. famous",
+                    "B. strong",
+                    "C. aware",
+                    "D. absorbed"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Cụm tính từ cố định: 'be aware of sth' (nhận thức rõ về điều gì).",
+                  "points": 1,
+                  "passageSlug": "p4-secret-power-of-music"
+                },
+                {
+                  "order": 30,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (30): that is why it plays ______ a key role in motion pictures.",
+                  "optionsJson": [
+                    "A. so",
+                    "B. such",
+                    "C. so that",
+                    "D. so many"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Cấu trúc 'such + a/an + adj + N (số ít)' -> 'such a key role'.",
+                  "points": 1,
+                  "passageSlug": "p4-secret-power-of-music"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "WRITING",
+          "title": "Phần thi Viết (Writing)",
+          "durationMinutes": 30,
+          "maxPoints": 30,
+          "maxAutoScore": 10,
+          "parts": [
+            {
+              "partNumber": 1,
+              "title": "Writing Part 1: Sentence Transformation (5 câu × 2.0 điểm = 10 điểm)",
+              "instructions": "Rewrite the sentences without changing the meaning.",
+              "questions": [
+                {
+                  "order": 31,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "She started working for a foreign company when she graduated from university.\n→ She has ______",
+                  "correctAnswer": "She has worked for a foreign company since she graduated from university.",
+                  "acceptedAnswersJson": [
+                    "She has worked for a foreign company since she graduated from university.",
+                    "She has been working for a foreign company since she graduated from university."
+                  ],
+                  "explanation": "Đổi 'started working ... when' sang Hiện tại hoàn thành 'has worked / has been working ... since'.",
+                  "points": 2
+                },
+                {
+                  "order": 32,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "This is the laptop. My brother has just bought it. (using a relative pronoun)\n→ This is ______",
+                  "correctAnswer": "This is the laptop which my brother has just bought.",
+                  "acceptedAnswersJson": [
+                    "This is the laptop which my brother has just bought.",
+                    "This is the laptop that my brother has just bought."
+                  ],
+                  "explanation": "'the laptop' là danh từ chỉ vật -> dùng đại từ quan hệ 'which / that' và bỏ tân ngữ 'it'.",
+                  "points": 2
+                },
+                {
+                  "order": 33,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "People throw rubbish in the streets so the streets don't look nice. (Write the second conditional)\n→ If ______",
+                  "correctAnswer": "If people didn't throw rubbish in the streets, they would look nice.",
+                  "acceptedAnswersJson": [
+                    "If people didn't throw rubbish in the streets, they would look nice.",
+                    "If people didn't throw rubbish in the streets, the streets would look nice.",
+                    "If people did not throw rubbish in the streets, the streets would look nice."
+                  ],
+                  "explanation": "Câu điều kiện loại 2 trái hiện tại: 'throw' -> 'didn't throw'; 'don't look nice' -> 'would look nice'.",
+                  "points": 2
+                },
+                {
+                  "order": 34,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "The boys said, \"We won the football match because the whole team played really well.\"\n→ The boys said that ______",
+                  "correctAnswer": "The boys said that they had won the football match because the whole team had played really well.",
+                  "acceptedAnswersJson": [
+                    "The boys said that they had won the football match because the whole team had played really well.",
+                    "The boys said that they had won the football match because the whole team played really well."
+                  ],
+                  "explanation": "Câu tường thuật: đổi 'We' -> 'they', lùi thì QKĐ 'won / played' -> QKHT 'had won / had played'.",
+                  "points": 2
+                },
+                {
+                  "order": 35,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "Although their house is small, they keep it neat and tidy.\n→ Despite ______",
+                  "correctAnswer": "Despite their small house, they keep it neat and tidy.",
+                  "acceptedAnswersJson": [
+                    "Despite their small house, they keep it neat and tidy.",
+                    "Despite the fact that their house is small, they keep it neat and tidy."
+                  ],
+                  "explanation": "Although + N + be + adj -> Despite + adj + N ('their small house') hoặc 'the fact that + S + V'.",
+                  "points": 2
+                }
+              ]
+            },
+            {
+              "partNumber": 2,
+              "title": "Writing Part 2: Letter Writing (80–100 từ – 20 điểm tự đối chiếu bài mẫu)",
+              "instructions": "Write an informal letter of about 80–100 words answering all questions in your friend's letter.",
+              "questions": [
+                {
+                  "order": 36,
+                  "partType": "WRITING_PART_2",
+                  "prompt": "This is part of a letter you receive from a British friend:\n\"I went to a great restaurant with my family last night. Which do you prefer: eating at home or in restaurants? Tell me about your favourite place to eat.\"\nNow write a letter of about 80–100 words to your friend.",
+                  "modelAnswer": "Hi Amber,\nThanks for your letter. I hope you are doing well! Personally, I prefer eating at home on weekdays because home-cooked meals are healthier and cheaper. However, at weekends I love going out to restaurants with my family and friends so nobody has to cook or wash up. My favourite place to eat is a small Vietnamese restaurant near my house called Sen Quan. It is cosy and clean, and the staff are very friendly. They serve delicious pho and grilled spring rolls at reasonable prices. You should visit it with me one day!\nBest wishes,\nMinh",
+                  "explanation": "Trả lời đủ 2 ý: (1) thích ăn ở nhà hay nhà hàng hơn và lý do, (2) mô tả địa điểm ăn uống yêu thích.",
+                  "points": 20
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mock-exam-2-tlu-real-sheet",
+      "title": "Đề thi thử B1 số 2 – Chuẩn Đề thi Thật TLU (KET 6 Test 2 + Đề thi thực tế)",
+      "totalPoints": 80,
+      "maxAutoScore": 60,
+      "durationMinutes": 75,
+      "sections": [
+        {
+          "key": "LISTENING",
+          "title": "Phần thi Nghe hiểu (Listening)",
+          "durationMinutes": 15,
+          "maxPoints": 20,
+          "maxAutoScore": 20,
+          "parts": [
+            {
+              "partNumber": 1,
+              "title": "KET 6 – Test 2 – Part 1 (Questions 1–5)",
+              "instructions": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+              "audioUrl": "/assets/audio/ket-6/test-2-part-1.mp3",
+              "transcript": "Now look at the instructions for Part One.\n[pause]\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. For questions 1—5, put a tick under\nthe right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is thirty, so there is a tick in box C.\nNow we are ready to start. Look at question one.\n[pause]\nOne. Which day is the man's appointment?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nI'd like to make an appointment to see Dr Owen tomorrow morning, please.\nThat's Thursday. He's not free at all tomorrow. What about Friday\nafternoon? If not, it will have to be Monday morning.\nI can't come any afternoon. I suppose I'll have to have the morning\nappointment then.\n0K, we'll see you at nine. What's your ...\nNow listen again.\n[repeat]\n[pause]\nTwo. What is the woman going to eat?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nI'm going to have chicken and salad. What would you like?\nIJm, the soup looks good, but the weather's a bit too warm for\nanything hot.\nWhy don't you have sandwiches?\nThey don't look very nice. I think I'll have the same as you.\nNow listen again.\n[repeat]\n[pause]\np ART 2\nThree. Which train will the woman take?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWhen is the next train to Ashford?\nI'm afraid you're just too late for the eleven thirty. The next one is\ntwelve forty-five, but you'll have to change trains. The two fifteen is\nquicker because it goes straight to Ashford.\nI don't mind changing trains — I'll have a return ticket, please.\nThere you are.\nNow listen again.\n[repeat]\n[pause]\nFour. How much did the man pay for the camera?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nI've bought a new camera.\nIt looks expensive. Cameras like that cost about a hundred and fifty\npounds, don't they?\nThis was a hundred and seventy-five pounds but the man in the\nshop took fifteen pounds off the price because it was in the shop\nwindow and there was no box for it.\nA hundred and sixty pounds is still a lot of money. I hope it takes\ngood pictures!\nNow listen again.\n[repeat]\n[pause]\nFive. Which race did the girl win?\nGirl:\nBoy:\nGirl:\nBoy:\n[pause]\nWere you at the sports competition on Saturday?\nYes. I saw you come first in your bicycle race. But your best sport is\nswimming, isn't it?\nYes — but I was second in that. Next year I'm going to try running in\nthe eight hundred metres too.\nWow! You are good at sports!\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part One.",
+              "maxPlays": 2,
+              "questions": [
+                {
+                  "order": 1,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-6-test-2-part-1",
+                  "prompt": "Question 1: Which day is the man's appointment?",
+                  "mediaUrl": "/assets/images/listening/ket-6-t2-q1.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 1 câu 1: C.",
+                  "points": 1.5
+                },
+                {
+                  "order": 2,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-6-test-2-part-1",
+                  "prompt": "Question 2: What is the woman going to eat?",
+                  "mediaUrl": "/assets/images/listening/ket-6-t2-q2.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 1 câu 2: B.",
+                  "points": 1.5
+                },
+                {
+                  "order": 3,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-6-test-2-part-1",
+                  "prompt": "Question 3: Which train will the woman take?",
+                  "mediaUrl": "/assets/images/listening/ket-6-t2-q3.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 1 câu 3: B.",
+                  "points": 1.5
+                },
+                {
+                  "order": 4,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-6-test-2-part-1",
+                  "prompt": "Question 4: How much did the man pay for the camera?",
+                  "mediaUrl": "/assets/images/listening/ket-6-t2-q4.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 1 câu 4: B.",
+                  "points": 1.5
+                },
+                {
+                  "order": 5,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-6-test-2-part-1",
+                  "prompt": "Question 5: Which race did the girl win?",
+                  "mediaUrl": "/assets/images/listening/ket-6-t2-q5.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 1 câu 5: A.",
+                  "points": 1.5
+                }
+              ]
+            },
+            {
+              "partNumber": 2,
+              "title": "KET 6 – Test 2 – Part 2 (Questions 6–10)",
+              "instructions": "Listen to Rosie talking to a friend about places for a party. What is the problem with each place? (Example: 0. University Hotel – G. old)",
+              "audioUrl": "/assets/audio/ket-6/test-2-part-2.mp3",
+              "transcript": "look at Part Two.\n[pause]\nListen to Rosie talking to a friend about places fora party. What is the problem\nwith each place? For questions 6—10, write a letter, A—H, next to each place. You\nwill hear the conversation twice.\n[pause]\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\nMan:\nRosie:\n[pause]\nHave you found a room for your birthday party yet, Rosie?\nYes, at the University Hotel. It's old but the room's nice and big.\nDid you look at any other places?\nYes, five! And there was something wrong with all of them!\nWhy didn't you like Brown's Café?\nI loved it but they're putting in a new kitchen so they won't be open\nfor two months.\nOh. And the Rivers Hotel? It was very cold when I went there last\nyear.\nIt's quite warm now but it's not very clean!\nPity! What about the Bridge Restaurant? Or is it too dark there?\nNo, but the problem is none of their rooms is free on my birthday.\nAnd it's expensive.\nNot really, but the Garden House is.\nOh yes, I know! I had a great dinner party at the Opera Café last\nweek.\nIt's fine for a dinner but it's not big enough for a party.\nSo, the University Hotel it is then?\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part Two.",
+              "maxPlays": 2,
+              "questions": [
+                {
+                  "order": 6,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-6-test-2-part-2",
+                  "prompt": "Question 6: Brown's Café",
+                  "optionsJson": [
+                    "A. closed",
+                    "B. cold",
+                    "C. dark",
+                    "D. dirty",
+                    "E. expensive",
+                    "F. full",
+                    "G. old",
+                    "H. small"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 2 câu 6 (Brown's Café): A. closed.",
+                  "points": 1.25
+                },
+                {
+                  "order": 7,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-6-test-2-part-2",
+                  "prompt": "Question 7: Rivers Hotel",
+                  "optionsJson": [
+                    "A. closed",
+                    "B. cold",
+                    "C. dark",
+                    "D. dirty",
+                    "E. expensive",
+                    "F. full",
+                    "G. old",
+                    "H. small"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 2 câu 7 (Rivers Hotel): D. dirty.",
+                  "points": 1.25
+                },
+                {
+                  "order": 8,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-6-test-2-part-2",
+                  "prompt": "Question 8: Bridge Restaurant",
+                  "optionsJson": [
+                    "A. closed",
+                    "B. cold",
+                    "C. dark",
+                    "D. dirty",
+                    "E. expensive",
+                    "F. full",
+                    "G. old",
+                    "H. small"
+                  ],
+                  "correctAnswer": "F",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 2 câu 8 (Bridge Restaurant): F. full.",
+                  "points": 1.25
+                },
+                {
+                  "order": 9,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-6-test-2-part-2",
+                  "prompt": "Question 9: Garden House",
+                  "optionsJson": [
+                    "A. closed",
+                    "B. cold",
+                    "C. dark",
+                    "D. dirty",
+                    "E. expensive",
+                    "F. full",
+                    "G. old",
+                    "H. small"
+                  ],
+                  "correctAnswer": "E",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 2 câu 9 (Garden House): E. expensive.",
+                  "points": 1.25
+                },
+                {
+                  "order": 10,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-6-test-2-part-2",
+                  "prompt": "Question 10: Opera Café",
+                  "optionsJson": [
+                    "A. closed",
+                    "B. cold",
+                    "C. dark",
+                    "D. dirty",
+                    "E. expensive",
+                    "F. full",
+                    "G. old",
+                    "H. small"
+                  ],
+                  "correctAnswer": "H",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 2 câu 10 (Opera Café): H. small.",
+                  "points": 1.25
+                }
+              ]
+            },
+            {
+              "partNumber": 3,
+              "title": "KET 6 – Test 2 – Part 3 (Questions 11–15)",
+              "instructions": "Listen to Joe asking about a French language course. (Example: 0. Lessons for beginners are on – B. Wednesday.)",
+              "audioUrl": "/assets/audio/ket-6/test-2-part-3.mp3",
+              "transcript": "look at Part Three.\n[pause]\nListen to Joe asking about a French language course. For questions 11—15, tick\nA, B or C. You will hear the conversation twice. Look at questions 11—15 now.\nYou have 20 seconds.\n[pause]\nNow listen to the conversation.\nJoe:\nWoman:\nJoe:\nWoman:\nHello. I'd like some information about French courses, please.\nCertainly. Beginners classes are on Wednesdays, other classes are\non Mondays or Fridays.\nI'm a beginner and I'm going to France on holiday. I want to speak\nto people in shops and read information in museums and other\nplaces.\nDo 'French for Tourists' then. It'll be better than our Business class\nand you want more than French Conversation.\nJoe:\nWoman:\nJoe:\nWoman:\nJoe:\nWoman:\nJoe:\nWoman:\nJoe:\nWoman:\n[pause]\nGreat. I can only come in the evening.\nFine, it starts at half past six, there's a break at quarter past seven\nand you go on until half past eight.\nIs it a big class?\nWe never have fewer than nine students or more than fifteen and .\nlet me see, there are fourteen at the moment, so with you, the class\nwill be full.\n0K. What about the coursebook?\nYou'll get that in the first class and a special notebook. Bring a\ndictionary — that's always useful.\nFine. Oh, how much is the course?\nIt's a hundred and seventy pounds for people from outside the city,\nbut it's twenty-five pounds less, or a hundred and forty-five pounds,\nif you live here.\nOh, I do.\nGood. So let me just take your name ...\nNow listen again.\n[repeat]\n[pause]\nThis is the end of Part Three.",
+              "maxPlays": 2,
+              "questions": [
+                {
+                  "order": 11,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-6-test-2-part-3",
+                  "prompt": "Question 11: The best class for Joe is",
+                  "optionsJson": [
+                    "A. French Conversation.",
+                    "B. Business French.",
+                    "C. French for Tourists."
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 3 câu 11: C. French for Tourists..",
+                  "points": 1.25
+                },
+                {
+                  "order": 12,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-6-test-2-part-3",
+                  "prompt": "Question 12: Joe's class begins at",
+                  "optionsJson": [
+                    "A. 6.30.",
+                    "B. 7.15.",
+                    "C. 8.30."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 3 câu 12: A. 6.30..",
+                  "points": 1.25
+                },
+                {
+                  "order": 13,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-6-test-2-part-3",
+                  "prompt": "Question 13: How many other students will there be in Joe's class?",
+                  "optionsJson": [
+                    "A. 9",
+                    "B. 14",
+                    "C. 15"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 3 câu 13: B. 14.",
+                  "points": 1.25
+                },
+                {
+                  "order": 14,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-6-test-2-part-3",
+                  "prompt": "Question 14: What should Joe take to his first class?",
+                  "optionsJson": [
+                    "A. a dictionary",
+                    "B. a coursebook",
+                    "C. a notebook"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 3 câu 14: A. a dictionary.",
+                  "points": 1.25
+                },
+                {
+                  "order": 15,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-6-test-2-part-3",
+                  "prompt": "Question 15: Joe will pay",
+                  "optionsJson": [
+                    "A. £25.",
+                    "B. £145.",
+                    "C. £170."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 6 Test 2 Part 3 câu 15: B. £145..",
+                  "points": 1.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "READING",
+          "title": "Phần thi Đọc hiểu (Reading)",
+          "durationMinutes": 30,
+          "maxPoints": 30,
+          "maxAutoScore": 30,
+          "parts": [
+            {
+              "partNumber": 1,
+              "title": "Reading Part 1: Grammar & Vocabulary (10 câu × 1.0đ)",
+              "questions": [
+                {
+                  "order": 1,
+                  "partType": "READING_PART_1",
+                  "prompt": "I don't expect George ______ to the party.",
+                  "optionsJson": [
+                    "A. will come",
+                    "B. are coming",
+                    "C. going to come",
+                    "D. come"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Dự đoán sau 'expect' -> dùng 'will + V' (will come).",
+                  "points": 1
+                },
+                {
+                  "order": 2,
+                  "partType": "READING_PART_1",
+                  "prompt": "She is wearing a/an ______ wedding ring.",
+                  "optionsJson": [
+                    "A. diamond expensive big",
+                    "B. big expensive diamond",
+                    "C. expensive big diamond",
+                    "D. diamond big expensive"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "OSASCOMP: expensive (Opinion) -> big (Size) -> diamond (Material).",
+                  "points": 1
+                },
+                {
+                  "order": 3,
+                  "partType": "READING_PART_1",
+                  "prompt": "You may feel nervous if you ______ for the first time.",
+                  "optionsJson": [
+                    "A. eat packed lunch",
+                    "B. perform on stage",
+                    "C. work hard",
+                    "D. pass the exam"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Biểu diễn trên sân khấu lần đầu -> 'perform on stage'.",
+                  "points": 1
+                },
+                {
+                  "order": 4,
+                  "partType": "READING_PART_1",
+                  "prompt": "He ______ in having a career in sports.",
+                  "optionsJson": [
+                    "A. won",
+                    "B. beat",
+                    "C. achieved",
+                    "D. succeeded"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Cấu trúc 'succeed in + V-ing' (thành công trong việc gì).",
+                  "points": 1
+                },
+                {
+                  "order": 5,
+                  "partType": "READING_PART_1",
+                  "prompt": "Sarah loves ______, so she bought a bracelet to match the necklace she's got.",
+                  "optionsJson": [
+                    "A. earrings",
+                    "B. rings",
+                    "C. jewellery",
+                    "D. belt"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Vòng tay và vòng cổ là đồ trang sức -> 'jewellery'.",
+                  "points": 1
+                },
+                {
+                  "order": 6,
+                  "partType": "READING_PART_1",
+                  "prompt": "The museum in the town is so ______ that it's impossible to see everything in one day.",
+                  "optionsJson": [
+                    "A. huge",
+                    "B. small",
+                    "C. cosy",
+                    "D. unfit"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Quá rộng lớn không thể xem hết trong một ngày -> 'huge'.",
+                  "points": 1
+                },
+                {
+                  "order": 7,
+                  "partType": "READING_PART_1",
+                  "prompt": "Passengers have to wait on the ______ for the train to come.",
+                  "optionsJson": [
+                    "A. harbour",
+                    "B. platform",
+                    "C. airport",
+                    "D. raw"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đợi tàu hỏa trên sân ga -> 'platform'.",
+                  "points": 1
+                },
+                {
+                  "order": 8,
+                  "partType": "READING_PART_1",
+                  "prompt": "We'll get in trouble if we don't ______ the homework on time.",
+                  "optionsJson": [
+                    "A. get in",
+                    "B. stay in",
+                    "C. hand in",
+                    "D. believe in"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "'hand in' = nộp bài tập đúng hạn.",
+                  "points": 1
+                },
+                {
+                  "order": 9,
+                  "partType": "READING_PART_1",
+                  "prompt": "Cinema is one of the best forms of ______.",
+                  "optionsJson": [
+                    "A. entertainment",
+                    "B. entertaining",
+                    "C. entertain",
+                    "D. entertainer"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Sau giới từ 'of' cần danh từ chỉ sự giải trí -> 'entertainment'.",
+                  "points": 1
+                },
+                {
+                  "order": 10,
+                  "partType": "READING_PART_1",
+                  "prompt": "Sophie's mobile phone was broken so she couldn't ______ her phone call.",
+                  "optionsJson": [
+                    "A. do",
+                    "B. have",
+                    "C. make",
+                    "D. go"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Cụm cố định: 'make a phone call' (gọi điện thoại).",
+                  "points": 1
+                }
+              ]
+            },
+            {
+              "partNumber": 2,
+              "title": "Reading Part 2: Signs & Notices (5 câu × 1.0đ)",
+              "questions": [
+                {
+                  "order": 11,
+                  "partType": "READING_PART_2",
+                  "prompt": "[7.1.2] NOTICE:\nWelcome to Hotel Maroc\nDear Guest,\nOur holiday advisor is available in the lounge every day 8–10 am for booking guided tours, museum/garden tickets, camel rides.\nEnjoy your stay!",
+                  "optionsJson": [
+                    "A. People staying at Hotel Maroc can arrange activities through the hotel.",
+                    "B. Hotel Maroc's holiday advisor accompanies guests on tours.",
+                    "C. Daily sightseeing trips start from the Hotel Maroc."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Nhân viên tư vấn ở sảnh giúp khách đặt tour, vé bảo tàng, cưỡi lạc đà -> khách lưu trú có thể sắp xếp các hoạt động thông qua khách sạn.",
+                  "points": 1
+                },
+                {
+                  "order": 12,
+                  "partType": "READING_PART_2",
+                  "prompt": "[7.4.4] LABEL:\nSOUP\nOnce opened, remove any unused soup from the tin and place in the refrigerator.",
+                  "optionsJson": [
+                    "A. This label gives advice on how to store the product.",
+                    "B. This label gives advice on how to use the product.",
+                    "C. This label gives advice on how to open the product."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Hướng dẫn lấy súp thừa ra khỏi hộp và đặt vào tủ lạnh sau khi mở -> hướng dẫn cách bảo quản sản phẩm ('how to store the product').",
+                  "points": 1
+                },
+                {
+                  "order": 13,
+                  "partType": "READING_PART_2",
+                  "prompt": "[7.4.3] NOTE:\nHi Abdul,\nI won't be in college as I'm not well. Please call round on your way in to pick up my homework – it's due in today.\nThanks, Aziz",
+                  "optionsJson": [
+                    "A. Aziz wants Abdul to take his homework to college for him.",
+                    "B. Aziz wants Abdul to call their college to say that he is not well.",
+                    "C. Aziz wants Abdul to pick up any new homework given out at college today."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Aziz bị ốm không đi học được, nhờ Abdul ghé lấy bài tập về nhà (hạn nộp hôm nay) để mang đến trường nộp giúp.",
+                  "points": 1
+                },
+                {
+                  "order": 14,
+                  "partType": "READING_PART_2",
+                  "prompt": "[7.3.5] NOTICE:\nINTERNATIONAL STUDENTS' CLUB\nNext Saturday's coach trip is cancelled because of lack of interest.",
+                  "optionsJson": [
+                    "A. To avoid us cancelling another Saturday trip, tell us what your interests are.",
+                    "B. Saturday's coach trip is cancelled because there are transport problems.",
+                    "C. We are cancelling the trip on Saturday as numbers are too low."
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "'lack of interest' (ít người quan tâm/đăng ký) đồng nghĩa với 'numbers are too low' (số lượng tham gia quá ít).",
+                  "points": 1
+                },
+                {
+                  "order": 15,
+                  "partType": "READING_PART_2",
+                  "prompt": "[7.3.3] SIGN:\nIF YOUR SHOES ARE DIRTY, PLEASE REMOVE THEM BEFORE ENTERING THIS CHANGING ROOM",
+                  "optionsJson": [
+                    "A. You can keep your shoes on in the changing room unless they are dirty.",
+                    "B. Clean your shoes at the entrance to the changing room before you come in.",
+                    "C. All shoes must be taken off and left at the changing room entrance."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Chỉ yêu cầu tháo giày nếu giày bị bẩn -> bạn vẫn có thể đi giày vào phòng thay đồ trừ khi chúng bị bẩn ('unless they are dirty').",
+                  "points": 1
+                }
+              ]
+            },
+            {
+              "partNumber": 3,
+              "title": "Reading Part 3: Reading Comprehension (5 câu × 1.0đ)",
+              "passageTitle": "Passage 2: Eco-tourism (Đề thi thật TLU)",
+              "passageContent": "Eco-tourism is a modern form of travel. It means visiting beautiful natural places and trying not to damage the environment. People who take eco-tours often stay in small hotels or local houses. They eat local food and learn how local people live. They also help by cleaning beaches or planting trees.\n\nEco-tourism is different from traditional tourism. In traditional tourism, travelers usually stay in big hotels and visit famous cities. In eco-tourism, visitors go to quiet areas and enjoy nature. The main purpose is to protect the environment and to learn from it.\n\nMany people believe eco-tourism is a great idea. However, others think it can still cause harm if too many tourists come. The important thing is to travel carefully and respect nature. \"We must travel with care and protect what we visit,\" says travel expert Maria Lopez. When tourists choose responsible tours, local communities also benefit financially because the money spent on local homestays, food, and guides stays in the area. In this way, eco-tourism can support both wildlife conservation and the everyday lives of local residents.",
+              "questions": [
+                {
+                  "order": 16,
+                  "partType": "READING_PART_3",
+                  "prompt": "Which best serves as the title for the passage?",
+                  "optionsJson": [
+                    "A. Traditional Holidays",
+                    "B. Protecting Nature While Traveling",
+                    "C. Famous Tourist Cities",
+                    "D. Expensive Eco-tours"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Toàn bài nói về du lịch sinh thái — đi du lịch nhưng vẫn bảo vệ và tôn trọng thiên nhiên -> 'Protecting Nature While Traveling'.",
+                  "points": 1,
+                  "passageSlug": "p3-eco-tourism"
+                },
+                {
+                  "order": 17,
+                  "partType": "READING_PART_3",
+                  "prompt": "The word \"They\" in paragraph 1 (\"They eat local food and learn how local people live\") refers to ______.",
+                  "optionsJson": [
+                    "A. natural places",
+                    "B. eco-tours",
+                    "C. people who take eco-tours",
+                    "D. small hotels"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Câu trước là 'People who take eco-tours often stay in small hotels or local houses' -> 'They' chỉ những người tham gia du lịch sinh thái.",
+                  "points": 1,
+                  "passageSlug": "p3-eco-tourism"
+                },
+                {
+                  "order": 18,
+                  "partType": "READING_PART_3",
+                  "prompt": "How is eco-tourism different from traditional tourism?",
+                  "optionsJson": [
+                    "A. Eco-tourists usually stay in big hotels in famous cities.",
+                    "B. Eco-tourists visit quiet natural areas to protect and learn from nature.",
+                    "C. Traditional tourists always help by cleaning beaches and planting trees.",
+                    "D. Eco-tourism does not allow visitors to eat local food."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đoạn 2 đối chiếu: du lịch truyền thống ở khách sạn lớn, thăm thành phố nổi tiếng; còn du lịch sinh thái đến vùng yên tĩnh, tận hưởng và bảo vệ thiên nhiên.",
+                  "points": 1,
+                  "passageSlug": "p3-eco-tourism"
+                },
+                {
+                  "order": 19,
+                  "partType": "READING_PART_3",
+                  "prompt": "Why do some people think eco-tourism can still cause harm?",
+                  "optionsJson": [
+                    "A. Because local houses are too small.",
+                    "B. Because local food is unhealthy.",
+                    "C. Because too many tourists may visit the natural areas.",
+                    "D. Because tourists refuse to pay for local guides."
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đoạn 3 nêu rõ: 'However, others think it can still cause harm if too many tourists come.'",
+                  "points": 1,
+                  "passageSlug": "p3-eco-tourism"
+                },
+                {
+                  "order": 20,
+                  "partType": "READING_PART_3",
+                  "prompt": "According to Maria Lopez, travelers should ______.",
+                  "optionsJson": [
+                    "A. travel with care and respect nature",
+                    "B. visit more cities and hotels",
+                    "C. buy expensive eco-tours",
+                    "D. take many photos and videos"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Câu trích dẫn trực tiếp: '\"We must travel with care and protect what we visit,\" says travel expert Maria Lopez.'",
+                  "points": 1,
+                  "passageSlug": "p3-eco-tourism"
+                }
+              ]
+            },
+            {
+              "partNumber": 4,
+              "title": "Reading Part 4: Cloze Test (10 câu × 1.0đ)",
+              "passageTitle": "Cloze 2: The Driest Place on Earth (Đề thi thật TLU)",
+              "passageContent": "The Atacama Desert in Chile is known as the driest place on Earth. It is almost 1,000 kilometers (21) ______ length, lying between the Pacific Ocean and the Andes Mountains. Under a centimeter of rain (22) ______ annually, and the center is so dry that scientists cannot imagine (23) ______ rain in the desert. People seem to lack knowledge about what the desert has to offer, (24) ______ in fact there is plenty to do – from seeing the amazing natural sights to playing golf, one of the more recent activities that attract tourists to the region. However, the most popular activity in this desert is riding a (25) ______, which is called the ship of the desert.\n\nThe climate in this desert is extremely hot and dry. The rainy season is the (26) ______ of all seasons. The sky is cloudless and clear. Here the moisture evaporates faster (27) ______ it accumulates. Days are unbelievably hot. The temperature during the days may soar as high (28) ______ 50 degrees. In (29) ______, the night may be freezing cold with temperatures nearing zero degrees. Have you ever wanted (30) ______ experience some days in this desert?",
+              "questions": [
+                {
+                  "order": 21,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (21): It is almost 1,000 kilometers ______ length",
+                  "optionsJson": [
+                    "A. by",
+                    "B. at",
+                    "C. to",
+                    "D. in"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Cụm từ cố định chỉ kích thước: 'in length' (về chiều dài).",
+                  "points": 1,
+                  "passageSlug": "p4-driest-place-on-earth"
+                },
+                {
+                  "order": 22,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (22): Under a centimeter of rain ______ annually",
+                  "optionsJson": [
+                    "A. has",
+                    "B. falls",
+                    "C. sinks",
+                    "D. lowers"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Mưa rơi xuống -> 'rain falls'.",
+                  "points": 1,
+                  "passageSlug": "p4-driest-place-on-earth"
+                },
+                {
+                  "order": 23,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (23): scientists cannot imagine ______ rain in the desert.",
+                  "optionsJson": [
+                    "A. record",
+                    "B. recorded",
+                    "C. recording",
+                    "D. to record"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Cấu trúc cố định: 'imagine + V-ing' -> 'recording'.",
+                  "points": 1,
+                  "passageSlug": "p4-driest-place-on-earth"
+                },
+                {
+                  "order": 24,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (24): People seem to lack knowledge about what the desert has to offer, ______ in fact there is plenty to do",
+                  "optionsJson": [
+                    "A. so",
+                    "B. although",
+                    "C. because",
+                    "D. but"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Hai mệnh đề mang nghĩa tương phản (thiếu hiểu biết >< thực tế có nhiều thứ để làm) -> 'but'.",
+                  "points": 1,
+                  "passageSlug": "p4-driest-place-on-earth"
+                },
+                {
+                  "order": 25,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (25): riding a ______, which is called the ship of the desert.",
+                  "optionsJson": [
+                    "A. camel",
+                    "B. horse",
+                    "C. bull",
+                    "D. elephant"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Lạc đà ('camel') được mệnh danh là 'con tàu của sa mạc' (ship of the desert).",
+                  "points": 1,
+                  "passageSlug": "p4-driest-place-on-earth"
+                },
+                {
+                  "order": 26,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (26): The rainy season is the ______ of all seasons.",
+                  "optionsJson": [
+                    "A. longest",
+                    "B. shortest",
+                    "C. highest",
+                    "D. lowest"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Sa mạc khô hạn nhất Trái Đất nên mùa mưa là mùa ngắn nhất -> 'the shortest'.",
+                  "points": 1,
+                  "passageSlug": "p4-driest-place-on-earth"
+                },
+                {
+                  "order": 27,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (27): Here the moisture evaporates faster ______ it accumulates.",
+                  "optionsJson": [
+                    "A. more",
+                    "B. than",
+                    "C. as",
+                    "D. the"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Cấu trúc so sánh hơn với 'faster' -> 'faster than'.",
+                  "points": 1,
+                  "passageSlug": "p4-driest-place-on-earth"
+                },
+                {
+                  "order": 28,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (28): The temperature during the days may soar as high ______ 50 degrees.",
+                  "optionsJson": [
+                    "A. such",
+                    "B. and",
+                    "C. as",
+                    "D. than"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Cấu trúc so sánh bằng / đạt tới mức: 'as high as 50 degrees'.",
+                  "points": 1,
+                  "passageSlug": "p4-driest-place-on-earth"
+                },
+                {
+                  "order": 29,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (29): In ______, the night may be freezing cold",
+                  "optionsJson": [
+                    "A. contrast",
+                    "B. house",
+                    "C. tent",
+                    "D. river"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Cụm từ nối chỉ sự trái ngược: 'In contrast' (Ngược lại).",
+                  "points": 1,
+                  "passageSlug": "p4-driest-place-on-earth"
+                },
+                {
+                  "order": 30,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (30): Have you ever wanted ______ experience some days in this desert?",
+                  "optionsJson": [
+                    "A. for",
+                    "B. to",
+                    "C. with",
+                    "D. of"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Cấu trúc cố định: 'want + to V' -> 'wanted to experience'.",
+                  "points": 1,
+                  "passageSlug": "p4-driest-place-on-earth"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "WRITING",
+          "title": "Phần thi Viết (Writing)",
+          "durationMinutes": 30,
+          "maxPoints": 30,
+          "maxAutoScore": 10,
+          "parts": [
+            {
+              "partNumber": 1,
+              "title": "Writing Part 1: Sentence Transformation (5 câu × 2.0 điểm = 10 điểm)",
+              "instructions": "Rewrite the sentences without changing the meaning.",
+              "questions": [
+                {
+                  "order": 31,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "People get stuck in traffic jams because they go out in the rush hour. (Write the second conditional)\n→ If ______",
+                  "correctAnswer": "If people didn't go out in the rush hour, they wouldn't get stuck in traffic jams.",
+                  "acceptedAnswersJson": [
+                    "If people didn't go out in the rush hour, they wouldn't get stuck in traffic jams.",
+                    "If people did not go out in the rush hour, they would not get stuck in traffic jams.",
+                    "If people didn't go in the rush hour, they wouldn't get stuck in traffic jams."
+                  ],
+                  "explanation": "Câu điều kiện loại 2: mệnh đề sau 'because' làm mệnh đề If, lùi về QKĐ phủ định ('didn't go out') và mệnh đề chính dùng 'wouldn't get stuck'.",
+                  "points": 2
+                },
+                {
+                  "order": 32,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "If you don't eat too much at lunch, you won't feel seasick on the ship.\n→ Unless ______",
+                  "correctAnswer": "Unless you eat too much at lunch, you won't feel seasick on the ship.",
+                  "acceptedAnswersJson": [
+                    "Unless you eat too much at lunch, you won't feel seasick on the ship.",
+                    "Unless you eat too much at lunch, you will not feel seasick on the ship."
+                  ],
+                  "explanation": "'If you don't eat' ↔ 'Unless you eat' (vế sau giữ nguyên).",
+                  "points": 2
+                },
+                {
+                  "order": 33,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "The teacher said, \"You will have the listening test next week.\"\n→ The teacher said to me that ______",
+                  "correctAnswer": "The teacher said to me that I would have the listening test the following week.",
+                  "acceptedAnswersJson": [
+                    "The teacher said to me that I would have the listening test the following week.",
+                    "The teacher said to me that I would have the listening test the next week."
+                  ],
+                  "explanation": "Câu tường thuật: 'You' -> 'I', 'will' -> 'would', 'next week' -> 'the following week / the next week'.",
+                  "points": 2
+                },
+                {
+                  "order": 34,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "People say Venice is the most romantic city in the world.\n→ People say no cities in the world ______",
+                  "correctAnswer": "People say no cities in the world are as romantic as Venice.",
+                  "acceptedAnswersJson": [
+                    "People say no cities in the world are as romantic as Venice.",
+                    "People say no cities in the world are more romantic than Venice."
+                  ],
+                  "explanation": "Chuyển từ so sánh nhất ('the most romantic') sang so sánh bằng phủ định ('no cities ... are as romantic as Venice').",
+                  "points": 2
+                },
+                {
+                  "order": 35,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "Although the countryside is unexciting, it is peaceful for the elderly people to live.\n→ Despite ______",
+                  "correctAnswer": "Despite the unexciting countryside, it is peaceful for the elderly people to live.",
+                  "acceptedAnswersJson": [
+                    "Despite the unexciting countryside, it is peaceful for the elderly people to live.",
+                    "Despite the fact that the countryside is unexciting, it is peaceful for the elderly people to live."
+                  ],
+                  "explanation": "Dùng 'Despite the unexciting countryside' hoặc 'Despite the fact that the countryside is unexciting'.",
+                  "points": 2
+                }
+              ]
+            },
+            {
+              "partNumber": 2,
+              "title": "Writing Part 2: Letter Writing (80–100 từ – 20 điểm tự đối chiếu bài mẫu)",
+              "instructions": "Write an informal letter of about 80–100 words answering all questions in your friend's letter.",
+              "questions": [
+                {
+                  "order": 36,
+                  "partType": "WRITING_PART_2",
+                  "prompt": "This is part of a letter you receive from a British friend:\n\"I started my new school year 3 months ago and I love my school uniform. What about you? Do you like wearing uniform? What are your favourite clothes? Please tell me more about them. What are they like? Why do you like them?\"\nNow write a letter of about 80–100 words to your friend.",
+                  "modelAnswer": "Hi Emma,\nThanks for your letter! I'm glad you like your new school year. At university, we don't have to wear a uniform every day, and honestly I prefer choosing my own clothes. My favourite clothes are casual outfits like plain cotton T-shirts, dark blue jeans, and white trainers. They are simple, comfortable, and easy to move in when I walk around campus or hang out with friends. What's more, cotton clothes keep me cool in summer and never go out of fashion. Write back soon and send me a photo of your uniform!\nBest wishes,\nHuy",
+                  "explanation": "Trả lời đủ 4 ý: có thích mặc đồng phục không, quần áo yêu thích là gì, chúng trông như thế nào, và tại sao thích.",
+                  "points": 20
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mock-exam-3-tlu-comprehensive",
+      "title": "Đề thi thử B1 số 3 – Tổng hợp Trọng tâm TLU (KET 7 Test 1 + Đề ôn tập tổng hợp)",
+      "totalPoints": 80,
+      "maxAutoScore": 60,
+      "durationMinutes": 75,
+      "sections": [
+        {
+          "key": "LISTENING",
+          "title": "Phần thi Nghe hiểu (Listening)",
+          "durationMinutes": 15,
+          "maxPoints": 20,
+          "maxAutoScore": 20,
+          "parts": [
+            {
+              "partNumber": 1,
+              "title": "KET 7 – Test 1 – Part 1 (Questions 1–5)",
+              "instructions": "You will hear five short conversations. You will hear each conversation twice. Look at the pictures and choose the right answer (A, B or C).",
+              "audioUrl": "/assets/audio/ket-7/test-1-part-1.mp3",
+              "transcript": "Now, look at the instructions for Part One.\n[pause]\nYou will hear five short conversations. You will hear each conversation twice.\nThere is one question for each conversation. For questions 1 to 5, put a tick\nunder the right answer.\nHere is an example:\nHow many people were at the meeting?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nWere there many people at the meeting?\nAbout thirty.\nThat's not many.\nNo, but more than last time.\nThe answer is C.\nNow we are ready to start. Look at question one.\n[pause]\nOne. Which T-shirt does the woman buy?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nExcuse me, have you got any T-shirts for around El O?\nWe've got this one with a flower on for 28 and some with stars on\nfor E7.\nI'll take the first one you showed me.\n0K, I'll put that in a bag for you.\nNow listen again.\n[repeat]\n[pause]\nTwo. When is the girl's swimming lesson next week?\nGirl:\nMan:\nGirl:\nMan:\n[pause]\nWhat time are the swimming lessons next week? Are they at\nIO o'clock as usual?\nSorry, there's a swimming competition from 9 0'clock and it won't\nfinish until 11.\nWill my lesson start after that?\nOf course, all lessons will start as soon as the competition finishes.\nNow listen again.\n[repeat]\n[pause]\nThree. Which bus stop does the woman need?\nWoman:\nMan:\nWoman:\nMan:\n[pause]\nExcuse me, I want to catch a bus to go to the hospital. Which bus\ndo I need? Is it the one in front of the supermarket?\nBuses go to the sports centre from there. The one you want is by\nthe train station on West Street.\nOh, thank you very much.\nYou're welcome.\nNow listen again.\n[repeat]\n[pause]\nFour. Which is the man's raincoat?\nMan:\nWoman:\nMan:\nWoman:\n[pause]\nExcuse me, I left my raincoat on the bus. Did anyone find it?\nLet me see. We have a few raincoats. I've got one here. It's long\nand has a belt.\nOh, mine's short. I lost the belt, so it hasn't got one.\nOh yes, here it is. It's your lucky day!\nNow listen again.\n[repeat]\n[pause]\nFive. Which is the office manager?\nWoman:\nWoman 2:\nWoman:\nWoman 2:\n[pause]\nIs that the new office manager over there?\nOh yes, with the short hair. When I last saw her, her hair was long.\nAnd didn't she wear glasses as well?\nYes she did. She looks quite different now doesn't she?\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part One.",
+              "maxPlays": 2,
+              "questions": [
+                {
+                  "order": 1,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-7-test-1-part-1",
+                  "prompt": "Question 1: Which T-shirt does the woman buy?",
+                  "mediaUrl": "/assets/images/listening/ket-7-t1-q1.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 1 câu 1: A.",
+                  "points": 1.5
+                },
+                {
+                  "order": 2,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-7-test-1-part-1",
+                  "prompt": "Question 2: When is the girl's swimming lesson next week?",
+                  "mediaUrl": "/assets/images/listening/ket-7-t1-q2.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 1 câu 2: C.",
+                  "points": 1.5
+                },
+                {
+                  "order": 3,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-7-test-1-part-1",
+                  "prompt": "Question 3: Which bus stop does the woman need?",
+                  "mediaUrl": "/assets/images/listening/ket-7-t1-q3.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 1 câu 3: A.",
+                  "points": 1.5
+                },
+                {
+                  "order": 4,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-7-test-1-part-1",
+                  "prompt": "Question 4: Which is the man's raincoat?",
+                  "mediaUrl": "/assets/images/listening/ket-7-t1-q4.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 1 câu 4: B.",
+                  "points": 1.5
+                },
+                {
+                  "order": 5,
+                  "partType": "LISTENING_PART_1",
+                  "passageSlug": "ket-7-test-1-part-1",
+                  "prompt": "Question 5: Which is the office manager?",
+                  "mediaUrl": "/assets/images/listening/ket-7-t1-q5.png",
+                  "optionsJson": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 1 câu 5: C.",
+                  "points": 1.5
+                }
+              ]
+            },
+            {
+              "partNumber": 2,
+              "title": "KET 7 – Test 1 – Part 2 (Questions 6–10)",
+              "instructions": "Listen to Amy and James talking about planning a birthday party. What job is each person going to do? (Example: 0. Chris – H. put up balloons)",
+              "audioUrl": "/assets/audio/ket-7/test-1-part-2.mp3",
+              "transcript": "look at Part Two.\n[pause]\nListen to Amy and James talking about planning a birthday party. What job is\neach person going to do? For questions 6 to 10, write a letter A to H next to\neach person. You will hear the conversation twice.\n[pause]\nAmy:\nJames:\nAmy:\nJames:\nJames:\nAmy:\nJames:\nAmy:\n[pause]\nAre we nearly ready for Sally's party, James? Chris is making the\ncake, of course.\nI know, it's going to be amazing! What are you doing Amy?\nI've found a nice room above a restaurant and I'm booking it\ntomorrow. There's space for fifty guests so we'll be fine. And what\nabout you, James? Are you getting the present?\nI'm no good at choosing presents, Amy! I'm going to call all Sally's\nfriends and ask them to come to the party. Oh, and I spoke to Claire\nyesterday.\nWhat's she doing? If she's free, she can put up some balloons.\nShe's thinking about the music, actually. I know Tom usually plans\nthe music, but this time he's bringing juice and lemonade. There was\na big discount at the supermarket so he got lots.\nExcellent! So, that just leaves Jane.\nShe's getting a pair of earrings we can all give Sally for her birthday.\nThat's a great idea. It's going to be an amazing party!\nNow listen again.\n[repeat]\n[pause)\nThat is the end of Part Two.",
+              "maxPlays": 2,
+              "questions": [
+                {
+                  "order": 6,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-7-test-1-part-2",
+                  "prompt": "Question 6: Amy",
+                  "optionsJson": [
+                    "A. book the room",
+                    "B. buy a present",
+                    "C. buy party food",
+                    "D. get drinks",
+                    "E. invite guests",
+                    "F. make cake",
+                    "G. plan the music",
+                    "H. put up balloons"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 2 câu 6 (Amy): A. book the room.",
+                  "points": 1.25
+                },
+                {
+                  "order": 7,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-7-test-1-part-2",
+                  "prompt": "Question 7: James",
+                  "optionsJson": [
+                    "A. book the room",
+                    "B. buy a present",
+                    "C. buy party food",
+                    "D. get drinks",
+                    "E. invite guests",
+                    "F. make cake",
+                    "G. plan the music",
+                    "H. put up balloons"
+                  ],
+                  "correctAnswer": "E",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 2 câu 7 (James): E. invite guests.",
+                  "points": 1.25
+                },
+                {
+                  "order": 8,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-7-test-1-part-2",
+                  "prompt": "Question 8: Claire",
+                  "optionsJson": [
+                    "A. book the room",
+                    "B. buy a present",
+                    "C. buy party food",
+                    "D. get drinks",
+                    "E. invite guests",
+                    "F. make cake",
+                    "G. plan the music",
+                    "H. put up balloons"
+                  ],
+                  "correctAnswer": "G",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 2 câu 8 (Claire): G. plan the music.",
+                  "points": 1.25
+                },
+                {
+                  "order": 9,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-7-test-1-part-2",
+                  "prompt": "Question 9: Tom",
+                  "optionsJson": [
+                    "A. book the room",
+                    "B. buy a present",
+                    "C. buy party food",
+                    "D. get drinks",
+                    "E. invite guests",
+                    "F. make cake",
+                    "G. plan the music",
+                    "H. put up balloons"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 2 câu 9 (Tom): D. get drinks.",
+                  "points": 1.25
+                },
+                {
+                  "order": 10,
+                  "partType": "LISTENING_PART_2",
+                  "passageSlug": "ket-7-test-1-part-2",
+                  "prompt": "Question 10: Jane",
+                  "optionsJson": [
+                    "A. book the room",
+                    "B. buy a present",
+                    "C. buy party food",
+                    "D. get drinks",
+                    "E. invite guests",
+                    "F. make cake",
+                    "G. plan the music",
+                    "H. put up balloons"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 2 câu 10 (Jane): B. buy a present.",
+                  "points": 1.25
+                }
+              ]
+            },
+            {
+              "partNumber": 3,
+              "title": "KET 7 – Test 1 – Part 3 (Questions 11–15)",
+              "instructions": "Listen to Jessica talking to Frank about a dance class. (Example: 0. What time does the class start? – B. 8 p.m.)",
+              "audioUrl": "/assets/audio/ket-7/test-1-part-3.mp3",
+              "transcript": "look at Part Three.\n[pause]\nListen to Jessica talking to Frank about a dance class. For questions 11 to 15,\ntick A, B or C. You will hear the conversation twice. Look at questions I I to 15\nnow. You have twenty seconds.\n[pause]\nNow listen to the conversation.\nJessica:\nFrank:\nJessica:\nFrank:\nJessica:\nFrank:\nJessica:\nFrank:\nHi Frank. Are you coming to the dance class at eight o'clock this\nevening?\nHi Jessica. Yes, I finish work at half past seven, but I need to be\nhome by nine. How long is the class?\nOh don't worry. The class is forty-five minutes long, not an hour.\nSome people stay later to do half an hour extra exercise, but you\ndon't have to.\n0K. What do I need to bring?\nJust wear comfortable sports clothes. You can leave your trainers\nat home, because the teacher doesn't want us to wear shoes. And\nbring lots to drink.\nI'm not very fit. Is that a problem?\nNo, there are people of all ages there and lots of them aren't very fit.\nBut tell the teacher if you have never done dance classes before.\nAre the classes expensive?\nJessica:\nFrank:\nJessica:\nFrank:\n[pause]\nThe price has just changed from five pounds to six pounds. It's still\na good price, though, because other classes at the sports centre\ncost eight pounds.\n0K, shall I come to your house at half past seven?\nI'm going straight from college. There's a café in the sports centre\nso let's meet there.\n0K, see you later.\nNow listen again.\n[repeat]\n[pause]\nThat is the end of Part Three.",
+              "maxPlays": 2,
+              "questions": [
+                {
+                  "order": 11,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-7-test-1-part-3",
+                  "prompt": "Question 11: The class takes",
+                  "optionsJson": [
+                    "A. half an hour.",
+                    "B. three quarters of an hour.",
+                    "C. an hour."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 3 câu 11: B. three quarters of an hour..",
+                  "points": 1.25
+                },
+                {
+                  "order": 12,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-7-test-1-part-3",
+                  "prompt": "Question 12: What doesn't Frank need to take?",
+                  "optionsJson": [
+                    "A. trainers",
+                    "B. sports clothes",
+                    "C. drink"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 3 câu 12: A. trainers.",
+                  "points": 1.25
+                },
+                {
+                  "order": 13,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-7-test-1-part-3",
+                  "prompt": "Question 13: The teacher needs to know",
+                  "optionsJson": [
+                    "A. if people are beginners.",
+                    "B. how fit people are.",
+                    "C. people's age."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 3 câu 13: A. if people are beginners..",
+                  "points": 1.25
+                },
+                {
+                  "order": 14,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-7-test-1-part-3",
+                  "prompt": "Question 14: The normal price of classes is",
+                  "optionsJson": [
+                    "A. £5.",
+                    "B. £6.",
+                    "C. £8."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 3 câu 14: B. £6..",
+                  "points": 1.25
+                },
+                {
+                  "order": 15,
+                  "partType": "LISTENING_PART_3",
+                  "passageSlug": "ket-7-test-1-part-3",
+                  "prompt": "Question 15: They will meet",
+                  "optionsJson": [
+                    "A. at Jessica's house.",
+                    "B. at college.",
+                    "C. in the café."
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đáp án chính thức KET 7 Test 1 Part 3 câu 15: C. in the café..",
+                  "points": 1.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "READING",
+          "title": "Phần thi Đọc hiểu (Reading)",
+          "durationMinutes": 30,
+          "maxPoints": 30,
+          "maxAutoScore": 30,
+          "parts": [
+            {
+              "partNumber": 1,
+              "title": "Reading Part 1: Grammar & Vocabulary (10 câu × 1.0đ)",
+              "questions": [
+                {
+                  "order": 1,
+                  "partType": "READING_PART_1",
+                  "prompt": "The sun ______ when I ______ up this morning.",
+                  "optionsJson": [
+                    "A. was shining/woke",
+                    "B. shone/was waking",
+                    "C. shone/woke",
+                    "D. was shining/was waking"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Hành động mặt trời đang chiếu sáng (was shining - QKTD) thì tôi thức dậy (woke - QKĐ).",
+                  "points": 1
+                },
+                {
+                  "order": 2,
+                  "partType": "READING_PART_1",
+                  "prompt": "Look at those fierce dogs! They are running wildly. They ______ those cats by the wall.",
+                  "optionsJson": [
+                    "A. attack",
+                    "B. attacked",
+                    "C. will attack",
+                    "D. are going to attack"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Dự đoán có bằng chứng rõ ràng ở hiện tại (những con chó đang chạy dữ tợn) -> dùng 'are going to attack'.",
+                  "points": 1
+                },
+                {
+                  "order": 3,
+                  "partType": "READING_PART_1",
+                  "prompt": "This is a ______ movie.",
+                  "optionsJson": [
+                    "A. new Italian wonderful",
+                    "B. wonderful Italian new",
+                    "C. wonderful new Italian",
+                    "D. new wonderful Italian"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "OSASCOMP: wonderful (Opinion) -> new (Age) -> Italian (Origin).",
+                  "points": 1
+                },
+                {
+                  "order": 4,
+                  "partType": "READING_PART_1",
+                  "prompt": "At university, you can miss some classes, you don't have to ______ every class.",
+                  "optionsJson": [
+                    "A. go",
+                    "B. pass",
+                    "C. perform",
+                    "D. attend"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Cụm từ cố định: 'attend class / attend every class' (tham dự lớp học).",
+                  "points": 1
+                },
+                {
+                  "order": 5,
+                  "partType": "READING_PART_1",
+                  "prompt": "This is his latest attempt to beat the world ______.",
+                  "optionsJson": [
+                    "A. record",
+                    "B. opponent",
+                    "C. point",
+                    "D. goal"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Cụm từ cố định: 'beat the world record' (phá kỷ lục thế giới).",
+                  "points": 1
+                },
+                {
+                  "order": 6,
+                  "partType": "READING_PART_1",
+                  "prompt": "Mark's father chose a ______ tie for his meeting rather than one with spots or stripes or flowers.",
+                  "optionsJson": [
+                    "A. colourful",
+                    "B. plain",
+                    "C. silk",
+                    "D. wool"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Trái nghĩa với họa tiết chấm bi, sọc, hoa là màu trơn -> 'plain'.",
+                  "points": 1
+                },
+                {
+                  "order": 7,
+                  "partType": "READING_PART_1",
+                  "prompt": "The bus stop is just near our house, so the bus is quite a ______ way to get into town.",
+                  "optionsJson": [
+                    "A. difficult",
+                    "B. convenient",
+                    "C. exciting",
+                    "D. cultural"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Trạm xe buýt ngay gần nhà nên rất thuận tiện ('convenient').",
+                  "points": 1
+                },
+                {
+                  "order": 8,
+                  "partType": "READING_PART_1",
+                  "prompt": "Vehicles can drive faster on a ______ than on other roads.",
+                  "optionsJson": [
+                    "A. roundabout",
+                    "B. seatbelt",
+                    "C. motorway",
+                    "D. harbour"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Phương tiện chạy nhanh hơn trên đường cao tốc -> 'motorway'.",
+                  "points": 1
+                },
+                {
+                  "order": 9,
+                  "partType": "READING_PART_1",
+                  "prompt": "Her teacher was surprised when she decided not to go ______ with her singing lessons.",
+                  "optionsJson": [
+                    "A. on",
+                    "B. up",
+                    "C. back",
+                    "D. for"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "'go on with' = tiếp tục (các buổi học hát).",
+                  "points": 1
+                },
+                {
+                  "order": 10,
+                  "partType": "READING_PART_1",
+                  "prompt": "It was a huge ______ when I didn't get a part in the play.",
+                  "optionsJson": [
+                    "A. disappoint",
+                    "B. disappointed",
+                    "C. disappointing",
+                    "D. disappointment"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Cấu trúc 'a + adj (huge) + N' -> cần danh từ 'disappointment' (sự thất vọng).",
+                  "points": 1
+                }
+              ]
+            },
+            {
+              "partNumber": 2,
+              "title": "Reading Part 2: Signs & Notices (5 câu × 1.0đ)",
+              "questions": [
+                {
+                  "order": 11,
+                  "partType": "READING_PART_2",
+                  "prompt": "[8.1.1] MESSAGE (To Sally):\nHere are the details you requested. We have reserved your holiday booking until 9 pm tonight, but will require £100 to complete it.",
+                  "optionsJson": [
+                    "A. If Sally wants to go on the holiday she must send the details that were requested.",
+                    "B. If Sally wants to go on the holiday she must contact the travel agency for further information.",
+                    "C. If Sally wants to go on the holiday she must pay a deposit this evening."
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Giữ chỗ đến 9 giờ tối nay và cần £100 để hoàn tất đặt chỗ -> Sally phải đóng tiền đặt cọc tối nay.",
+                  "points": 1
+                },
+                {
+                  "order": 12,
+                  "partType": "READING_PART_2",
+                  "prompt": "[8.1.2] NOTE:\nPeter,\nThe garage called. Your car is ready for collection. The key will be in their office until 5.30. Otherwise bring your spare key and get the other one another time.",
+                  "optionsJson": [
+                    "A. Even if the garage is closed Peter can pick up his car.",
+                    "B. Peter should reach the garage before 5.30 in order to collect his car.",
+                    "C. Peter cannot get his car until he collects the key."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "'Otherwise bring your spare key' -> ngay cả khi văn phòng garage đóng cửa sau 5:30, Peter vẫn có thể mang chìa khóa dự phòng tới lấy xe.",
+                  "points": 1
+                },
+                {
+                  "order": 13,
+                  "partType": "READING_PART_2",
+                  "prompt": "[8.1.3] SIGN:\nKeep your bus ticket. Transport officers may request to see it at any time.",
+                  "optionsJson": [
+                    "A. If you lose your bus ticket, you should inform a transport officer.",
+                    "B. There could be ticket checks during your bus journey.",
+                    "C. Passengers without a ticket may request one from a transport officer."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Nhân viên giao thông có thể yêu cầu kiểm tra vé bất cứ lúc nào -> có thể có kiểm tra vé trong chuyến đi xe buýt.",
+                  "points": 1
+                },
+                {
+                  "order": 14,
+                  "partType": "READING_PART_2",
+                  "prompt": "[8.1.4] NOTE:\nPaula,\nCan you give Lewis a ring at his home? I warned him you'd be back late but he said that didn't matter. I'm going out. See you tomorrow.\nJen",
+                  "optionsJson": [
+                    "A. Jen says that Lewis didn't know that Paula was away until tomorrow.",
+                    "B. Jen says that Lewis doesn't mind what time Paula calls him at home.",
+                    "C. Jen says that Lewis won't call Paula until late this evening."
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "'I warned him you'd be back late but he said that didn't matter' -> Lewis không ngại việc Paula gọi điện muộn.",
+                  "points": 1
+                },
+                {
+                  "order": 15,
+                  "partType": "READING_PART_2",
+                  "prompt": "[8.1.5] NOTICE:\nHunter Museum closed\nRe-opens 15 September\nEntry free | Guided tours only | Book early",
+                  "optionsJson": [
+                    "A. From 15 September museum visitors will have to join a group.",
+                    "B. From 15 September museum visitors will be free to go round alone.",
+                    "C. From 15 September museum visitors will have to pay for a tour guide."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "'Guided tours only' (chỉ có tour có hướng dẫn viên) -> khách tham quan sẽ phải đi theo đoàn/nhóm.",
+                  "points": 1
+                }
+              ]
+            },
+            {
+              "partNumber": 3,
+              "title": "Reading Part 3: Reading Comprehension (5 câu × 1.0đ)",
+              "passageTitle": "A Healthy Daily Routine for University Students",
+              "passageContent": "Staying healthy at university can be challenging, especially when students have busy schedules, part-time jobs, and tight exam deadlines. Many first-year students skip breakfast, eat fast food late at night, and stay up until 2 a.m. scrolling on their smartphones. Although these habits may seem harmless at first, they quickly lead to low energy, poor concentration in lectures, and higher stress levels.\n\nFortunately, building a healthy daily routine does not require expensive gym memberships or complicated diets. Health experts recommend starting with three simple steps. First, try to sleep for at least seven to eight hours every night and keep a regular bedtime, even at weekends. Second, prepare simple home-cooked meals with fresh vegetables, fruit, and whole grains instead of relying on instant noodles. Drinking enough water during study sessions also helps the brain stay alert.\n\nFinally, regular physical activity makes a huge difference. Walking or cycling to campus, jogging in a nearby park for thirty minutes, or joining a university sports club can improve both physical fitness and mental health. Students who exercise regularly often report feeling calmer, happier, and more confident during exam season.",
+              "questions": [
+                {
+                  "order": 16,
+                  "partType": "READING_PART_3",
+                  "prompt": "According to paragraph 1, why do many university students struggle to stay healthy?",
+                  "optionsJson": [
+                    "A. They have busy schedules and unhealthy daily habits.",
+                    "B. University campuses do not have any parks nearby.",
+                    "C. Healthy food is illegal in university dormitories.",
+                    "D. They spend too much time exercising at the gym."
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Đoạn 1 nêu sinh viên có lịch trình bận rộn, việc làm thêm, hạn thi và các thói quen xấu như bỏ bữa sáng, ăn đồ ăn nhanh, thức khuya.",
+                  "points": 1
+                },
+                {
+                  "order": 17,
+                  "partType": "READING_PART_3",
+                  "prompt": "What does the word \"they\" in paragraph 1 (\"they quickly lead to low energy\") refer to?",
+                  "optionsJson": [
+                    "A. part-time jobs",
+                    "B. unhealthy habits",
+                    "C. smartphones",
+                    "D. exam deadlines"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "'Although these habits may seem harmless at first, they quickly lead to...' -> 'they' thay cho 'these habits' (các thói quen không lành mạnh).",
+                  "points": 1
+                },
+                {
+                  "order": 18,
+                  "partType": "READING_PART_3",
+                  "prompt": "How many hours of sleep per night do health experts recommend?",
+                  "optionsJson": [
+                    "A. Four to five hours",
+                    "B. Five to six hours",
+                    "C. Seven to eight hours",
+                    "D. Ten to twelve hours"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đoạn 2 nêu rõ: 'try to sleep for at least seven to eight hours every night'.",
+                  "points": 1
+                },
+                {
+                  "order": 19,
+                  "partType": "READING_PART_3",
+                  "prompt": "Which of the following is NOT mentioned as a way to stay active?",
+                  "optionsJson": [
+                    "A. Walking or cycling to campus",
+                    "B. Jogging in a nearby park",
+                    "C. Joining a university sports club",
+                    "D. Buying an expensive gym membership"
+                  ],
+                  "correctAnswer": "D",
+                  "explanation": "Đoạn 2 nói rõ xây dựng thói quen lành mạnh 'does not require expensive gym memberships'.",
+                  "points": 1
+                },
+                {
+                  "order": 20,
+                  "partType": "READING_PART_3",
+                  "prompt": "What is the main purpose of the passage?",
+                  "optionsJson": [
+                    "A. To advertise a new university sports club",
+                    "B. To give students practical advice on staying healthy",
+                    "C. To explain why smartphones should be banned on campus",
+                    "D. To compare different kinds of instant noodles"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Toàn bài đưa ra các lời khuyên thiết thực, dễ áp dụng giúp sinh viên giữ gìn sức khỏe (ngủ đủ giấc, ăn uống lành mạnh, vận động đều đặn).",
+                  "points": 1
+                }
+              ]
+            },
+            {
+              "partNumber": 4,
+              "title": "Reading Part 4: Cloze Test (10 câu × 1.0đ)",
+              "passageTitle": "Travelling by Public Transport",
+              "passageContent": "Every morning, millions of people around the world travel to work or school by public transport. Taking the bus or the train is often much (21) ______ than driving a private car, especially when petrol prices are going (22) ______. It is also better for the environment because fewer cars on the road mean less air (23) ______ and fewer traffic jams during the rush hour.\n\n(24) ______, public transport is not always perfect. Sometimes buses arrive late (25) ______ heavy rain or road repairs, and trains can be so (26) ______ that passengers have to stand for the whole journey. To avoid missing your train, you should check the timetable in advance and arrive at the (27) ______ a few minutes early.\n\nMany modern cities are now investing heavily (28) ______ electric buses and new underground lines. These improvements make daily commuting faster and more (29) ______. If more people choose public transport, our cities will become cleaner and more pleasant places (30) ______ live.",
+              "questions": [
+                {
+                  "order": 21,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (21): much ______ than driving a private car",
+                  "optionsJson": [
+                    "A. cheap",
+                    "B. cheaper",
+                    "C. cheapest",
+                    "D. cheaply"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Có 'than' -> dùng so sánh hơn 'cheaper'.",
+                  "points": 1
+                },
+                {
+                  "order": 22,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (22): petrol prices are going ______",
+                  "optionsJson": [
+                    "A. up",
+                    "B. on",
+                    "C. back",
+                    "D. for"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "'go up' = tăng lên (giá xăng tăng).",
+                  "points": 1
+                },
+                {
+                  "order": 23,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (23): less air ______",
+                  "optionsJson": [
+                    "A. pollute",
+                    "B. polluted",
+                    "C. pollution",
+                    "D. polluting"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Cụm danh từ cố định: 'air pollution' (ô nhiễm không khí).",
+                  "points": 1
+                },
+                {
+                  "order": 24,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (24): ______, public transport is not always perfect.",
+                  "optionsJson": [
+                    "A. Therefore",
+                    "B. Because",
+                    "C. However",
+                    "D. Although"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đứng đầu câu trước dấu phẩy mang nghĩa tương phản -> 'However' (Tuy nhiên).",
+                  "points": 1
+                },
+                {
+                  "order": 25,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (25): arrive late ______ heavy rain or road repairs",
+                  "optionsJson": [
+                    "A. because",
+                    "B. because of",
+                    "C. although",
+                    "D. despite"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Sau chỗ trống là cụm danh từ ('heavy rain or road repairs') chỉ nguyên nhân -> 'because of'.",
+                  "points": 1
+                },
+                {
+                  "order": 26,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (26): trains can be so ______ that passengers have to stand",
+                  "optionsJson": [
+                    "A. crowded",
+                    "B. peaceful",
+                    "C. cosy",
+                    "D. quiet"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Hành khách phải đứng suốt chuyến đi -> tàu quá đông đúc ('crowded').",
+                  "points": 1
+                },
+                {
+                  "order": 27,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (27): arrive at the ______ a few minutes early",
+                  "optionsJson": [
+                    "A. harbour",
+                    "B. airport",
+                    "C. platform",
+                    "D. motorway"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Đợi tàu hỏa tại sân ga -> 'platform'.",
+                  "points": 1
+                },
+                {
+                  "order": 28,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (28): investing heavily ______ electric buses",
+                  "optionsJson": [
+                    "A. on",
+                    "B. at",
+                    "C. in",
+                    "D. with"
+                  ],
+                  "correctAnswer": "C",
+                  "explanation": "Cụm động từ cố định: 'invest in sth' (đầu tư vào cái gì).",
+                  "points": 1
+                },
+                {
+                  "order": 29,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (29): faster and more ______",
+                  "optionsJson": [
+                    "A. convenience",
+                    "B. convenient",
+                    "C. conveniently",
+                    "D. inconvenient"
+                  ],
+                  "correctAnswer": "B",
+                  "explanation": "Song song với tính từ 'faster' sau 'make + O + adj' -> dùng tính từ 'convenient'.",
+                  "points": 1
+                },
+                {
+                  "order": 30,
+                  "partType": "READING_PART_4",
+                  "prompt": "Blank (30): pleasant places ______ live",
+                  "optionsJson": [
+                    "A. to",
+                    "B. for",
+                    "C. in",
+                    "D. at"
+                  ],
+                  "correctAnswer": "A",
+                  "explanation": "Cấu trúc 'places to + V' (nơi để sống).",
+                  "points": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "WRITING",
+          "title": "Phần thi Viết (Writing)",
+          "durationMinutes": 30,
+          "maxPoints": 30,
+          "maxAutoScore": 10,
+          "parts": [
+            {
+              "partNumber": 1,
+              "title": "Writing Part 1: Sentence Transformation (5 câu × 2.0 điểm = 10 điểm)",
+              "instructions": "Rewrite the sentences without changing the meaning.",
+              "questions": [
+                {
+                  "order": 31,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "The teacher started to correct students' homework two hours ago.\n→ The teacher ______",
+                  "correctAnswer": "The teacher has corrected students' homework for two hours.",
+                  "acceptedAnswersJson": [
+                    "The teacher has corrected students' homework for two hours.",
+                    "The teacher has been correcting students' homework for two hours.",
+                    "The teacher has corrected students' homework for 2 hours."
+                  ],
+                  "explanation": "'started to correct ... two hours ago' -> 'has corrected / has been correcting ... for two hours'.",
+                  "points": 2
+                },
+                {
+                  "order": 32,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "That is the car. It caused an accident last week.\n→ That is ______",
+                  "correctAnswer": "That is the car which caused an accident last week.",
+                  "acceptedAnswersJson": [
+                    "That is the car which caused an accident last week.",
+                    "That is the car that caused an accident last week."
+                  ],
+                  "explanation": "'the car' chỉ vật -> dùng đại từ quan hệ 'which / that' thay cho 'It'.",
+                  "points": 2
+                },
+                {
+                  "order": 33,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "There aren't many things to do in the countryside, so I feel a bit bored.\n→ If ______",
+                  "correctAnswer": "If there were many things to do in the countryside, I wouldn't feel a bit bored.",
+                  "acceptedAnswersJson": [
+                    "If there were many things to do in the countryside, I wouldn't feel a bit bored.",
+                    "If there were more things to do in the countryside, I wouldn't feel bored.",
+                    "If there were many things to do in the countryside, I would not feel a bit bored."
+                  ],
+                  "explanation": "Câu điều kiện loại 2: 'aren't' -> 'were'; 'feel' -> 'wouldn't feel'.",
+                  "points": 2
+                },
+                {
+                  "order": 34,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "Tom said, \"I haven't seen Ana for ages so I don't know where she is now.\"\n→ Tom said ______",
+                  "correctAnswer": "Tom said that he hadn't seen Ana for ages so he didn't know where she was then.",
+                  "acceptedAnswersJson": [
+                    "Tom said that he hadn't seen Ana for ages so he didn't know where she was then.",
+                    "Tom said he hadn't seen Ana for ages so he didn't know where she was then."
+                  ],
+                  "explanation": "Lùi thì: 'haven't seen' -> 'hadn't seen', 'don't know' -> 'didn't know', 'is' -> 'was', 'now' -> 'then'.",
+                  "points": 2
+                },
+                {
+                  "order": 35,
+                  "partType": "WRITING_PART_1",
+                  "prompt": "It would be a really good idea to have a beach holiday this summer.\n→ We ______",
+                  "correctAnswer": "We should have a beach holiday this summer.",
+                  "acceptedAnswersJson": [
+                    "We should have a beach holiday this summer."
+                  ],
+                  "explanation": "'It would be a really good idea' -> đưa ra lời khuyên/đề xuất với 'should + V'.",
+                  "points": 2
+                }
+              ]
+            },
+            {
+              "partNumber": 2,
+              "title": "Writing Part 2: Letter Writing (80–100 từ – 20 điểm tự đối chiếu bài mẫu)",
+              "instructions": "Write an informal letter of about 80–100 words answering all questions in your friend's letter.",
+              "questions": [
+                {
+                  "order": 36,
+                  "partType": "WRITING_PART_2",
+                  "prompt": "This is part of a letter you receive from some English friends:\n\"For our next holiday, we want to visit your country. Is it best to spend our time in a city or in the countryside? Which would you recommend and why?\"\nNow write a letter of about 80–100 words answering your friends' questions.",
+                  "modelAnswer": "Dear Sandra,\nI received your letter last Monday. I hope you are well! I think it is best for you to visit a city first because there are lots of interesting places, such as museums, lakes, shops, and lively night markets. In the evening, you can try delicious local street food and enjoy the city lights. However, in the last few days of your holiday, you could also visit the countryside. It is very peaceful and has stunning natural scenery, where you can go walking in the mountains and relax.\nSee you soon,\nLove,\nNatasha",
+                  "explanation": "Đưa ra gợi ý rõ ràng (city / countryside hoặc kết hợp cả hai) kèm lý do thuyết phục.",
+                  "points": 20
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2404 @@
+{
+  "stage": {
+    "order": 1,
+    "slug": "grammar-vocab",
+    "title": "Chặng 1: Ngữ pháp & Từ vựng nền tảng B1",
+    "description": "Hệ thống hóa 16 chủ điểm ngữ pháp, 10 bộ từ vựng trọng tâm và 120 câu trắc nghiệm ôn thi chuẩn đầu ra B1 Đại học Thủy Lợi.",
+    "passThreshold": 70
+  },
+  "lessons": [
+    {
+      "slug": "stage1-grammar-16-points",
+      "order": 1,
+      "type": "THEORY",
+      "title": "Tổng hợp 16 chủ điểm Ngữ pháp B1 trọng tâm",
+      "contentMarkdown": "# Tổng hợp 16 Chủ điểm Ngữ pháp B1 Đại học Thủy Lợi\n\nTài liệu hệ thống hóa toàn bộ **16 chủ điểm ngữ pháp** theo Đề cương đánh giá chuẩn đầu ra tiếng Anh B1 hệ ĐHCQ của Trường Đại học Thủy Lợi (`B1_DHCQ_De_Cuong_Gui_SV.pdf` & `ÔN TẬP TA`).\n\n## Nhóm 1: Các thì trọng tâm (Chủ điểm 1 – 7)\n1. **Present Simple (U1):** Thói quen, sự thật hiển nhiên, lịch trình cố định.\n2. **Present Continuous (U1):** Hành động đang diễn ra & **kế hoạch đã sắp xếp cụ thể (Arrangement)**.\n3. **Present Perfect (U4):** `S + have/has + V3/ed` (since + mốc thời gian, for + khoảng thời gian).\n4. **Past Simple (U2)** & **5. Past Continuous (U2):**\n   - Hành động đang diễn ra (QKTD) thì hành động khác xen ngang (QKĐ): `S + was/were + V-ing + when + S + V2/ed` hoặc `While + S + was/were + V-ing, S + V2/ed`.\n6. **Past Perfect (U7):** `S + had + V3/ed` (xảy ra trước một hành động quá khứ khác).\n7. **Future Forms (U5):**\n   - `will + V`: quyết định tức thì, lời hứa (`promise`), dự đoán (`think/expect/hope`).\n   - `be going to + V`: dự định (`intention`), dự đoán có căn cứ rõ ràng (`Look at those clouds!`).\n   - `Present Continuous`: lịch hẹn đã lên cụ thể (`at 1 p.m. tomorrow`).\n\n## Nhóm 2: Động từ khuyết thiếu, Câu điều kiện & Câu tường thuật (Chủ điểm 8 – 12)\n8. **Modal Verbs (U5):** `must / have to` (bắt buộc), `don't have to` (không cần thiết), `mustn't` (cấm), `should/shouldn't` (lời khuyên).\n9. **Reported Speech (U7):** Lùi thì, đổi ngôi, đổi trạng từ (`yesterday -> the day before`, `tomorrow -> the next/following day`, `next week -> the following week`).\n10. **First & Second Conditional (U8):**\n    - Loại 1: `If ... not` ↔ `Unless ...`\n    - Loại 2: Giả định trái hiện tại (`If + S + V2/ed (were), S + would/could + V`).\n11. **used to + V (U6):** Thói quen quá khứ nay không còn.\n12. **Verb + V-ing / to + V (U6):** `enjoy/mind/avoid/succeed in + V-ing` vs `decide/want/hope/manage + to V`.\n\n## Nhóm 3: Liên từ, Trật tự tính từ, So sánh & Mệnh đề quan hệ (Chủ điểm 13 – 16)\n13. **Linking Words (U1):** `Although/Even though + S + V` ↔ `Despite/In spite of + N/V-ing/the fact that S + V`.\n14. **Order of Adjectives — OSASCOMP (U3):** *Ông Sáu Ăn Súp Cua Ông Mập Phì* = **O**pinion → **S**ize → **A**ge → **S**hape → **C**olor → **O**rigin → **M**aterial → **P**urpose + Noun.\n15. **Comparison (U3):** So sánh hơn (`-er / more ... than`), so sánh nhất (`the -est / most`), so sánh bằng (`as ... as`).\n16. **Relative Pronouns (U3):** `who` (người), `which` (vật), `where` (nơi chốn — nhớ bỏ `there/here/in there`).\n",
+      "metadataJson": {
+        "grammarPoints": [
+          {
+            "id": 1,
+            "unit": "U1",
+            "name": "Present Simple Tense",
+            "formula": "S + V(s/es) | S + do/does + not + V | Do/Does + S + V?",
+            "usage": "Diễn tả thói quen, sự thật hiển nhiên, lịch trình cố định (tàu, xe, thời khóa biểu).",
+            "signals": [
+              "always",
+              "usually",
+              "often",
+              "sometimes",
+              "never",
+              "every day"
+            ],
+            "examples": [
+              "She attends classes every morning.",
+              "Water boils at 100°C."
+            ]
+          },
+          {
+            "id": 2,
+            "unit": "U1",
+            "name": "Present Continuous Tense",
+            "formula": "S + am/is/are + V-ing",
+            "usage": "Diễn tả hành động đang diễn ra tại thời điểm nói, hoặc kế hoạch/sự sắp xếp chắc chắn trong tương lai gần (Arrangement).",
+            "signals": [
+              "now",
+              "at the moment",
+              "Look!",
+              "Listen!",
+              "tomorrow (arrangement)"
+            ],
+            "examples": [
+              "I am playing football with Sam at 1 p.m. tomorrow.",
+              "Look! The bus is coming."
+            ]
+          },
+          {
+            "id": 3,
+            "unit": "U4",
+            "name": "Present Perfect Tense",
+            "formula": "S + have/has + V3/ed",
+            "usage": "Diễn tả hành động bắt đầu trong quá khứ và kéo dài đến hiện tại, hoặc trải nghiệm không rõ thời gian.",
+            "signals": [
+              "since + mốc thời gian",
+              "for + khoảng thời gian",
+              "already",
+              "yet",
+              "just",
+              "ever",
+              "never"
+            ],
+            "examples": [
+              "My friends have studied English for 15 years.",
+              "She has worked here since 2020."
+            ]
+          },
+          {
+            "id": 4,
+            "unit": "U2",
+            "name": "Past Simple Tense",
+            "formula": "S + V2/ed | S + did + not + V | Did + S + V?",
+            "usage": "Diễn tả hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ, hoặc hành động ngắn chen ngang hành động đang diễn ra.",
+            "signals": [
+              "yesterday",
+              "last week/year",
+              "... ago",
+              "in 2019"
+            ],
+            "examples": [
+              "He went on business yesterday.",
+              "The phone rang while I was cooking."
+            ]
+          },
+          {
+            "id": 5,
+            "unit": "U2",
+            "name": "Past Continuous Tense",
+            "formula": "S + was/were + V-ing",
+            "usage": "Diễn tả hành động đang diễn ra tại một thời điểm xác định trong quá khứ, hoặc hành động nền bị một hành động quá khứ đơn chen ngang.",
+            "signals": [
+              "while",
+              "when",
+              "at 8 p.m. yesterday"
+            ],
+            "examples": [
+              "The sun was shining when I woke up this morning.",
+              "While I was doing homework, my mother knocked at the door."
+            ]
+          },
+          {
+            "id": 6,
+            "unit": "U7",
+            "name": "Past Perfect Tense",
+            "formula": "S + had + V3/ed",
+            "usage": "Diễn tả hành động xảy ra trước một hành động khác trong quá khứ (dùng với before, after, by the time, và khi lùi thì trong câu tường thuật).",
+            "signals": [
+              "before",
+              "after",
+              "by the time",
+              "already"
+            ],
+            "examples": [
+              "Alex said he had studied music for five years.",
+              "When we arrived, the train had already left."
+            ]
+          },
+          {
+            "id": 7,
+            "unit": "U5",
+            "name": "Future Forms (Will, Be going to & Present Continuous)",
+            "formula": "will + V | am/is/are going to + V | am/is/are + V-ing",
+            "usage": "Will: quyết định tức thì, lời hứa (promise), dự đoán chủ quan (think/expect/hope). Be going to: dự định (intention), dự đoán có bằng chứng hiện tại. Present Continuous: lịch hẹn/sắp xếp cụ thể (arrangement).",
+            "signals": [
+              "promise",
+              "expect",
+              "think",
+              "Look at those clouds!",
+              "already planned/booked"
+            ],
+            "examples": [
+              "It's OK. I will lend you some.",
+              "Look at those fierce dogs! They are going to attack those cats."
+            ]
+          },
+          {
+            "id": 8,
+            "unit": "U5",
+            "name": "Modal Verbs (must / have to / should / could / may)",
+            "formula": "S + modal + V(bare)",
+            "usage": "must/have to (bắt buộc / necessary), don't have to (không cần thiết / not necessary), mustn't (cấm / forbidden), should/shouldn't (lời khuyên / good idea).",
+            "signals": [
+              "It's necessary -> have to",
+              "It's not necessary -> don't have to",
+              "It's a good idea -> should"
+            ],
+            "examples": [
+              "The children have to wear a uniform.",
+              "You shouldn't drink so much coffee."
+            ]
+          },
+          {
+            "id": 9,
+            "unit": "U7",
+            "name": "Direct - Indirect Speech (Reported Speech)",
+            "formula": "S + said (that) / told O (that) + S + V(lùi thì)",
+            "usage": "Tường thuật lại lời nói trực tiếp: đổi ngôi đại từ, lùi 1 thì (HTĐ->QKĐ, HTTD->QKTD, HTHT/QKĐ->QKHT, will->would, can->could), đổi trạng từ thời gian/nơi chốn (today->that day, yesterday->the day before, tomorrow->the next/following day, now->then).",
+            "signals": [
+              "said",
+              "told me",
+              "that day",
+              "the following week"
+            ],
+            "examples": [
+              "Mr West said that he was very tired.",
+              "He said that he was flying to Rome the next day."
+            ]
+          },
+          {
+            "id": 10,
+            "unit": "U8",
+            "name": "First & Second Conditional",
+            "formula": "Loại 1: If + S + V(HTĐ), S + will/can + V (Unless = If ... not) | Loại 2: If + S + V2/ed (were), S + would/could + V",
+            "usage": "Loại 1: điều kiện có thật ở hiện tại/tương lai. Loại 2: điều kiện trái với sự thật ở hiện tại (chú ý đảo khẳng định <-> phủ định khi viết lại từ câu có because/so).",
+            "signals": [
+              "If ... not <-> Unless",
+              "because / so (HTĐ) -> If loại 2"
+            ],
+            "examples": [
+              "Unless she waters these plants, they will die.",
+              "If I had a car, I could take you to the airport."
+            ]
+          },
+          {
+            "id": 11,
+            "unit": "U6",
+            "name": "used to + V",
+            "formula": "S + used to + V | S + didn't use to + V",
+            "usage": "Diễn tả thói quen hoặc trạng thái từng có trong quá khứ nhưng nay không còn nữa.",
+            "signals": [
+              "when I was young",
+              "in the past",
+              "before"
+            ],
+            "examples": [
+              "She used to be an artist.",
+              "I used to live in a small village."
+            ]
+          },
+          {
+            "id": 12,
+            "unit": "U6",
+            "name": "Verb + V-ing / to + V",
+            "formula": "enjoy/mind/avoid/suggest/succeed in + V-ing | want/decide/hope/plan/manage + to V",
+            "usage": "Phân biệt động từ theo sau bởi danh động từ (V-ing) và động từ nguyên mẫu có 'to' (to V).",
+            "signals": [
+              "enjoy + V-ing",
+              "don't mind + V-ing",
+              "decide + to V",
+              "important + to V"
+            ],
+            "examples": [
+              "I don't mind being defeated.",
+              "She decided not to go on with her singing lessons."
+            ]
+          },
+          {
+            "id": 13,
+            "unit": "U1",
+            "name": "Linking Words (and/but/so/because/although/despite/in spite of/however)",
+            "formula": "Although/Even though + S + V | Despite/In spite of + N/V-ing/the fact that S + V",
+            "usage": "Kết nối mệnh đề chỉ nguyên nhân (because/so), tương phản (but/however/although/despite/in spite of) và bổ sung (and).",
+            "signals": [
+              "Although + mệnh đề",
+              "Despite/In spite of + cụm danh từ / V-ing"
+            ],
+            "examples": [
+              "Although their house is small, they keep it neat.",
+              "Despite their small house, they keep it neat."
+            ]
+          },
+          {
+            "id": 14,
+            "unit": "U3",
+            "name": "Order of Adjectives (OSASCOMP)",
+            "formula": "Opinion - Size - Age - Shape - Color - Origin - Material - Purpose + Noun",
+            "usage": "Mẹo nhớ: 'Ông Sáu Ăn Súp Cua Ông Mập Phì'. Sắp xếp nhiều tính từ đứng trước danh từ theo đúng trật tự chuẩn.",
+            "signals": [
+              "a/an + Op + S + A + Sh + C + O + M + P + N"
+            ],
+            "examples": [
+              "a big square brown box",
+              "a wonderful new Italian movie",
+              "dirty old cotton T-shirts"
+            ]
+          },
+          {
+            "id": 15,
+            "unit": "U3",
+            "name": "Comparison (So sánh hơn, so sánh nhất, so sánh bằng)",
+            "formula": "S1 + be + adj-er / more adj + than + S2 | S + be + the + adj-est / most adj | S1 + be + (not) as + adj + as + S2",
+            "usage": "Chuyển đổi linh hoạt giữa so sánh hơn, so sánh không bằng và so sánh nhất (No ... is as adj as X <-> X is the most adj / adj-est).",
+            "signals": [
+              "than",
+              "as ... as",
+              "the most",
+              "No ... in the world"
+            ],
+            "examples": [
+              "Bill is the smartest student in the class.",
+              "The seats at the back are not as expensive as the seats at the front."
+            ]
+          },
+          {
+            "id": 16,
+            "unit": "U3",
+            "name": "Relative Pronouns (who / which / where)",
+            "formula": "N(người) + who + V | N(vật) + which + (S) + V | N(nơi chốn) + where + S + V",
+            "usage": "Nối 2 câu thành 1 câu có mệnh đề quan hệ: who thay cho người, which thay cho vật, where thay cho địa điểm (bỏ there/here/in it).",
+            "signals": [
+              "who (người)",
+              "which (vật)",
+              "where (nơi chốn, bỏ there/here)"
+            ],
+            "examples": [
+              "He worked for a woman who used to be an artist.",
+              "This is a very old house where General Giap lived."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "stage1-vocab-10-sets",
+      "order": 2,
+      "type": "VOCAB",
+      "title": "Tổng hợp 10 bộ Từ vựng & Collocations B1",
+      "contentMarkdown": "# Tổng hợp 10 Bộ Từ vựng & Collocations Trọng tâm B1\n\nĐây là **10 bộ từ vựng cốt lõi** xuất hiện trực tiếp trong 10 câu trắc nghiệm Ngữ pháp & Từ vựng (Reading Part 1) và bài thi Đọc - Viết - Nói B1 của Đại học Thủy Lợi.\n\n| # | Chủ đề | Cụm từ điển hình cần thuộc lòng |\n|---|---|---|\n| 1 | **School Collocations (U1)** | `attend classes`, `perform on stage`, `arrive late for school`, `go on a school trip`, `eat a packed lunch`, `wear a uniform`, `get good/bad grades`, `hand in homework` |\n| 2 | **Sports Collocations (U2)** | `have ambition`, `hide disappointment`, `achieve dreams/success`, `win the championship`, `be defeated`, `show respect`, `succeed in + V-ing`, `beat the world record`, `highly competitive` |\n| 3 | **Clothes & Shopping (U3)** | `fashionable`, `leather`, `trainers`, `plain` (vs spots/stripes), `gloves`, `suit`, `jewellery`, `silver`, `casual`, `correct size`, `changing room` |\n| 4 | **Food & Health (U5)** | `healthy food`, `junk food`, `keep healthy`, `get enough sleep`, `local cuisine` |\n| 5 | **House & Home (U6)** | `lively`, `sociable`, `peaceful`, `elderly`, `convenient`, `huge`, `on the coast`, `an apartment`, `city` |\n| 6 | **Natural World & Environment (U7)** | `eco-tourism`, `protect the environment`, `water shortages`, `plant trees`, `respect nature` |\n| 7 | **Transport (U8)** | `traffic lights`, `platform`, `pilot`, `crowded`, `motorway`, `check in`, `luggage`, `waves`, `harbour`, `traffic jam` |\n| 8 | **Personal Feelings & Word Formation (U4)** | `adj-ing` (vật) vs `adj-ed` (người), `a + adj + N`, `find + O + adj`, `feel + adj`, `important to + V`, `form of + N` |\n| 9 | **Do / Make / Go / Have (U6)** | `have lunch`, `go home`, `do well`, `make a phone call`, `make up one's mind`, `go straight to bed` |\n| 10 | **Phrasal Verbs ('in' & 'go')** | `believe in`, `hand in`, `join in`, `stay in`, `get in`, `go back`, `go on`, `go for`, `go up`, `go down` |\n",
+      "metadataJson": {
+        "vocabSets": [
+          {
+            "id": 1,
+            "unit": "U1",
+            "name": "School Collocations",
+            "items": [
+              {
+                "word": "attend classes",
+                "meaning": "tham dự lớp học"
+              },
+              {
+                "word": "perform on stage",
+                "meaning": "biểu diễn trên sân khấu"
+              },
+              {
+                "word": "arrive late for school",
+                "meaning": "đến trường muộn"
+              },
+              {
+                "word": "go on a school trip",
+                "meaning": "đi dã ngoại cùng trường"
+              },
+              {
+                "word": "pass the exams",
+                "meaning": "vượt qua kỳ thi"
+              },
+              {
+                "word": "hand in homework",
+                "meaning": "nộp bài tập về nhà"
+              },
+              {
+                "word": "eat a packed lunch",
+                "meaning": "ăn cơm trưa mang theo"
+              },
+              {
+                "word": "wear a uniform",
+                "meaning": "mặc đồng phục"
+              },
+              {
+                "word": "work hard",
+                "meaning": "học tập/làm việc chăm chỉ"
+              },
+              {
+                "word": "join / go to an after-school club",
+                "meaning": "tham gia câu lạc bộ ngoại khóa"
+              },
+              {
+                "word": "get good / bad grades",
+                "meaning": "đạt điểm tốt / điểm kém"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "unit": "U2",
+            "name": "Sports Collocations",
+            "items": [
+              {
+                "word": "have ambition",
+                "meaning": "có tham vọng"
+              },
+              {
+                "word": "hide your disappointment",
+                "meaning": "che giấu sự thất vọng"
+              },
+              {
+                "word": "show respect",
+                "meaning": "thể hiện sự tôn trọng"
+              },
+              {
+                "word": "achieve dreams / success",
+                "meaning": "đạt được ước mơ / thành công"
+              },
+              {
+                "word": "succeed in (+ V-ing)",
+                "meaning": "thành công trong việc gì"
+              },
+              {
+                "word": "win the championship",
+                "meaning": "giành chức vô địch"
+              },
+              {
+                "word": "defeat / beat (an opponent / a world record)",
+                "meaning": "đánh bại đối thủ / phá kỷ lục thế giới"
+              },
+              {
+                "word": "score (a goal / a point)",
+                "meaning": "ghi bàn / ghi điểm"
+              },
+              {
+                "word": "competitive / compete / competition / competitor",
+                "meaning": "có tính cạnh tranh / thi đấu / cuộc thi / đối thủ"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "unit": "U3",
+            "name": "Clothes & Shopping",
+            "items": [
+              {
+                "word": "fashionable / smart / casual / formal",
+                "meaning": "hợp thời trang / lịch sự / thường ngày / trang trọng"
+              },
+              {
+                "word": "cotton / silk / wool / leather / plastic / silver",
+                "meaning": "vải bông / lụa / len / da / nhựa / bạc"
+              },
+              {
+                "word": "suit / jeans / shorts / T-shirt / sandals / boots / trainers / high-heeled shoes",
+                "meaning": "bộ vest / quần bò / quần đùi / áo phông / dép xăng-đan / ủng / giày thể thao / giày cao gót"
+              },
+              {
+                "word": "plain / colourful / spots / stripes",
+                "meaning": "trơn một màu / nhiều màu sắc / chấm bi / kẻ sọc"
+              },
+              {
+                "word": "gloves / socks / jewellery / bracelet / necklace / earrings",
+                "meaning": "găng tay / tất / trang sức / vòng tay / vòng cổ / khuyên tai"
+              },
+              {
+                "word": "changing room / correct size / fit properly",
+                "meaning": "phòng thử đồ / đúng kích cỡ / vừa vặn"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "unit": "U5",
+            "name": "Food & Health",
+            "items": [
+              {
+                "word": "healthy food / junk food / balanced diet",
+                "meaning": "thực phẩm lành mạnh / đồ ăn vặt / chế độ ăn cân bằng"
+              },
+              {
+                "word": "keep healthy / stay fit / do exercise",
+                "meaning": "giữ sức khỏe / giữ dáng / tập thể dục"
+              },
+              {
+                "word": "unhealthy habits / get enough sleep",
+                "meaning": "thói quen xấu / ngủ đủ giấc"
+              },
+              {
+                "word": "eat out / local cuisine / fresh ingredients",
+                "meaning": "ăn ngoài / ẩm thực địa phương / nguyên liệu tươi"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "unit": "U6",
+            "name": "House & Home",
+            "items": [
+              {
+                "word": "lively / crowded / quiet / peaceful / cosy / huge",
+                "meaning": "sôi động / đông đúc / yên tĩnh / thanh bình / ấm cúng / khổng lồ"
+              },
+              {
+                "word": "sociable / kind / elderly / convenient",
+                "meaning": "hòa đồng / tốt bụng / lớn tuổi / thuận tiện"
+              },
+              {
+                "word": "in the city / in the countryside / in the mountains / on the coast",
+                "meaning": "ở thành phố / ở nông thôn / trên núi / ven biển"
+              },
+              {
+                "word": "an apartment / a tall block / village / forest",
+                "meaning": "căn hộ / tòa nhà cao tầng / ngôi làng / khu rừng"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "unit": "U7",
+            "name": "The Natural World & Environment",
+            "items": [
+              {
+                "word": "eco-tourism / protect the environment / respect nature",
+                "meaning": "du lịch sinh thái / bảo vệ môi trường / tôn trọng thiên nhiên"
+              },
+              {
+                "word": "pollution / water shortages / plant trees / clean beaches",
+                "meaning": "ô nhiễm / thiếu nước / trồng cây / dọn sạch bãi biển"
+              },
+              {
+                "word": "wildlife / rainforest / desert / climate / landscape",
+                "meaning": "động vật hoang dã / rừng nhiệt đới / sa mạc / khí hậu / phong cảnh"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "unit": "U8",
+            "name": "Transport",
+            "items": [
+              {
+                "word": "traffic lights / traffic jam / speed limit / roundabout / motorway / seatbelt",
+                "meaning": "đèn giao thông / tắc đường / giới hạn tốc độ / vòng xuyến / đường cao tốc / dây an toàn"
+              },
+              {
+                "word": "platform / station / harbour / airport / departure gate",
+                "meaning": "sân ga / nhà ga / bến cảng / sân bay / cổng khởi hành"
+              },
+              {
+                "word": "check in / take off / land / boarding card / luggage / security",
+                "meaning": "làm thủ tục / cất cánh / hạ cánh / thẻ lên máy bay / hành lý / an ninh"
+              },
+              {
+                "word": "pilot / flight attendant / security guard / waves / seasick / crowded",
+                "meaning": "phi công / tiếp viên / bảo vệ / sóng biển / say sóng / đông đúc"
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "unit": "U4",
+            "name": "Adjectives of Personal Feelings & Word Formation",
+            "items": [
+              {
+                "word": "V-ing (mô tả sự vật/sự việc) vs V-ed (cảm xúc con người)",
+                "meaning": "interesting/interested, surprising/surprised, relaxing/relaxed, exciting/excited, disappointing/disappointed"
+              },
+              {
+                "word": "entertainment (n) / entertain (v) / entertaining (adj) / entertainer (n)",
+                "meaning": "sự giải trí / giải trí / thú vị / nghệ sĩ giải trí"
+              },
+              {
+                "word": "organization (n) / organize (v) / organized (adj)",
+                "meaning": "sự tổ chức / tổ chức / có tổ chức, ngăn nắp"
+              },
+              {
+                "word": "disappointment (n) / challenge (v/n) / worry (v/n) / enjoyable (adj)",
+                "meaning": "sự thất vọng / thử thách / lo lắng / thú vị"
+              }
+            ]
+          },
+          {
+            "id": 9,
+            "unit": "U6",
+            "name": "Collocations with Do / Make / Go / Have",
+            "items": [
+              {
+                "word": "have lunch / have a holiday",
+                "meaning": "ăn trưa / đi nghỉ mát"
+              },
+              {
+                "word": "go home / go straight to bed",
+                "meaning": "về nhà / đi thẳng lên giường ngủ"
+              },
+              {
+                "word": "do well (in a test) / do good / do homework",
+                "meaning": "làm tốt (bài kiểm tra) / có ích / làm bài tập"
+              },
+              {
+                "word": "make a phone call / make up one's mind",
+                "meaning": "gọi điện thoại / quyết định"
+              }
+            ]
+          },
+          {
+            "id": 10,
+            "unit": "U5-U8",
+            "name": "Phrasal Verbs (with 'in' and 'go')",
+            "items": [
+              {
+                "word": "hand in",
+                "meaning": "nộp bài"
+              },
+              {
+                "word": "get in",
+                "meaning": "đi vào (nhà/xe)"
+              },
+              {
+                "word": "stay in",
+                "meaning": "ở nhà, không ra ngoài"
+              },
+              {
+                "word": "believe in",
+                "meaning": "tin tưởng vào"
+              },
+              {
+                "word": "join in (= take part in)",
+                "meaning": "tham gia vào"
+              },
+              {
+                "word": "go up (= increase) / go down (= decrease)",
+                "meaning": "tăng lên / giảm xuống"
+              },
+              {
+                "word": "go for (= choose)",
+                "meaning": "chọn lựa"
+              },
+              {
+                "word": "go on (= continue)",
+                "meaning": "tiếp tục"
+              },
+              {
+                "word": "go back (= return)",
+                "meaning": "quay trở lại"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "stage1-quiz-01-past-tenses",
+      "order": 3,
+      "type": "QUIZ",
+      "title": "Luyện tập 1: Past Simple & Past Continuous (12 câu)",
+      "metadataJson": {
+        "topicNumber": 1,
+        "source": "B1-Grammar & Vocabulary Practice Q1-10 + Reading Sample Q1 + B1 Practice Q7"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The sun ______ when I ______ up this morning.",
+          "optionsJson": [
+            "A. was shining/woke",
+            "B. shone/was waking",
+            "C. shone/woke",
+            "D. was shining/was waking"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Hành động mặt trời đang chiếu sáng (was shining - QKTD) thì tôi thức dậy (woke - QKĐ).",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "All the children ______ when their father ______ the front door.",
+          "optionsJson": [
+            "A. slept/was opening",
+            "B. were sleeping/opened",
+            "C. slept/opened",
+            "D. were sleeping/was opening"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Lũ trẻ đang ngủ (were sleeping - QKTD) thì bố mở cửa (opened - QKĐ).",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I ______ dinner when you ______ me.",
+          "optionsJson": [
+            "A. was eating/called",
+            "B. ate/was calling",
+            "C. ate/called",
+            "D. was eating/was calling"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Tôi đang ăn tối (was eating - QKTD) thì bạn gọi điện (called - QKĐ).",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I ______ dinner when the phone ______.",
+          "optionsJson": [
+            "A. cooked/rang",
+            "B. was cooking/rang",
+            "C. cooked/was ringing",
+            "D. was cooking/was ringing"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Tôi đang nấu bữa tối (was cooking - QKTD) thì điện thoại reo (rang - QKĐ).",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "While I ______ homework, my mother ______ at the door.",
+          "optionsJson": [
+            "A. did/knocked",
+            "B. did/was knocking",
+            "C. was doing/knocked",
+            "D. was doing/was knocking"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Sau 'While' dùng QKTD (was doing), hành động chen ngang dùng QKĐ (knocked).",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Mr. Thompson ______ very fast when he ______ a tree.",
+          "optionsJson": [
+            "A. drove/hit",
+            "B. was driving/hit",
+            "C. drove/was hitting",
+            "D. was driving/was hitting"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Ông Thompson đang lái xe rất nhanh (was driving - QKTD) thì đâm vào cây (hit - QKĐ).",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Jack ______ the cows when a stranger ______ into the barn.",
+          "optionsJson": [
+            "A. milked/came",
+            "B. was milking/came",
+            "C. milked/was coming",
+            "D. was milking/was coming"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Jack đang vắt sữa bò (was milking - QKTD) thì một người lạ đi vào chuồng (came - QKĐ).",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Susan ______ the burglar while he ______ into his car.",
+          "optionsJson": [
+            "A. saw/rushed",
+            "B. was seeing/rushed",
+            "C. saw/was rushing",
+            "D. was seeing/was rushing"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Susan nhìn thấy tên trộm (saw - QKĐ) trong khi hắn đang chạy vội vào xe (was rushing - QKTD).",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "When my mobile phone ______, I ______ on a pair of shoes in a shop.",
+          "optionsJson": [
+            "A. was ringing/tried",
+            "B. rang/was trying",
+            "C. rang/tried",
+            "D. was ringing/was trying"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Khi điện thoại reo (rang - QKĐ), tôi đang thử giày trong cửa hàng (was trying - QKTD).",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "While I ______ for my keys, I ______ this old photograph.",
+          "optionsJson": [
+            "A. was looking/found",
+            "B. looked/was finding",
+            "C. looked/found",
+            "D. was looking/was finding"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Trong khi tôi đang tìm chìa khóa (was looking - QKTD), tôi tìm thấy bức ảnh cũ (found - QKĐ).",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "She ______ quietly in her room when suddenly the lights ______ out.",
+          "optionsJson": [
+            "A. read/went",
+            "B. read/were going",
+            "C. was reading/went",
+            "D. was reading/were going"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cô ấy đang đọc sách yên tĩnh (was reading - QKTD) thì đột nhiên đèn tắt (went - QKĐ).",
+          "points": 1
+        },
+        {
+          "order": 12,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Alex ______ the gorilla when it ______ his cap.",
+          "optionsJson": [
+            "A. was feeding/was stealing",
+            "B. fed/was stealing",
+            "C. was feeding/stole",
+            "D. fed/stole"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Alex đang cho khỉ đột ăn (was feeding - QKTD) thì nó giật chiếc mũ của cậu ấy (stole - QKĐ).",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage1-quiz-02-future-forms",
+      "order": 4,
+      "type": "QUIZ",
+      "title": "Luyện tập 2: Future Forms — Will & Be going to (11 câu)",
+      "metadataJson": {
+        "topicNumber": 2,
+        "source": "B1-Grammar & Vocabulary Practice Q11-20 + B1 Practice Q8"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "'We're moving house tomorrow.' – 'Really? I ______ you with the furniture.'",
+          "optionsJson": [
+            "A. am going to help",
+            "B. help",
+            "C. will help",
+            "D. am helping"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Quyết định tự phát ngay tại thời điểm nói (đề nghị giúp đỡ) -> dùng 'will + V'.",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Jenny and her parents ______ to Florida for their next holiday – they already booked the tickets.",
+          "optionsJson": [
+            "A. are going to travel",
+            "B. travel",
+            "C. will travel",
+            "D. may travel"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đã đặt vé sẵn (dự định đã có kế hoạch trước) -> dùng 'be going to + V'.",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "\"Oh, no! It's raining and I must go to the shop.\" – \"No problem. I ______ you my umbrella.\"",
+          "optionsJson": [
+            "A. lend",
+            "B. am going to lend",
+            "C. may lend",
+            "D. will lend"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đề nghị giúp đỡ tức thì ngay lúc nói -> dùng 'will lend'.",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Our class ______ a picnic at Huong Pagoda this Sunday. We have planned for everything.",
+          "optionsJson": [
+            "A. am having",
+            "B. will have",
+            "C. is going to have",
+            "D. have"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đã lên kế hoạch cho mọi thứ (Our class là chủ ngữ số ít) -> dùng 'is going to have'.",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "\"I haven't got enough money to pay for my ticket.\" – \"It's OK. I ______ you some.\"",
+          "optionsJson": [
+            "A. will lend",
+            "B. lend",
+            "C. am going to lend",
+            "D. am lending"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Quyết định tức thì / lời đề nghị ngay tại thời điểm nói -> dùng 'will lend'.",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Look at those fierce dogs! They are running wildly. They ______ those cats by the wall.",
+          "optionsJson": [
+            "A. attack",
+            "B. attacked",
+            "C. will attack",
+            "D. are going to attack"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Dự đoán có bằng chứng rõ ràng ở hiện tại (những con chó đang chạy dữ tợn) -> dùng 'are going to attack'.",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I ______ football with Sam at 1 p.m. tomorrow. (ARRANGEMENT)",
+          "optionsJson": [
+            "A. play",
+            "B. am going to play",
+            "C. will play",
+            "D. am playing"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Lịch hẹn/sắp xếp cụ thể có thời gian và người đi cùng (ARRANGEMENT) -> dùng Hiện tại tiếp diễn 'am playing'.",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "My dad ______ me and my friends to my favourite restaurant for my birthday. (INTENTION)",
+          "optionsJson": [
+            "A. take",
+            "B. is going to take",
+            "C. will take",
+            "D. is taking"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Diễn tả ý định, dự định (INTENTION) -> dùng 'is going to take'.",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "We don't expect George ______ to the party. (PREDICTION)",
+          "optionsJson": [
+            "A. come",
+            "B. is going to come",
+            "C. will come",
+            "D. is coming"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Dự đoán sau động từ 'expect' (PREDICTION) -> dùng 'will come'.",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I promise you ______ this restaurant.",
+          "optionsJson": [
+            "A. will love",
+            "B. love",
+            "C. are loving",
+            "D. are going to love"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Sau động từ 'promise' (lời hứa) -> dùng 'will + V' (will love).",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I'm happy because you ______ to my house next weekend.",
+          "optionsJson": [
+            "A. going to come",
+            "B. are going to come",
+            "C. go to come",
+            "D. are going come"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cấu trúc đúng của thì tương lai gần: S + am/is/are + going to + V -> 'are going to come'.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage1-quiz-03-order-of-adjectives",
+      "order": 5,
+      "type": "QUIZ",
+      "title": "Luyện tập 3: Order of Adjectives — OSASCOMP (11 câu)",
+      "metadataJson": {
+        "topicNumber": 3,
+        "source": "B1-Grammar & Vocabulary Practice Q21-30 + Reading Sample Q3"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Jack hid in the ______ box.",
+          "optionsJson": [
+            "A. big brown square",
+            "B. brown square big",
+            "C. big square brown",
+            "D. square big brown"
+          ],
+          "correctAnswer": "C",
+          "explanation": "OSASCOMP: big (Size) -> square (Shape) -> brown (Color).",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "She is wearing a/an ______ ring.",
+          "optionsJson": [
+            "A. diamond expensive big",
+            "B. big expensive diamond",
+            "C. expensive big diamond",
+            "D. diamond big expensive"
+          ],
+          "correctAnswer": "C",
+          "explanation": "OSASCOMP: expensive (Opinion) -> big (Size) -> diamond (Material).",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "This is a ______ movie.",
+          "optionsJson": [
+            "A. new Italian wonderful",
+            "B. wonderful Italian new",
+            "C. wonderful new Italian",
+            "D. new wonderful Italian"
+          ],
+          "correctAnswer": "C",
+          "explanation": "OSASCOMP: wonderful (Opinion) -> new (Age) -> Italian (Origin).",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "She is a ______ supermodel.",
+          "optionsJson": [
+            "A. beautiful slim Brazilian",
+            "B. Brazilian beautiful slim",
+            "C. slim Brazilian beautiful",
+            "D. slim beautiful Brazilian"
+          ],
+          "correctAnswer": "A",
+          "explanation": "OSASCOMP: beautiful (Opinion) -> slim (Size/Shape) -> Brazilian (Origin).",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Tom Cruise is a very ______ actor.",
+          "optionsJson": [
+            "A. film handsome American",
+            "B. handsome American film",
+            "C. American handsome film",
+            "D. film American handsome"
+          ],
+          "correctAnswer": "B",
+          "explanation": "OSASCOMP: handsome (Opinion) -> American (Origin) -> film (Purpose/Noun modifier).",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "It's in the ______ container.",
+          "optionsJson": [
+            "A. large blue metal",
+            "B. blue large metal",
+            "C. blue metal large",
+            "D. blue mental large"
+          ],
+          "correctAnswer": "A",
+          "explanation": "OSASCOMP: large (Size) -> blue (Color) -> metal (Material).",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "John has bought a ______ knife.",
+          "optionsJson": [
+            "A. carving steel new",
+            "B. new steel carving",
+            "C. steel new carving",
+            "D. new carving steel"
+          ],
+          "correctAnswer": "B",
+          "explanation": "OSASCOMP: new (Age) -> steel (Material) -> carving (Purpose).",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "His family has bought a ______ boat.",
+          "optionsJson": [
+            "A. blue beautiful sailing",
+            "B. beautiful blue sailing",
+            "C. sailing beautiful blue",
+            "D. blue sailing beautiful"
+          ],
+          "correctAnswer": "B",
+          "explanation": "OSASCOMP: beautiful (Opinion) -> blue (Color) -> sailing (Purpose).",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "He was wearing a/an ______ shirt.",
+          "optionsJson": [
+            "A. dirty old cotton",
+            "B. cotton old dirty",
+            "C. old dirty cotton",
+            "D. old cotton dirty"
+          ],
+          "correctAnswer": "A",
+          "explanation": "OSASCOMP: dirty (Opinion) -> old (Age) -> cotton (Material).",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "He sat behind a ______ desk.",
+          "optionsJson": [
+            "A. big wooden brown",
+            "B. big brown wooden",
+            "C. wooden big brown",
+            "D. brown big wooden"
+          ],
+          "correctAnswer": "B",
+          "explanation": "OSASCOMP: big (Size) -> brown (Color) -> wooden (Material).",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "My dad always throws away my ______ T-shirts without asking me first.",
+          "optionsJson": [
+            "A. old dirty cotton",
+            "B. dirty cotton old",
+            "C. cotton old dirty",
+            "D. dirty old cotton"
+          ],
+          "correctAnswer": "D",
+          "explanation": "OSASCOMP: dirty (Opinion) -> old (Age) -> cotton (Material).",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage1-quiz-04-school-collocations",
+      "order": 6,
+      "type": "QUIZ",
+      "title": "Luyện tập 4: School Collocations (11 câu)",
+      "metadataJson": {
+        "topicNumber": 4,
+        "source": "B1-Grammar & Vocabulary Practice Q31-40 + Reading Sample Q4"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "At university, you can miss some classes, you don't have to ______ every class.",
+          "optionsJson": [
+            "A. go",
+            "B. pass",
+            "C. perform",
+            "D. attend"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Cụm từ cố định: 'attend class / attend every class' (tham dự lớp học).",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "You may feel nervous if you ______ for the first time.",
+          "optionsJson": [
+            "A. perform on stage",
+            "B. pass the exams",
+            "C. wear a uniform",
+            "D. work hard"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cảm thấy hồi hộp khi lần đầu biểu diễn trên sân khấu -> 'perform on stage'.",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "She never ______ late for school. She's always on time.",
+          "optionsJson": [
+            "A. goes",
+            "B. arrives",
+            "C. gets",
+            "D. plays"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cụm từ cố định: 'arrive late for school' (đến trường muộn).",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "School children are fond of ______ every year.",
+          "optionsJson": [
+            "A. going on school trips",
+            "B. passing the exams",
+            "C. handing in homework",
+            "D. arriving late for school"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Học sinh rất thích đi dã ngoại cùng trường hằng năm -> 'going on school trips'.",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Some people prefer to ______ at work rather than have lunch at a restaurant or canteen.",
+          "optionsJson": [
+            "A. eat packed lunch",
+            "B. wear a uniform",
+            "C. work hard",
+            "D. join an after-school club"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Ăn cơm trưa tự mang theo thay vì ra nhà hàng/căng-tin -> 'eat packed lunch'.",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "James works very hard at school so he usually ______ in exams.",
+          "optionsJson": [
+            "A. gets bad grades",
+            "B. gets good grades",
+            "C. performs on stage",
+            "D. hands in homework"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Học chăm chỉ nên thường đạt điểm cao trong các kỳ thi -> 'gets good grades'.",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "My son ______ to an after-school English club every Tuesday.",
+          "optionsJson": [
+            "A. goes",
+            "B. arrives",
+            "C. attends",
+            "D. plays"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Có giới từ 'to' phía sau -> dùng 'goes to an after-school club' (attend không đi với to).",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I think that ______ school uniform depersonalizes children.",
+          "optionsJson": [
+            "A. eating",
+            "B. working",
+            "C. wearing",
+            "D. passing"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cụm từ cố định: 'wear (a) school uniform' (mặc đồng phục học sinh).",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "My brother goes to drama school so he often ______ on stage.",
+          "optionsJson": [
+            "A. performs",
+            "B. arrives",
+            "C. goes",
+            "D. plays"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Học trường kịch nên thường xuyên biểu diễn trên sân khấu -> 'performs on stage'.",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The children are really excited because they're ______ tomorrow.",
+          "optionsJson": [
+            "A. eating a packed lunch",
+            "B. working hard",
+            "C. going on a school trip",
+            "D. arriving late for school"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Lũ trẻ rất háo hức vì ngày mai được đi dã ngoại -> 'going on a school trip'.",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Don't worry if you ______ – you'll do better next time.",
+          "optionsJson": [
+            "A. attend classes",
+            "B. go on school trips",
+            "C. pass the exams",
+            "D. get a bad grade"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đừng lo nếu bạn bị điểm kém — lần sau bạn sẽ làm tốt hơn -> 'get a bad grade'.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage1-quiz-05-sports-collocations",
+      "order": 7,
+      "type": "QUIZ",
+      "title": "Luyện tập 5: Sports Collocations (11 câu)",
+      "metadataJson": {
+        "topicNumber": 5,
+        "source": "B1-Grammar & Vocabulary Practice Q41-50 + B1 Practice Q10"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Mark doesn't have any ______. He doesn't care if he wins or loses.",
+          "optionsJson": [
+            "A. ambition",
+            "B. talent",
+            "C. luck",
+            "D. race"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Không quan tâm thắng thua -> không có tham vọng ('have ambition').",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "It's important to ______ your disappointment when you lose a match.",
+          "optionsJson": [
+            "A. fail",
+            "B. hide",
+            "C. lose",
+            "D. show"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cụm từ cố định: 'hide your disappointment' (che giấu sự thất vọng).",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Very few people are lucky enough to ______ all their dreams.",
+          "optionsJson": [
+            "A. succeed",
+            "B. win",
+            "C. achieve",
+            "D. lose"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cụm từ cố định: 'achieve dreams' (đạt được ước mơ).",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The last time we ______ the championship was in 2001.",
+          "optionsJson": [
+            "A. beat",
+            "B. won",
+            "C. scored",
+            "D. lost"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cụm từ cố định: 'win the championship' (giành chức vô địch; quá khứ: won).",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I don't mind being ______ if I feel the other team deserves to win.",
+          "optionsJson": [
+            "A. defeated",
+            "B. scored",
+            "C. failed",
+            "D. won"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Bị đánh bại -> dạng bị động 'being defeated'.",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Some footballers are rude and don't show the other team any ______.",
+          "optionsJson": [
+            "A. respect",
+            "B. attitude",
+            "C. disappointment",
+            "D. achievement"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cụm từ cố định: 'show respect' (thể hiện sự tôn trọng).",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "He had finally achieved ______. He won the gold medal in the Olympics.",
+          "optionsJson": [
+            "A. success",
+            "B. defeat",
+            "C. disappointment",
+            "D. luck"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Giành huy chương vàng Olympic -> đạt được thành công ('achieve success').",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "He ______ in having a career in sports.",
+          "optionsJson": [
+            "A. achieved",
+            "B. won",
+            "C. beat",
+            "D. succeeded"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Cấu trúc cố định: 'succeed in + V-ing' (thành công trong việc gì).",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "This is his latest attempt to beat the world ______.",
+          "optionsJson": [
+            "A. record",
+            "B. opponent",
+            "C. point",
+            "D. goal"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cụm từ cố định: 'beat the world record' (phá kỷ lục thế giới).",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "You have to be highly ______ to do well in sport these days.",
+          "optionsJson": [
+            "A. competitive",
+            "B. compete",
+            "C. competition",
+            "D. competitor"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Sau 'be highly' cần một tính từ -> 'competitive' (có tính cạnh tranh cao).",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "My brother was climbing a mountain when he fell and ______.",
+          "optionsJson": [
+            "A. swam in the sea",
+            "B. took some medicine",
+            "C. broke his leg",
+            "D. wore comfortable shoes"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Khi đang leo núi thì bị ngã và bị gãy chân -> 'broke his leg'.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage1-quiz-06-clothes-shopping",
+      "order": 8,
+      "type": "QUIZ",
+      "title": "Luyện tập 6: Clothes & Shopping (11 câu)",
+      "metadataJson": {
+        "topicNumber": 6,
+        "source": "B1-Grammar & Vocabulary Practice Q51-60 + Reading Sample Q6"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Teenagers usually try to buy the most ______ clothes they can afford with their pocket money.",
+          "optionsJson": [
+            "A. fashionable",
+            "B. smart",
+            "C. casual",
+            "D. traditional"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Thanh thiếu niên thường cố mua quần áo hợp thời trang nhất -> 'fashionable'.",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Good quality shoes are usually made of ______.",
+          "optionsJson": [
+            "A. cotton",
+            "B. silk",
+            "C. wool",
+            "D. leather"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Giày chất lượng tốt thường được làm bằng da -> 'leather'.",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "______ are the best things to wear on your feet when you go running.",
+          "optionsJson": [
+            "A. Sandals",
+            "B. Boots",
+            "C. High-heeled shoes",
+            "D. Trainers"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Giày thể thao ('Trainers') là lựa chọn tốt nhất khi chạy bộ.",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Mark's father chose a ______ tie for his meeting rather than one with spots or stripes or flowers.",
+          "optionsJson": [
+            "A. colourful",
+            "B. plain",
+            "C. silk",
+            "D. wool"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Trái nghĩa với họa tiết chấm bi, sọc, hoa là màu trơn -> 'plain'.",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "It's good to wear ______ to keep your hands warm if you're cycling in winter.",
+          "optionsJson": [
+            "A. gloves",
+            "B. socks",
+            "C. hats",
+            "D. belts"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Giữ ấm bàn tay ('keep your hands warm') -> đeo găng tay ('gloves').",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Many men have to wear a ______ for work so that they look smart.",
+          "optionsJson": [
+            "A. T-shirt",
+            "B. suit",
+            "C. jeans",
+            "D. shorts"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Mặc đi làm để trông lịch sự ('look smart') -> mặc bộ vest ('suit').",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Sarah loves ______, so she bought a bracelet to match the necklace she's got.",
+          "optionsJson": [
+            "A. rings",
+            "B. earrings",
+            "C. jewellery",
+            "D. belts"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Vòng tay (bracelet) và vòng cổ (necklace) đều thuộc đồ trang sức ('jewellery').",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "In a jeweller's shop, you can buy expensive rings made of gold or ______.",
+          "optionsJson": [
+            "A. plastic",
+            "B. cotton",
+            "C. leather",
+            "D. silver"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Nhẫn đắt tiền ở tiệm kim hoàn làm bằng vàng (gold) hoặc bạc ('silver').",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Sarah says we can just wear ______ clothes to her party, like T-shirts and jeans.",
+          "optionsJson": [
+            "A. formal",
+            "B. smart",
+            "C. casual",
+            "D. fashionable"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Áo phông và quần bò thuộc phong cách thoải mái, thường ngày -> 'casual clothes'.",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "It's important to choose the correct ______ when you buy clothes, so that they fit properly.",
+          "optionsJson": [
+            "A. fashion",
+            "B. style",
+            "C. size",
+            "D. price"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Chọn đúng kích cỡ ('correct size') để quần áo vừa vặn ('fit properly').",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Customers are asked to try on clothes in the ______ in a store.",
+          "optionsJson": [
+            "A. changing room",
+            "B. café",
+            "C. market",
+            "D. department store"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Khách hàng thử quần áo trong phòng thử đồ -> 'changing room'.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage1-quiz-07-house-home",
+      "order": 9,
+      "type": "QUIZ",
+      "title": "Luyện tập 7: House & Home (11 câu)",
+      "metadataJson": {
+        "topicNumber": 7,
+        "source": "B1-Grammar & Vocabulary Practice Q61-70 + B1 Practice Q1"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Most teenagers enjoy living somewhere ______ where there are lots of things to do.",
+          "optionsJson": [
+            "A. quiet",
+            "B. lively",
+            "C. crowded",
+            "D. traditional"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Nơi có nhiều hoạt động để làm -> nơi sôi động ('lively').",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The people in this street are very ______ – they enjoy meeting their neighbours.",
+          "optionsJson": [
+            "A. quiet",
+            "B. kind",
+            "C. convenient",
+            "D. sociable"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Thích gặp gỡ, giao lưu với hàng xóm -> hòa đồng ('sociable').",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "It's nice to sit in the park sometimes and listen to the birds singing – it's so ______.",
+          "optionsJson": [
+            "A. peaceful",
+            "B. lively",
+            "C. crowded",
+            "D. smart"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Ngồi công viên nghe chim hót rất yên bình -> 'peaceful'.",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Jack's grandparents are both in their 80s now – they're quite ______ and healthy.",
+          "optionsJson": [
+            "A. young",
+            "B. elderly",
+            "C. quiet",
+            "D. smart"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Ở độ tuổi 80 -> người lớn tuổi ('elderly').",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The bus stop is just near our house, so the bus is quite a ______ way to get into town.",
+          "optionsJson": [
+            "A. difficult",
+            "B. convenient",
+            "C. exciting",
+            "D. cultural"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Trạm xe buýt ngay gần nhà nên rất thuận tiện ('convenient').",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Living in the countryside is very ______.",
+          "optionsJson": [
+            "A. crowded",
+            "B. peaceful",
+            "C. exciting",
+            "D. historical"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Sống ở nông thôn rất yên bình ('peaceful').",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The museum in the town is so ______ that it's impossible to see everything in one day.",
+          "optionsJson": [
+            "A. huge",
+            "B. small",
+            "C. cosy",
+            "D. quiet"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Không thể xem hết trong 1 ngày -> bảo tàng rất khổng lồ ('huge').",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Jenna's holiday home is ______, so it's easy to get to the beach.",
+          "optionsJson": [
+            "A. in the city",
+            "B. in the countryside",
+            "C. in the mountains",
+            "D. on the coast"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Dễ dàng đi ra bãi biển -> ở ven biển ('on the coast').",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Karen lives in ______ on the fourth floor of a very tall block.",
+          "optionsJson": [
+            "A. a house",
+            "B. an apartment",
+            "C. a home",
+            "D. a street"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Sống ở tầng 4 của một tòa nhà cao tầng -> sống trong một căn hộ ('an apartment').",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "A ______ is a very large place where lots of people live and work.",
+          "optionsJson": [
+            "A. city",
+            "B. countryside",
+            "C. village",
+            "D. forest"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Nơi rất rộng lớn có nhiều người sinh sống và làm việc -> thành phố ('city').",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "When you want to report that you've lost something, you should go to the nearest ______.",
+          "optionsJson": [
+            "A. sports centre",
+            "B. traffic lights",
+            "C. police station",
+            "D. post office"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Khi muốn trình báo bị mất đồ, bạn nên đến đồn cảnh sát gần nhất ('police station').",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage1-quiz-08-transport",
+      "order": 10,
+      "type": "QUIZ",
+      "title": "Luyện tập 8: Transport (11 câu)",
+      "metadataJson": {
+        "topicNumber": 8,
+        "source": "B1-Grammar & Vocabulary Practice Q71-80 + B1 Practice Q6"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Drivers have to stop when the ______ turn red.",
+          "optionsJson": [
+            "A. traffic jam",
+            "B. traffic lights",
+            "C. speed limit",
+            "D. motorway"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đèn giao thông chuyển đỏ -> 'traffic lights' (số nhiều hợp với động từ 'turn').",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Passengers have to wait on the ______ for their train to come.",
+          "optionsJson": [
+            "A. airport",
+            "B. harbour",
+            "C. platform",
+            "D. departure gate"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Hành khách đợi tàu hỏa ở sân ga -> 'platform'.",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The ______ is the person who flies the plane when you go on holiday.",
+          "optionsJson": [
+            "A. flight attendant",
+            "B. security guard",
+            "C. pilot",
+            "D. driver"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Người lái máy bay -> phi công ('pilot').",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The bus was so ______ that there wasn't any room for more passengers.",
+          "optionsJson": [
+            "A. crowded",
+            "B. seasick",
+            "C. carsick",
+            "D. rough"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Không còn chỗ cho hành khách khác -> xe buýt quá đông đúc ('crowded').",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Vehicles can drive faster on a ______ than on other roads.",
+          "optionsJson": [
+            "A. roundabout",
+            "B. seatbelt",
+            "C. motorway",
+            "D. harbour"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Phương tiện chạy nhanh hơn trên đường cao tốc -> 'motorway'.",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "When you arrive at an airport for a flight, you have to ______ in first.",
+          "optionsJson": [
+            "A. land",
+            "B. take off",
+            "C. wait",
+            "D. check"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Cụm từ cố định tại sân bay: 'check in' (làm thủ tục lên máy bay).",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Don't forget to collect your ______ when you get off a plane.",
+          "optionsJson": [
+            "A. boarding card",
+            "B. luggage",
+            "C. station",
+            "D. security"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Khi xuống máy bay đừng quên lấy hành lý ('luggage').",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Travelling by boat can be unpleasant if there are big ______.",
+          "optionsJson": [
+            "A. traffic jams",
+            "B. waves",
+            "C. speed limits",
+            "D. traffic lights"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đi tàu thủy khó chịu khi có sóng lớn -> 'big waves'.",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "You can hire a boat if you walk down to the ______.",
+          "optionsJson": [
+            "A. roundabout",
+            "B. airport",
+            "C. station",
+            "D. harbour"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Thuê thuyền ở bến cảng -> 'harbour'.",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "When everyone leaves work in the evening, there's often a ______ in town.",
+          "optionsJson": [
+            "A. traffic jam",
+            "B. traffic lights",
+            "C. platforms",
+            "D. motorways"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Giờ tan tầm thường xảy ra tắc đường -> 'a traffic jam'.",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Jack and Nikki walk ______ the beach for three kilometres every morning.",
+          "optionsJson": [
+            "A. along",
+            "B. opposite",
+            "C. outside",
+            "D. between"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đi bộ dọc theo bãi biển -> 'walk along the beach'.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage1-quiz-09-phrasal-verbs",
+      "order": 11,
+      "type": "QUIZ",
+      "title": "Luyện tập 9: Phrasal Verbs with 'in' and 'go' (11 câu)",
+      "metadataJson": {
+        "topicNumber": 9,
+        "source": "B1-Grammar & Vocabulary Practice Q81-90 + Reading Sample Q9"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "You must ______ your own ability to make the right decision.",
+          "optionsJson": [
+            "A. hand in",
+            "B. get in",
+            "C. stay in",
+            "D. believe in"
+          ],
+          "correctAnswer": "D",
+          "explanation": "'believe in' = tin tưởng vào (khả năng của chính mình).",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "We'll get in trouble if we don't ______ our homework on time.",
+          "optionsJson": [
+            "A. hand in",
+            "B. get in",
+            "C. stay in",
+            "D. believe in"
+          ],
+          "correctAnswer": "A",
+          "explanation": "'hand in' = nộp (bài tập về nhà đúng hạn).",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "At the party we ______ all the games.",
+          "optionsJson": [
+            "A. handed in",
+            "B. got in",
+            "C. joined in",
+            "D. believed in"
+          ],
+          "correctAnswer": "C",
+          "explanation": "'join in' = tham gia vào (các trò chơi ở bữa tiệc).",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "On Fridays all the family usually ______.",
+          "optionsJson": [
+            "A. hand in",
+            "B. get in",
+            "C. stay in",
+            "D. believe in"
+          ],
+          "correctAnswer": "C",
+          "explanation": "'stay in' = ở nhà (không đi ra ngoài).",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I forgot my key so when I got home I couldn't ______.",
+          "optionsJson": [
+            "A. hand in",
+            "B. get in",
+            "C. stay in",
+            "D. believe in"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Quên chìa khóa nên không thể vào nhà -> 'get in'.",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I think it's nice to go ______ to the same place on holiday each year.",
+          "optionsJson": [
+            "A. on",
+            "B. up",
+            "C. back",
+            "D. for"
+          ],
+          "correctAnswer": "C",
+          "explanation": "'go back' = quay trở lại (cùng một địa điểm du lịch mỗi năm).",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Her teacher was surprised when she decided not to go ______ with her singing lessons.",
+          "optionsJson": [
+            "A. on",
+            "B. up",
+            "C. back",
+            "D. for"
+          ],
+          "correctAnswer": "A",
+          "explanation": "'go on with' = tiếp tục (các buổi học hát).",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "My sister always goes ______ chocolate cake. My favourite is lemon.",
+          "optionsJson": [
+            "A. on",
+            "B. up",
+            "C. back",
+            "D. for"
+          ],
+          "correctAnswer": "D",
+          "explanation": "'go for' = chọn lựa (bánh sô-cô-la).",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The price of everything is going ______ every day.",
+          "optionsJson": [
+            "A. on",
+            "B. up",
+            "C. back",
+            "D. for"
+          ],
+          "correctAnswer": "B",
+          "explanation": "'go up' = tăng lên (giá cả mọi thứ tăng mỗi ngày).",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "This morning I got up and then went ______ to bed because I felt sick.",
+          "optionsJson": [
+            "A. on",
+            "B. up",
+            "C. back",
+            "D. for"
+          ],
+          "correctAnswer": "C",
+          "explanation": "'go back to bed' = quay lại giường ngủ vì thấy mệt.",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The number of people watching TV is going ______ because people are spending more time online.",
+          "optionsJson": [
+            "A. on",
+            "B. down",
+            "C. up",
+            "D. for"
+          ],
+          "correctAnswer": "B",
+          "explanation": "'go down' = giảm xuống (số người xem TV giảm vì dành nhiều thời gian online hơn).",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage1-quiz-10-do-make-go-have-word-form",
+      "order": 12,
+      "type": "QUIZ",
+      "title": "Luyện tập 10: Do/Make/Go/Have & Word Formation (20 câu)",
+      "metadataJson": {
+        "topicNumber": 10,
+        "source": "B1-Grammar & Vocabulary Practice Q91-100 & Q111-120"
+      },
+      "questions": [
+        {
+          "order": 1,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I need to ______ some lunch before I go into town. I'm hungry!",
+          "optionsJson": [
+            "A. have",
+            "B. do",
+            "C. make",
+            "D. go"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cụm từ cố định: 'have lunch' (ăn trưa).",
+          "points": 1
+        },
+        {
+          "order": 2,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "It was late when the film finished, so we all ______ home.",
+          "optionsJson": [
+            "A. had",
+            "B. did",
+            "C. made",
+            "D. went"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Cụm từ cố định: 'go home' (về nhà; quá khứ: went home).",
+          "points": 1
+        },
+        {
+          "order": 3,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Simon ______ very well in the test yesterday, so his teacher was very pleased.",
+          "optionsJson": [
+            "A. had",
+            "B. did",
+            "C. made",
+            "D. went"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cụm từ cố định: 'do well in the test' (làm bài kiểm tra tốt; quá khứ: did).",
+          "points": 1
+        },
+        {
+          "order": 4,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Sophie's mobile was broken so she couldn't ______ her phone call.",
+          "optionsJson": [
+            "A. have",
+            "B. do",
+            "C. make",
+            "D. go"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cụm từ cố định: 'make a phone call' (gọi điện thoại).",
+          "points": 1
+        },
+        {
+          "order": 5,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I still can't ______ up my mind which T-shirt to buy – blue or green?",
+          "optionsJson": [
+            "A. have",
+            "B. do",
+            "C. make",
+            "D. go"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Thành ngữ cố định: 'make up one's mind' (quyết định).",
+          "points": 1
+        },
+        {
+          "order": 6,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I'm tired – I think I'll ______ straight to bed when I get home.",
+          "optionsJson": [
+            "A. have",
+            "B. do",
+            "C. make",
+            "D. go"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Cụm từ cố định: 'go straight to bed' (đi thẳng lên giường ngủ).",
+          "points": 1
+        },
+        {
+          "order": 7,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The end of the film was a real ______.",
+          "optionsJson": [
+            "A. surprise",
+            "B. surprising",
+            "C. surprised",
+            "D. surprises"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cấu trúc 'a + adj + N (số ít)' -> cần danh từ số ít 'surprise'.",
+          "points": 1
+        },
+        {
+          "order": 8,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "My mum doesn't find science-fiction films ______ at all.",
+          "optionsJson": [
+            "A. interesting",
+            "B. interested",
+            "C. interest",
+            "D. interests"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cấu trúc 'find + sth + adj'; mô tả tính chất của bộ phim -> dùng tính từ đuôi -ing ('interesting').",
+          "points": 1
+        },
+        {
+          "order": 9,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I was ______ by the news on the radio.",
+          "optionsJson": [
+            "A. surprise",
+            "B. surprising",
+            "C. surprised",
+            "D. surprises"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Mô tả cảm xúc của con người (I) -> dùng tính từ đuôi -ed ('surprised').",
+          "points": 1
+        },
+        {
+          "order": 10,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "I don't find classical music ______.",
+          "optionsJson": [
+            "A. relax",
+            "B. relaxing",
+            "C. relaxed",
+            "D. relaxation"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cấu trúc 'find + sth + adj'; mô tả tính chất của âm nhạc -> dùng 'relaxing'.",
+          "points": 1
+        },
+        {
+          "order": 11,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Cinema is the best form of ______.",
+          "optionsJson": [
+            "A. entertainer",
+            "B. entertaining",
+            "C. entertainment",
+            "D. entertain"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Sau giới từ 'of' cần danh từ -> 'form of entertainment' (hình thức giải trí).",
+          "points": 1
+        },
+        {
+          "order": 12,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Putting on a concert takes a lot of ______.",
+          "optionsJson": [
+            "A. organized",
+            "B. organization",
+            "C. organizing",
+            "D. organize"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Sau 'a lot of' cần danh từ -> 'organization' (khâu tổ chức).",
+          "points": 1
+        },
+        {
+          "order": 13,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "It was a huge ______ when I didn't get a part in the play.",
+          "optionsJson": [
+            "A. disappoint",
+            "B. disappointed",
+            "C. disappointing",
+            "D. disappointment"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Cấu trúc 'a + adj (huge) + N' -> cần danh từ 'disappointment' (sự thất vọng).",
+          "points": 1
+        },
+        {
+          "order": 14,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "It's important to ______ yourself to do things you find scary.",
+          "optionsJson": [
+            "A. challenge",
+            "B. challenging",
+            "C. challenger",
+            "D. challenges"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cấu trúc 'It's important to + V(nguyên thể)' -> dùng động từ 'challenge'.",
+          "points": 1
+        },
+        {
+          "order": 15,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "Performing in a band can be a big ______.",
+          "optionsJson": [
+            "A. worried",
+            "B. worries",
+            "C. worry",
+            "D. worrying"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cấu trúc 'a + adj (big) + N (số ít)' -> cần danh từ số ít 'worry' (nỗi lo).",
+          "points": 1
+        },
+        {
+          "order": 16,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "The ride wasn't as ______ as I expected.",
+          "optionsJson": [
+            "A. excite",
+            "B. exciting",
+            "C. excited",
+            "D. excitement"
+          ],
+          "correctAnswer": "B",
+          "explanation": "So sánh bằng 'as + adj + as'; mô tả sự vật (the ride) -> dùng tính từ đuôi -ing ('exciting').",
+          "points": 1
+        },
+        {
+          "order": 17,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "My mum finds horror films ______ but my dad hates them.",
+          "optionsJson": [
+            "A. enjoy",
+            "B. enjoyable",
+            "C. enjoyment",
+            "D. enjoying"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cấu trúc 'find + sth + adj' -> cần tính từ 'enjoyable' (thú vị).",
+          "points": 1
+        },
+        {
+          "order": 18,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "A lot of young people don't feel ______ watching films with their parents.",
+          "optionsJson": [
+            "A. relax",
+            "B. relaxing",
+            "C. relaxed",
+            "D. relaxation"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Sau 'feel' mô tả cảm giác của con người -> dùng tính từ đuôi -ed ('relaxed').",
+          "points": 1
+        },
+        {
+          "order": 19,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "My teacher says I need to be more ______.",
+          "optionsJson": [
+            "A. organized",
+            "B. organization",
+            "C. organizing",
+            "D. organize"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cấu trúc 'be more + adj' -> dùng tính từ 'organized' (ngăn nắp, có tổ chức).",
+          "points": 1
+        },
+        {
+          "order": 20,
+          "partType": "GRAMMAR_VOCAB_MCQ",
+          "prompt": "You shouldn't ______ so much. Everything will be fine.",
+          "optionsJson": [
+            "A. worried",
+            "B. worries",
+            "C. worry",
+            "D. worrying"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Sau động từ khuyết thiếu 'shouldn't' dùng động từ nguyên thể -> 'worry'.",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}
