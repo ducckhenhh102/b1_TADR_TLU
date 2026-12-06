@@ -472,20 +472,29 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
               >
                 <div style={{ display: 'grid', gap: '10px', fontSize: '0.9rem' }}>
                   <div>
-                    <strong>Công thức:</strong>{' '}
-                    <code
-                      style={{
-                        fontFamily: tokens.typography.monoFamily,
-                        backgroundColor: tokens.colors.surfaceMuted,
-                        padding: '3px 7px',
-                        borderRadius: '6px',
-                        fontSize: '0.84rem',
-                        display: 'inline-block',
-                        marginTop: '2px',
-                      }}
-                    >
-                      {gp.formula}
-                    </code>
+                    <strong>Công thức:</strong>
+                    <div style={{ display: 'grid', gap: '5px', marginTop: '6px' }}>
+                      {String(gp.formula || '')
+                        .split(/\s*\|\s*/)
+                        .filter(Boolean)
+                        .map((line, i) => (
+                          <code
+                            key={i}
+                            style={{
+                              fontFamily: tokens.typography.monoFamily,
+                              backgroundColor: tokens.colors.surfaceMuted,
+                              border: `1px solid ${tokens.colors.border}`,
+                              padding: '5px 10px',
+                              borderRadius: '8px',
+                              fontSize: '0.84rem',
+                              display: 'block',
+                              lineHeight: 1.45,
+                            }}
+                          >
+                            {line}
+                          </code>
+                        ))}
+                    </div>
                   </div>
                   <div>
                     <strong>Cách dùng:</strong> {gp.usage}
