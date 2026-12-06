@@ -884,7 +884,7 @@ a:hover {
   margin-top: 40px;
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1280px) {
   .ep-brand-sub {
     display: none;
   }

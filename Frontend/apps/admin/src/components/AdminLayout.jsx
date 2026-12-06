@@ -66,9 +66,9 @@ function AdminNavIcon({ name }) {
 }
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Tổng quan & Trực tuyến', shortLabel: 'Tổng quan', icon: 'activity', end: true },
-  { to: '/users', label: 'Quản lý người dùng', shortLabel: 'Người dùng', icon: 'users', end: false },
-  { to: '/settings', label: 'Cài đặt hệ thống', shortLabel: 'Cài đặt', icon: 'settings', end: false },
+  { to: '/', label: 'Tổng quan', shortLabel: 'Tổng quan', icon: 'activity', end: true },
+  { to: '/users', label: 'Người dùng', shortLabel: 'Người dùng', icon: 'users', end: false },
+  { to: '/settings', label: 'Cài đặt', shortLabel: 'Cài đặt', icon: 'settings', end: false },
 ];
 
 function getInitials(fullName, email) {
@@ -142,10 +142,9 @@ export default function AdminLayout({ children }) {
           </nav>
 
           <div className="ep-nav-actions" ref={actionsRef}>
-            <a href="/" className="ep-mode-btn ep-mode-btn--study" title="Vào học và làm bài thi thử B1">
+            <a href="/" className="ep-mode-btn ep-mode-btn--study" title="Chuyển sang trang học tập và thi thử B1">
               <AdminNavIcon name="study" />
-              <span className="ep-nav-label-desktop">Về trang học tập</span>
-              <span className="ep-nav-label-mobile">Học tập</span>
+              <span>Học tập</span>
             </a>
 
             <button
