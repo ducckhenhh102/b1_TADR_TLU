@@ -286,6 +286,7 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
   const [selectedVocabSetIdx, setSelectedVocabSetIdx] = useState(0);
   const [cardIndex, setCardIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
+  const [vocabSearch, setVocabSearch] = useState('');
 
   // Self-practice completion state
   const [completing, setCompleting] = useState(false);
@@ -488,12 +489,70 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
 
   // VOCAB Flashcards view
   if (lesson.type === 'VOCAB') {
-    const vocabSets = Array.isArray(lesson.metadataJson?.vocabSets)
+    const rawVocabSets = Array.isArray(lesson.metadataJson?.vocabSets)
       ? lesson.metadataJson.vocabSets
       : [];
+
+    function unitSortKey(unit) {
+      const str = String(unit || '').trim().toUpperCase();
+      if (/^U\d+-U\d+$/.test(str)) return 99;
+      const m = str.match(/^U(\d+)/);
+      return m ? Number(m[1]) : 50;
+    }
+
+    const vocabSets = [...rawVocabSets].sort((a, b) => {
+      const diff = unitSortKey(a.unit) - unitSortKey(b.unit);
+      return diff !== 0 ? diff : (a.id ?? 0) - (b.id ?? 0);
+    });
+
     const currentSet = vocabSets[selectedVocabSetIdx] || { name: lesson.title, items: [] };
     const items = Array.isArray(currentSet.items) ? currentSet.items : [];
     const currentCard = items[cardIndex] || null;
+
+    function splitWordPos(word) {
+      const str = String(word || '').trim();
+      const match = str.match(/^(.*?)\s*\((adj|n|v|adv|v\/n|n\/v)\)\s*$/i);
+      if (match) {
+        return { term: match[1].trim(), pos: match[2].toLowerCase() };
+      }
+      return { term: str, pos: '' };
+    }
+
+    function speakWord(text) {
+      if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const clean = String(text || '')
+          .replace(/\([^)]*\)/g, '')
+          .replace(/=.*$/, '')
+          .trim();
+        if (!clean) return;
+        const utter = new SpeechSynthesisUtterance(clean);
+        utter.lang = 'en-GB';
+        utter.rate = 0.95;
+        window.speechSynthesis.speak(utter);
+      } catch {
+        // Ignore speech synthesis errors on unsupported browsers
+      }
+    }
+
+    const q = vocabSearch.trim().toLowerCase();
+    const filteredItems = items
+      .map((item, idx) => ({ item, idx }))
+      .filter(({ item }) => {
+        if (!q) return true;
+        return (
+          String(item.word || '').toLowerCase().includes(q) ||
+          String(item.meaning || '').toLowerCase().includes(q)
+        );
+      });
+
+    const totalAllWords = vocabSets.reduce(
+      (sum, vs) => sum + (Array.isArray(vs.items) ? vs.items.length : 0),
+      0,
+    );
+    const currentCardParsed = currentCard ? splitWordPos(currentCard.word) : null;
+    const progressPct = items.length > 0 ? Math.round(((cardIndex + 1) / items.length) * 100) : 0;
 
     return (
       <div style={{ display: 'grid', gap: '20px' }}>
@@ -505,7 +564,7 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
 
         <Card
           title={lesson.title}
-          subtitle="Nhấp vào thẻ từ vựng để lật xem nghĩa tiếng Việt"
+          subtitle={`Sắp xếp theo thứ tự Unit (U1 → U8) • ${vocabSets.length} chủ đề • ${totalAllWords} từ & cụm từ trọng tâm`}
           actions={
             <Button onClick={handleMarkCompleted} loading={completing}>
               Đánh dấu đã hoàn thành
@@ -522,27 +581,83 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
               {error}
             </Alert>
           )}
+
           {vocabSets.length > 0 && (
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '18px' }}>
-              {vocabSets.map((vs, idx) => (
-                <Button
-                  key={vs.id ?? idx}
-                  size="sm"
-                  variant={idx === selectedVocabSetIdx ? 'primary' : 'secondary'}
-                  onClick={() => {
-                    setSelectedVocabSetIdx(idx);
-                    setCardIndex(0);
-                    setFlipped(false);
-                  }}
-                >
-                  {vs.unit ? `${vs.unit}: ` : ''}{vs.name}
-                </Button>
-              ))}
+            <div style={{ marginBottom: '22px' }}>
+              <div
+                style={{
+                  fontSize: '0.78rem',
+                  fontWeight: 700,
+                  textTransform: 'uppercase',
+                  letterSpacing: '0.05em',
+                  color: tokens.colors.muted,
+                  marginBottom: '10px',
+                }}
+              >
+                Chọn chủ đề ôn tập ({vocabSets.length} bộ)
+              </div>
+              <div className="ep-vocab-decks">
+                {vocabSets.map((vs, idx) => {
+                  const isActive = idx === selectedVocabSetIdx;
+                  const count = Array.isArray(vs.items) ? vs.items.length : 0;
+                  return (
+                    <button
+                      key={vs.id ?? idx}
+                      type="button"
+                      className={`ep-vocab-deck${isActive ? ' ep-vocab-deck--active' : ''}`}
+                      onClick={() => {
+                        setSelectedVocabSetIdx(idx);
+                        setCardIndex(0);
+                        setFlipped(false);
+                        setVocabSearch('');
+                      }}
+                    >
+                      <div className="ep-vocab-deck-top">
+                        <span className="ep-vocab-deck-unit">{vs.unit || `Bộ ${idx + 1}`}</span>
+                        <span className="ep-vocab-deck-count">{count} từ</span>
+                      </div>
+                      <div className="ep-vocab-deck-name">{vs.name}</div>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
           )}
 
-          {currentCard && (
-            <div style={{ maxWidth: '520px', margin: '0 auto 20px' }}>
+          {currentCard && currentCardParsed && (
+            <div className="ep-vocab-stage">
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  flexWrap: 'wrap',
+                  gap: '8px',
+                  marginBottom: '10px',
+                }}
+              >
+                <div style={{ fontWeight: 700, fontSize: '0.95rem', color: tokens.colors.text }}>
+                  {currentSet.unit ? `${currentSet.unit} · ` : ''}{currentSet.name}
+                </div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                  <Badge tone="info">
+                    Thẻ {cardIndex + 1} / {items.length}
+                  </Badge>
+                  <button
+                    type="button"
+                    className="ep-speak-btn"
+                    onClick={() => speakWord(currentCard.word)}
+                    title="Nghe phát âm tiếng Anh"
+                  >
+                    🔊 Phát âm
+                  </button>
+                </div>
+              </div>
+
+              <div className="ep-vocab-progress">
+                <div className="ep-vocab-progress-bar" style={{ width: `${progressPct}%` }} />
+              </div>
+
               <button
                 type="button"
                 className="tlu-flashcard"
@@ -550,17 +665,22 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
                 onClick={() => setFlipped((f) => !f)}
               >
                 <Badge tone={flipped ? 'success' : 'info'}>
-                  {flipped ? 'Nghĩa tiếng Việt' : 'Thuật ngữ tiếng Anh'} ({cardIndex + 1}/{items.length})
+                  {flipped ? 'Nghĩa tiếng Việt' : 'Thuật ngữ tiếng Anh'}
                 </Badge>
-                <div style={{ fontSize: '1.45rem', fontWeight: 700, color: tokens.colors.text }}>
-                  {flipped ? currentCard.meaning : currentCard.word}
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px', flexWrap: 'wrap' }}>
+                  <span style={{ fontSize: '1.5rem', fontWeight: 800, color: tokens.colors.text }}>
+                    {flipped ? currentCard.meaning : currentCardParsed.term}
+                  </span>
+                  {!flipped && currentCardParsed.pos && (
+                    <span className="ep-pos-badge">{currentCardParsed.pos}</span>
+                  )}
                 </div>
                 <div style={{ fontSize: '0.8rem', color: tokens.colors.muted }}>
-                  Nhấp để lật thẻ
+                  Nhấp vào thẻ để lật xem {flipped ? 'từ tiếng Anh' : 'nghĩa tiếng Việt'}
                 </div>
               </button>
 
-              <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: '12px' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '10px', marginTop: '12px' }}>
                 <Button
                   variant="secondary"
                   size="sm"
@@ -571,6 +691,13 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
                   }}
                 >
                   ← Thẻ trước
+                </Button>
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  onClick={() => setFlipped((f) => !f)}
+                >
+                  {flipped ? 'Xem từ tiếng Anh' : 'Lật xem nghĩa'}
                 </Button>
                 <Button
                   variant="secondary"
@@ -588,25 +715,77 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
           )}
 
           {items.length > 0 && (
-            <div style={{ display: 'grid', gap: '8px' }}>
-              <h3 style={{ margin: '8px 0 4px', fontSize: '1rem' }}>Danh sách từ vựng ({items.length} từ)</h3>
-              <div className="tlu-grid-2">
-                {items.map((item, idx) => (
-                  <div
-                    key={idx}
-                    style={{
-                      padding: '10px 12px',
-                      border: `1px solid ${tokens.colors.border}`,
-                      borderRadius: tokens.radii.sm,
-                      display: 'flex',
-                      justifyContent: 'space-between',
-                      gap: '12px',
-                    }}
-                  >
-                    <strong>{item.word}</strong>
-                    <span style={{ color: tokens.colors.muted }}>{item.meaning}</span>
-                  </div>
-                ))}
+            <div style={{ display: 'grid', gap: '12px' }}>
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  flexWrap: 'wrap',
+                  gap: '10px',
+                }}
+              >
+                <h3 style={{ margin: 0, fontSize: '1rem' }}>
+                  Danh sách từ vựng ({filteredItems.length}/{items.length} từ)
+                </h3>
+                <input
+                  type="search"
+                  className="tlu-input"
+                  style={{ maxWidth: '280px', padding: '7px 12px', fontSize: '0.85rem' }}
+                  placeholder="Tìm từ tiếng Anh hoặc nghĩa..."
+                  value={vocabSearch}
+                  onChange={(e) => setVocabSearch(e.target.value)}
+                  aria-label="Tìm từ vựng trong bộ hiện tại"
+                />
+              </div>
+
+              <div className="ep-vocab-list">
+                {filteredItems.map(({ item, idx }) => {
+                  const parsed = splitWordPos(item.word);
+                  const isCurrent = idx === cardIndex;
+                  return (
+                    <div
+                      key={idx}
+                      role="button"
+                      tabIndex={0}
+                      className={`ep-vocab-item${isCurrent ? ' ep-vocab-item--active' : ''}`}
+                      onClick={() => {
+                        setCardIndex(idx);
+                        setFlipped(false);
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          setCardIndex(idx);
+                          setFlipped(false);
+                        }
+                      }}
+                    >
+                      <div className="ep-vocab-item-top">
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
+                          <span className="ep-vocab-num">{String(idx + 1).padStart(2, '0')}</span>
+                          <strong style={{ color: tokens.colors.text, fontSize: '0.96rem' }}>
+                            {parsed.term}
+                          </strong>
+                          {parsed.pos && <span className="ep-pos-badge">{parsed.pos}</span>}
+                        </div>
+                        <button
+                          type="button"
+                          className="ep-speak-icon"
+                          title={`Nghe phát âm "${parsed.term}"`}
+                          aria-label={`Nghe phát âm ${parsed.term}`}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            speakWord(item.word);
+                          }}
+                        >
+                          🔊
+                        </button>
+                      </div>
+                      <div className="ep-vocab-meaning">{item.meaning}</div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
           )}

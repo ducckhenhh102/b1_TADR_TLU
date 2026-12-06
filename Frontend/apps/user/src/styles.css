@@ -595,6 +595,207 @@ a:hover {
   box-shadow: var(--ep-shadow);
 }
 
+/* Vocabulary Studio Layout */
+.ep-vocab-decks {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ep-vocab-deck {
+  text-align: left;
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--tlu-border);
+  background: #FFFFFF;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-family: var(--tlu-font);
+  transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.ep-vocab-deck:hover {
+  border-color: #C7D2FE;
+  background: #FAFBFF;
+  transform: translateY(-1px);
+}
+
+.ep-vocab-deck--active {
+  border-color: var(--tlu-primary);
+  background: var(--tlu-primary-soft);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.14);
+}
+
+.ep-vocab-deck-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.ep-vocab-deck-unit {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--tlu-primary);
+  background: #EEF2FF;
+  padding: 2px 7px;
+  border-radius: 9999px;
+}
+
+.ep-vocab-deck--active .ep-vocab-deck-unit {
+  background: var(--tlu-primary);
+  color: #FFFFFF;
+}
+
+.ep-vocab-deck-count {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--tlu-muted);
+}
+
+.ep-vocab-deck-name {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--tlu-text);
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ep-vocab-stage {
+  max-width: 580px;
+  margin: 0 auto 26px;
+  padding: 18px;
+  border-radius: 18px;
+  background: #F8FAFC;
+  border: 1px solid var(--tlu-border);
+}
+
+.ep-vocab-progress {
+  height: 5px;
+  background: #E2E8F0;
+  border-radius: 9999px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.ep-vocab-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--tlu-primary), var(--tlu-sky));
+  border-radius: 9999px;
+  transition: width 220ms ease;
+}
+
+.ep-pos-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #E0F2FE;
+  color: #0369A1;
+}
+
+.ep-speak-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 9999px;
+  border: 1px solid var(--tlu-border);
+  background: #FFFFFF;
+  color: var(--tlu-text);
+  font-family: var(--tlu-font);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.ep-speak-btn:hover {
+  border-color: var(--tlu-primary);
+  background: var(--tlu-primary-soft);
+  color: var(--tlu-primary);
+}
+
+.ep-vocab-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ep-vocab-item {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--tlu-border);
+  background: #FFFFFF;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 140ms ease, background-color 140ms ease, box-shadow 140ms ease;
+}
+
+.ep-vocab-item:hover {
+  border-color: #C7D2FE;
+  background: #FAFBFF;
+}
+
+.ep-vocab-item--active {
+  border-color: var(--tlu-primary);
+  background: var(--tlu-primary-soft);
+  box-shadow: 0 2px 10px rgba(79, 70, 229, 0.12);
+}
+
+.ep-vocab-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ep-vocab-num {
+  font-family: var(--tlu-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--tlu-muted);
+  background: var(--tlu-surface-muted);
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.ep-vocab-item--active .ep-vocab-num {
+  background: var(--tlu-primary);
+  color: #FFFFFF;
+}
+
+.ep-speak-icon {
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 8px;
+  padding: 3px 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.ep-speak-icon:hover {
+  background: #FFFFFF;
+  border-color: var(--tlu-border);
+}
+
+.ep-vocab-meaning {
+  font-size: 0.875rem;
+  color: var(--tlu-muted);
+  line-height: 1.45;
+  padding-left: 34px;
+}
+
 /* Sign & Notice Reading Part 2 Cards */
 .ep-sign-card {
   border-radius: 14px;
@@ -767,6 +968,9 @@ a:hover {
 }
 
 @media (max-width: 900px) {
+  .ep-vocab-decks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .tlu-grid-4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -780,6 +984,12 @@ a:hover {
   }
   .ep-exam-sidebar {
     position: static;
+  }
+}
+
+@media (max-width: 680px) {
+  .ep-vocab-list {
+    grid-template-columns: 1fr;
   }
 }
 
