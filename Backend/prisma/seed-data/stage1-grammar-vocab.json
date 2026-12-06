@@ -20,7 +20,7 @@
             "unit": "U1",
             "name": "Present Simple Tense",
             "nameVi": "Thì Hiện tại đơn",
-            "formula": "(+) S + V(s/es)  |  (-) S + do/does + not + V  |  (?) Do/Does + S + V?",
+            "formula": "(+) S + V(s/es)  |  (-) S + do/does + not + V(nguyên mẫu)  |  (?) Do/Does + S + V(nguyên mẫu)?  |  To be: S + am/is/are (+ not) + N/Adj",
             "usage": "Diễn tả thói quen lặp lại, sự thật hiển nhiên, hoặc lịch trình cố định (tàu, xe, thời khóa biểu).",
             "signals": [
               "always (luôn luôn)",
@@ -41,7 +41,7 @@
             "unit": "U1",
             "name": "Present Continuous Tense",
             "nameVi": "Thì Hiện tại tiếp diễn",
-            "formula": "(+) S + am/is/are + V-ing  |  (-) S + am/is/are + not + V-ing",
+            "formula": "(+) S + am/is/are + V-ing  |  (-) S + am/is/are + not + V-ing  |  (?) Am/Is/Are + S + V-ing?",
             "usage": "Diễn tả hành động đang diễn ra ngay lúc nói, hoặc kế hoạch/lịch hẹn đã sắp xếp chắc chắn trong tương lai gần (Arrangement).",
             "signals": [
               "now (bây giờ)",
@@ -61,7 +61,7 @@
             "unit": "U4",
             "name": "Present Perfect Tense",
             "nameVi": "Thì Hiện tại hoàn thành",
-            "formula": "(+) S + have/has + V3/ed  |  (-) S + have/has + not + V3/ed",
+            "formula": "(+) S + have/has + V3/ed  |  (-) S + have/has + not + V3/ed  |  (?) Have/Has + S + V3/ed?",
             "usage": "Diễn tả hành động bắt đầu trong quá khứ và còn kéo dài đến hiện tại, hoặc trải nghiệm không nêu rõ mốc thời gian cụ thể.",
             "signals": [
               "since + mốc thời gian (từ khi)",
@@ -83,7 +83,7 @@
             "unit": "U2",
             "name": "Past Simple Tense",
             "nameVi": "Thì Quá khứ đơn",
-            "formula": "(+) S + V2/ed  |  (-) S + did + not + V  |  (?) Did + S + V?",
+            "formula": "(+) S + V2/ed  |  (-) S + did + not + V(nguyên mẫu)  |  (?) Did + S + V(nguyên mẫu)?  |  To be: S + was/were (+ not) + N/Adj",
             "usage": "Diễn tả hành động đã xảy ra và chấm dứt hoàn toàn trong quá khứ, hoặc hành động ngắn chen ngang một hành động đang diễn ra.",
             "signals": [
               "yesterday (hôm qua)",
@@ -102,7 +102,7 @@
             "unit": "U2",
             "name": "Past Continuous Tense",
             "nameVi": "Thì Quá khứ tiếp diễn",
-            "formula": "(+) S + was/were + V-ing  |  (-) S + was/were + not + V-ing",
+            "formula": "(+) S + was/were + V-ing  |  (-) S + was/were + not + V-ing  |  (?) Was/Were + S + V-ing?",
             "usage": "Diễn tả hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ, hoặc hành động nền bị một hành động quá khứ đơn xen ngang.",
             "signals": [
               "while (trong khi + QKTD)",
@@ -120,7 +120,7 @@
             "unit": "U7",
             "name": "Past Perfect Tense",
             "nameVi": "Thì Quá khứ hoàn thành",
-            "formula": "(+) S + had + V3/ed  |  (-) S + had + not (hadn't) + V3/ed",
+            "formula": "(+) S + had + V3/ed  |  (-) S + had + not (hadn't) + V3/ed  |  (?) Had + S + V3/ed?",
             "usage": "Diễn tả hành động đã xảy ra và hoàn tất TRƯỚC một hành động hoặc thời điểm khác trong quá khứ.",
             "signals": [
               "before (trước khi)",
@@ -139,7 +139,7 @@
             "unit": "U5",
             "name": "Future Forms (Will, Be going to & Present Continuous)",
             "nameVi": "Các dạng Tương lai (Tương lai đơn / Dự định / Lịch hẹn)",
-            "formula": "will + V  |  am/is/are going to + V  |  am/is/are + V-ing",
+            "formula": "Tương lai đơn: S + will / won't + V(nguyên mẫu)  |  Tương lai gần: S + am/is/are + (not) + going to + V(nguyên mẫu)  |  Hiện tại tiếp diễn (lịch hẹn): S + am/is/are + V-ing",
             "usage": "Will: quyết định tức thì lúc nói, lời hứa, dự đoán chủ quan. Be going to: dự định sẵn hoặc dự đoán có bằng chứng rõ ràng. Hiện tại tiếp diễn: lịch hẹn đã sắp xếp cụ thể.",
             "signals": [
               "promise (hứa → will)",
@@ -158,7 +158,7 @@
             "unit": "U5",
             "name": "Modal Verbs (must / have to / should / could / may)",
             "nameVi": "Động từ khuyết thiếu",
-            "formula": "S + modal verb + V(nguyên mẫu không 'to')",
+            "formula": "Khuyết thiếu: S + must / should / could / may (+ not) + V(nguyên mẫu)  |  Bán khuyết thiếu: S + have/has to + V  |  Phủ định 'have to': S + don't/doesn't/didn't + have to + V",
             "usage": "must / have to (bắt buộc), don't have to (không cần thiết), mustn't (cấm tuyệt đối), should / shouldn't (nên / không nên — lời khuyên).",
             "signals": [
               "It's necessary → must / have to (bắt buộc)",
@@ -177,7 +177,7 @@
             "unit": "U7",
             "name": "Direct - Indirect Speech (Reported Speech)",
             "nameVi": "Câu trực tiếp & Câu tường thuật (Gián tiếp)",
-            "formula": "S + said (that) / told + O + (that) + S + V(lùi 1 thì)",
+            "formula": "Câu trần thuật: S + said (that) / told + O + (that) + S + V(lùi 1 thì)",
             "usage": "Thuật lại lời người khác nói: đổi ngôi đại từ, lùi 1 thì (HTĐ→QKĐ, HTTD→QKTD, HTHT/QKĐ→QKHT, will→would, can→could) và đổi trạng từ thời gian/nơi chốn.",
             "signals": [
               "said (nói — không có tân ngữ)",
@@ -197,7 +197,7 @@
             "unit": "U8",
             "name": "First & Second Conditional",
             "nameVi": "Câu điều kiện loại 1 & loại 2",
-            "formula": "Loại 1: If + S + V(HTĐ), S + will/can + V  |  Loại 2: If + S + V2/ed (were), S + would/could + V",
+            "formula": "Loại 1: If + S + V(HTĐ), S + will/can/may + V(nguyên mẫu)  |  Unless (= If ... not): Unless + S + V(HTĐ khẳng định), S + will/won't + V  |  Loại 2: If + S + V2/ed (were), S + would/could + V(nguyên mẫu)",
             "usage": "Loại 1: điều kiện có thể xảy ra ở hiện tại/tương lai (Unless = If ... not). Loại 2: giả định trái với sự thật ở hiện tại.",
             "signals": [
               "If ... not ↔ Unless (Trừ khi)",
@@ -214,7 +214,7 @@
             "unit": "U6",
             "name": "used to + V",
             "nameVi": "Cấu trúc 'used to' (Thói quen trong quá khứ)",
-            "formula": "(+) S + used to + V  |  (-) S + didn't use to + V  |  (?) Did + S + use to + V?",
+            "formula": "(+) S + used to + V(nguyên mẫu)  |  (-) S + didn't use to + V(nguyên mẫu)  |  (?) Did + S + use to + V(nguyên mẫu)?",
             "usage": "Diễn tả thói quen hoặc trạng thái từng tồn tại thường xuyên trong quá khứ nhưng hiện tại KHÔNG CÒN nữa.",
             "signals": [
               "when I was young (khi tôi còn nhỏ)",
@@ -251,7 +251,7 @@
             "unit": "U1",
             "name": "Linking Words",
             "nameVi": "Liên từ nối câu (Nguyên nhân, Kết quả, Tương phản)",
-            "formula": "Although / Even though + S + V  |  Despite / In spite of + Cụm danh từ / V-ing / the fact that S + V",
+            "formula": "Although / Even though / Though + S + V  |  Despite / In spite of + Cụm danh từ / V-ing / the fact that S + V  |  Because + S + V  |  Because of + Cụm danh từ / V-ing",
             "usage": "Kết nối ý chỉ nguyên nhân (because / because of), kết quả (so), tương phản (but / however / although / despite / in spite of) và bổ sung (and).",
             "signals": [
               "Although / Even though (Mặc dù + mệnh đề S+V)",
@@ -290,7 +290,7 @@
             "unit": "U3",
             "name": "Comparison",
             "nameVi": "Câu so sánh (So sánh hơn, So sánh nhất, So sánh bằng)",
-            "formula": "Hơn: adj-er / more adj + than  |  Nhất: the + adj-est / most adj  |  Bằng: (not) as + adj + as",
+            "formula": "So sánh hơn: S1 + be/V + adj/adv-er (ngắn) / more + adj/adv (dài) + than + S2  |  So sánh nhất: S + be/V + the + adj/adv-est (ngắn) / the most + adj/adv (dài)  |  So sánh bằng: S1 + be/V + (not) as + adj/adv + as + S2",
             "usage": "So sánh giữa 2 hoặc nhiều đối tượng và chuyển đổi linh hoạt các cấu trúc tương đương trong phần Viết lại câu.",
             "signals": [
               "than (hơn → so sánh hơn)",
@@ -309,7 +309,7 @@
             "unit": "U3",
             "name": "Relative Pronouns (who / which / where)",
             "nameVi": "Đại từ quan hệ (Nối câu với who / which / where)",
-            "formula": "Danh từ (người) + who + V  |  Danh từ (vật) + which + (S) + V  |  Danh từ (nơi chốn) + where + S + V",
+            "formula": "Danh từ (người) + who + (S) + V  |  Danh từ (vật) + which + (S) + V  |  Danh từ (nơi chốn) + where + S + V",
             "usage": "Dùng để nối 2 câu đơn thành 1 câu ghép có mệnh đề quan hệ xác định rõ người, vật hoặc địa điểm.",
             "signals": [
               "who (chỉ người)",
@@ -338,19 +338,58 @@
             "unit": "U1",
             "name": "School Collocations",
             "items": [
-              { "word": "attend classes", "meaning": "tham dự lớp học" },
-              { "word": "perform on stage", "meaning": "biểu diễn trên sân khấu" },
-              { "word": "arrive late for school", "meaning": "đến trường muộn" },
-              { "word": "go on a school trip", "meaning": "đi dã ngoại cùng trường" },
-              { "word": "pass the exams", "meaning": "vượt qua kỳ thi" },
-              { "word": "hand in homework", "meaning": "nộp bài tập về nhà" },
-              { "word": "eat a packed lunch", "meaning": "ăn cơm trưa mang theo" },
-              { "word": "wear a uniform", "meaning": "mặc đồng phục" },
-              { "word": "work hard", "meaning": "học tập, làm việc chăm chỉ" },
-              { "word": "join an after-school club", "meaning": "tham gia câu lạc bộ ngoại khóa" },
-              { "word": "go to an after-school club", "meaning": "đi sinh hoạt câu lạc bộ ngoại khóa" },
-              { "word": "get good grades", "meaning": "đạt điểm tốt" },
-              { "word": "get bad grades", "meaning": "bị điểm kém" }
+              {
+                "word": "attend classes",
+                "meaning": "tham dự lớp học"
+              },
+              {
+                "word": "perform on stage",
+                "meaning": "biểu diễn trên sân khấu"
+              },
+              {
+                "word": "arrive late for school",
+                "meaning": "đến trường muộn"
+              },
+              {
+                "word": "go on a school trip",
+                "meaning": "đi dã ngoại cùng trường"
+              },
+              {
+                "word": "pass the exams",
+                "meaning": "vượt qua kỳ thi"
+              },
+              {
+                "word": "hand in homework",
+                "meaning": "nộp bài tập về nhà"
+              },
+              {
+                "word": "eat a packed lunch",
+                "meaning": "ăn cơm trưa mang theo"
+              },
+              {
+                "word": "wear a uniform",
+                "meaning": "mặc đồng phục"
+              },
+              {
+                "word": "work hard",
+                "meaning": "học tập, làm việc chăm chỉ"
+              },
+              {
+                "word": "join an after-school club",
+                "meaning": "tham gia câu lạc bộ ngoại khóa"
+              },
+              {
+                "word": "go to an after-school club",
+                "meaning": "đi sinh hoạt câu lạc bộ ngoại khóa"
+              },
+              {
+                "word": "get good grades",
+                "meaning": "đạt điểm tốt"
+              },
+              {
+                "word": "get bad grades",
+                "meaning": "bị điểm kém"
+              }
             ]
           },
           {
@@ -358,21 +397,66 @@
             "unit": "U2",
             "name": "Sports Collocations",
             "items": [
-              { "word": "have ambition", "meaning": "có tham vọng" },
-              { "word": "hide your disappointment", "meaning": "che giấu sự thất vọng" },
-              { "word": "show respect", "meaning": "thể hiện sự tôn trọng" },
-              { "word": "achieve dreams", "meaning": "đạt được ước mơ" },
-              { "word": "achieve success", "meaning": "đạt được thành công" },
-              { "word": "succeed in (+ V-ing)", "meaning": "thành công trong việc gì" },
-              { "word": "win the championship", "meaning": "giành chức vô địch" },
-              { "word": "defeat an opponent", "meaning": "đánh bại đối thủ" },
-              { "word": "beat a world record", "meaning": "phá kỷ lục thế giới" },
-              { "word": "score a goal", "meaning": "ghi bàn thắng" },
-              { "word": "score a point", "meaning": "ghi điểm" },
-              { "word": "competitive (adj)", "meaning": "có tính cạnh tranh" },
-              { "word": "compete (v)", "meaning": "thi đấu, cạnh tranh" },
-              { "word": "competition (n)", "meaning": "cuộc thi, sự cạnh tranh" },
-              { "word": "competitor (n)", "meaning": "đối thủ, người dự thi" }
+              {
+                "word": "have ambition",
+                "meaning": "có tham vọng"
+              },
+              {
+                "word": "hide your disappointment",
+                "meaning": "che giấu sự thất vọng"
+              },
+              {
+                "word": "show respect",
+                "meaning": "thể hiện sự tôn trọng"
+              },
+              {
+                "word": "achieve dreams",
+                "meaning": "đạt được ước mơ"
+              },
+              {
+                "word": "achieve success",
+                "meaning": "đạt được thành công"
+              },
+              {
+                "word": "succeed in (+ V-ing)",
+                "meaning": "thành công trong việc gì"
+              },
+              {
+                "word": "win the championship",
+                "meaning": "giành chức vô địch"
+              },
+              {
+                "word": "defeat an opponent",
+                "meaning": "đánh bại đối thủ"
+              },
+              {
+                "word": "beat a world record",
+                "meaning": "phá kỷ lục thế giới"
+              },
+              {
+                "word": "score a goal",
+                "meaning": "ghi bàn thắng"
+              },
+              {
+                "word": "score a point",
+                "meaning": "ghi điểm"
+              },
+              {
+                "word": "competitive (adj)",
+                "meaning": "có tính cạnh tranh"
+              },
+              {
+                "word": "compete (v)",
+                "meaning": "thi đấu, cạnh tranh"
+              },
+              {
+                "word": "competition (n)",
+                "meaning": "cuộc thi, sự cạnh tranh"
+              },
+              {
+                "word": "competitor (n)",
+                "meaning": "đối thủ, người dự thi"
+              }
             ]
           },
           {
@@ -380,37 +464,130 @@
             "unit": "U3",
             "name": "Clothes & Shopping",
             "items": [
-              { "word": "fashionable", "meaning": "hợp thời trang" },
-              { "word": "smart", "meaning": "lịch sự, bảnh bao" },
-              { "word": "casual", "meaning": "thường ngày, thoải mái" },
-              { "word": "formal", "meaning": "trang trọng" },
-              { "word": "cotton", "meaning": "vải bông" },
-              { "word": "silk", "meaning": "lụa" },
-              { "word": "wool", "meaning": "len" },
-              { "word": "leather", "meaning": "da" },
-              { "word": "plastic", "meaning": "nhựa" },
-              { "word": "silver", "meaning": "bạc" },
-              { "word": "suit", "meaning": "bộ vest, com-lê" },
-              { "word": "jeans", "meaning": "quần bò" },
-              { "word": "shorts", "meaning": "quần đùi" },
-              { "word": "T-shirt", "meaning": "áo phông" },
-              { "word": "sandals", "meaning": "dép xăng-đan" },
-              { "word": "boots", "meaning": "ủng, bốt" },
-              { "word": "trainers", "meaning": "giày thể thao" },
-              { "word": "high-heeled shoes", "meaning": "giày cao gót" },
-              { "word": "plain", "meaning": "trơn một màu" },
-              { "word": "colourful", "meaning": "nhiều màu sắc" },
-              { "word": "spots", "meaning": "họa tiết chấm bi" },
-              { "word": "stripes", "meaning": "họa tiết kẻ sọc" },
-              { "word": "gloves", "meaning": "găng tay" },
-              { "word": "socks", "meaning": "tất, vớ" },
-              { "word": "jewellery", "meaning": "trang sức" },
-              { "word": "bracelet", "meaning": "vòng tay" },
-              { "word": "necklace", "meaning": "vòng cổ" },
-              { "word": "earrings", "meaning": "khuyên tai" },
-              { "word": "changing room", "meaning": "phòng thử đồ" },
-              { "word": "correct size", "meaning": "đúng kích cỡ" },
-              { "word": "fit properly", "meaning": "mặc vừa vặn" }
+              {
+                "word": "fashionable",
+                "meaning": "hợp thời trang"
+              },
+              {
+                "word": "smart",
+                "meaning": "lịch sự, bảnh bao"
+              },
+              {
+                "word": "casual",
+                "meaning": "thường ngày, thoải mái"
+              },
+              {
+                "word": "formal",
+                "meaning": "trang trọng"
+              },
+              {
+                "word": "cotton",
+                "meaning": "vải bông"
+              },
+              {
+                "word": "silk",
+                "meaning": "lụa"
+              },
+              {
+                "word": "wool",
+                "meaning": "len"
+              },
+              {
+                "word": "leather",
+                "meaning": "da"
+              },
+              {
+                "word": "plastic",
+                "meaning": "nhựa"
+              },
+              {
+                "word": "silver",
+                "meaning": "bạc"
+              },
+              {
+                "word": "suit",
+                "meaning": "bộ vest, com-lê"
+              },
+              {
+                "word": "jeans",
+                "meaning": "quần bò"
+              },
+              {
+                "word": "shorts",
+                "meaning": "quần đùi"
+              },
+              {
+                "word": "T-shirt",
+                "meaning": "áo phông"
+              },
+              {
+                "word": "sandals",
+                "meaning": "dép xăng-đan"
+              },
+              {
+                "word": "boots",
+                "meaning": "ủng, bốt"
+              },
+              {
+                "word": "trainers",
+                "meaning": "giày thể thao"
+              },
+              {
+                "word": "high-heeled shoes",
+                "meaning": "giày cao gót"
+              },
+              {
+                "word": "plain",
+                "meaning": "trơn một màu"
+              },
+              {
+                "word": "colourful",
+                "meaning": "nhiều màu sắc"
+              },
+              {
+                "word": "spots",
+                "meaning": "họa tiết chấm bi"
+              },
+              {
+                "word": "stripes",
+                "meaning": "họa tiết kẻ sọc"
+              },
+              {
+                "word": "gloves",
+                "meaning": "găng tay"
+              },
+              {
+                "word": "socks",
+                "meaning": "tất, vớ"
+              },
+              {
+                "word": "jewellery",
+                "meaning": "trang sức"
+              },
+              {
+                "word": "bracelet",
+                "meaning": "vòng tay"
+              },
+              {
+                "word": "necklace",
+                "meaning": "vòng cổ"
+              },
+              {
+                "word": "earrings",
+                "meaning": "khuyên tai"
+              },
+              {
+                "word": "changing room",
+                "meaning": "phòng thử đồ"
+              },
+              {
+                "word": "correct size",
+                "meaning": "đúng kích cỡ"
+              },
+              {
+                "word": "fit properly",
+                "meaning": "mặc vừa vặn"
+              }
             ]
           },
           {
@@ -418,17 +595,50 @@
             "unit": "U5",
             "name": "Food & Health",
             "items": [
-              { "word": "healthy food", "meaning": "thực phẩm lành mạnh" },
-              { "word": "junk food", "meaning": "đồ ăn vặt (không tốt cho sức khỏe)" },
-              { "word": "balanced diet", "meaning": "chế độ ăn cân bằng" },
-              { "word": "keep healthy", "meaning": "giữ gìn sức khỏe" },
-              { "word": "stay fit", "meaning": "giữ dáng, khỏe khoắn" },
-              { "word": "do exercise", "meaning": "tập thể dục" },
-              { "word": "unhealthy habits", "meaning": "thói quen không lành mạnh" },
-              { "word": "get enough sleep", "meaning": "ngủ đủ giấc" },
-              { "word": "eat out", "meaning": "đi ăn ngoài" },
-              { "word": "local cuisine", "meaning": "ẩm thực địa phương" },
-              { "word": "fresh ingredients", "meaning": "nguyên liệu tươi sống" }
+              {
+                "word": "healthy food",
+                "meaning": "thực phẩm lành mạnh"
+              },
+              {
+                "word": "junk food",
+                "meaning": "đồ ăn vặt (không tốt cho sức khỏe)"
+              },
+              {
+                "word": "balanced diet",
+                "meaning": "chế độ ăn cân bằng"
+              },
+              {
+                "word": "keep healthy",
+                "meaning": "giữ gìn sức khỏe"
+              },
+              {
+                "word": "stay fit",
+                "meaning": "giữ dáng, khỏe khoắn"
+              },
+              {
+                "word": "do exercise",
+                "meaning": "tập thể dục"
+              },
+              {
+                "word": "unhealthy habits",
+                "meaning": "thói quen không lành mạnh"
+              },
+              {
+                "word": "get enough sleep",
+                "meaning": "ngủ đủ giấc"
+              },
+              {
+                "word": "eat out",
+                "meaning": "đi ăn ngoài"
+              },
+              {
+                "word": "local cuisine",
+                "meaning": "ẩm thực địa phương"
+              },
+              {
+                "word": "fresh ingredients",
+                "meaning": "nguyên liệu tươi sống"
+              }
             ]
           },
           {
@@ -436,24 +646,78 @@
             "unit": "U6",
             "name": "House & Home",
             "items": [
-              { "word": "lively", "meaning": "sôi động" },
-              { "word": "crowded", "meaning": "đông đúc" },
-              { "word": "quiet", "meaning": "yên tĩnh" },
-              { "word": "peaceful", "meaning": "thanh bình" },
-              { "word": "cosy", "meaning": "ấm cúng" },
-              { "word": "huge", "meaning": "khổng lồ, rộng lớn" },
-              { "word": "sociable", "meaning": "hòa đồng" },
-              { "word": "kind", "meaning": "tốt bụng" },
-              { "word": "elderly", "meaning": "lớn tuổi, cao tuổi" },
-              { "word": "convenient", "meaning": "thuận tiện" },
-              { "word": "in the city", "meaning": "ở thành phố" },
-              { "word": "in the countryside", "meaning": "ở nông thôn" },
-              { "word": "in the mountains", "meaning": "ở trên núi" },
-              { "word": "on the coast", "meaning": "ở ven biển" },
-              { "word": "an apartment", "meaning": "một căn hộ" },
-              { "word": "a tall block", "meaning": "một tòa nhà cao tầng" },
-              { "word": "village", "meaning": "ngôi làng" },
-              { "word": "forest", "meaning": "khu rừng" }
+              {
+                "word": "lively",
+                "meaning": "sôi động"
+              },
+              {
+                "word": "crowded",
+                "meaning": "đông đúc"
+              },
+              {
+                "word": "quiet",
+                "meaning": "yên tĩnh"
+              },
+              {
+                "word": "peaceful",
+                "meaning": "thanh bình"
+              },
+              {
+                "word": "cosy",
+                "meaning": "ấm cúng"
+              },
+              {
+                "word": "huge",
+                "meaning": "khổng lồ, rộng lớn"
+              },
+              {
+                "word": "sociable",
+                "meaning": "hòa đồng"
+              },
+              {
+                "word": "kind",
+                "meaning": "tốt bụng"
+              },
+              {
+                "word": "elderly",
+                "meaning": "lớn tuổi, cao tuổi"
+              },
+              {
+                "word": "convenient",
+                "meaning": "thuận tiện"
+              },
+              {
+                "word": "in the city",
+                "meaning": "ở thành phố"
+              },
+              {
+                "word": "in the countryside",
+                "meaning": "ở nông thôn"
+              },
+              {
+                "word": "in the mountains",
+                "meaning": "ở trên núi"
+              },
+              {
+                "word": "on the coast",
+                "meaning": "ở ven biển"
+              },
+              {
+                "word": "an apartment",
+                "meaning": "một căn hộ"
+              },
+              {
+                "word": "a tall block",
+                "meaning": "một tòa nhà cao tầng"
+              },
+              {
+                "word": "village",
+                "meaning": "ngôi làng"
+              },
+              {
+                "word": "forest",
+                "meaning": "khu rừng"
+              }
             ]
           },
           {
@@ -461,18 +725,54 @@
             "unit": "U7",
             "name": "The Natural World & Environment",
             "items": [
-              { "word": "eco-tourism", "meaning": "du lịch sinh thái" },
-              { "word": "protect the environment", "meaning": "bảo vệ môi trường" },
-              { "word": "respect nature", "meaning": "tôn trọng thiên nhiên" },
-              { "word": "pollution", "meaning": "sự ô nhiễm" },
-              { "word": "water shortages", "meaning": "tình trạng thiếu nước" },
-              { "word": "plant trees", "meaning": "trồng cây" },
-              { "word": "clean beaches", "meaning": "dọn sạch bãi biển" },
-              { "word": "wildlife", "meaning": "động vật hoang dã" },
-              { "word": "rainforest", "meaning": "rừng nhiệt đới" },
-              { "word": "desert", "meaning": "sa mạc" },
-              { "word": "climate", "meaning": "khí hậu" },
-              { "word": "landscape", "meaning": "phong cảnh" }
+              {
+                "word": "eco-tourism",
+                "meaning": "du lịch sinh thái"
+              },
+              {
+                "word": "protect the environment",
+                "meaning": "bảo vệ môi trường"
+              },
+              {
+                "word": "respect nature",
+                "meaning": "tôn trọng thiên nhiên"
+              },
+              {
+                "word": "pollution",
+                "meaning": "sự ô nhiễm"
+              },
+              {
+                "word": "water shortages",
+                "meaning": "tình trạng thiếu nước"
+              },
+              {
+                "word": "plant trees",
+                "meaning": "trồng cây"
+              },
+              {
+                "word": "clean beaches",
+                "meaning": "dọn sạch bãi biển"
+              },
+              {
+                "word": "wildlife",
+                "meaning": "động vật hoang dã"
+              },
+              {
+                "word": "rainforest",
+                "meaning": "rừng nhiệt đới"
+              },
+              {
+                "word": "desert",
+                "meaning": "sa mạc"
+              },
+              {
+                "word": "climate",
+                "meaning": "khí hậu"
+              },
+              {
+                "word": "landscape",
+                "meaning": "phong cảnh"
+              }
             ]
           },
           {
@@ -480,29 +780,98 @@
             "unit": "U8",
             "name": "Transport",
             "items": [
-              { "word": "traffic lights", "meaning": "đèn giao thông" },
-              { "word": "traffic jam", "meaning": "tắc đường" },
-              { "word": "speed limit", "meaning": "giới hạn tốc độ" },
-              { "word": "roundabout", "meaning": "vòng xuyến, bùng binh" },
-              { "word": "motorway", "meaning": "đường cao tốc" },
-              { "word": "seatbelt", "meaning": "dây an toàn" },
-              { "word": "platform", "meaning": "sân ga" },
-              { "word": "station", "meaning": "nhà ga" },
-              { "word": "harbour", "meaning": "bến cảng" },
-              { "word": "airport", "meaning": "sân bay" },
-              { "word": "departure gate", "meaning": "cổng khởi hành" },
-              { "word": "check in", "meaning": "làm thủ tục lên máy bay / nhận phòng" },
-              { "word": "take off", "meaning": "cất cánh" },
-              { "word": "land", "meaning": "hạ cánh" },
-              { "word": "boarding card", "meaning": "thẻ lên máy bay" },
-              { "word": "luggage", "meaning": "hành lý" },
-              { "word": "security", "meaning": "khu vực an ninh" },
-              { "word": "pilot", "meaning": "phi công" },
-              { "word": "flight attendant", "meaning": "tiếp viên hàng không" },
-              { "word": "security guard", "meaning": "nhân viên bảo vệ" },
-              { "word": "waves", "meaning": "sóng biển" },
-              { "word": "seasick", "meaning": "say sóng" },
-              { "word": "crowded", "meaning": "đông đúc" }
+              {
+                "word": "traffic lights",
+                "meaning": "đèn giao thông"
+              },
+              {
+                "word": "traffic jam",
+                "meaning": "tắc đường"
+              },
+              {
+                "word": "speed limit",
+                "meaning": "giới hạn tốc độ"
+              },
+              {
+                "word": "roundabout",
+                "meaning": "vòng xuyến, bùng binh"
+              },
+              {
+                "word": "motorway",
+                "meaning": "đường cao tốc"
+              },
+              {
+                "word": "seatbelt",
+                "meaning": "dây an toàn"
+              },
+              {
+                "word": "platform",
+                "meaning": "sân ga"
+              },
+              {
+                "word": "station",
+                "meaning": "nhà ga"
+              },
+              {
+                "word": "harbour",
+                "meaning": "bến cảng"
+              },
+              {
+                "word": "airport",
+                "meaning": "sân bay"
+              },
+              {
+                "word": "departure gate",
+                "meaning": "cổng khởi hành"
+              },
+              {
+                "word": "check in",
+                "meaning": "làm thủ tục lên máy bay / nhận phòng"
+              },
+              {
+                "word": "take off",
+                "meaning": "cất cánh"
+              },
+              {
+                "word": "land",
+                "meaning": "hạ cánh"
+              },
+              {
+                "word": "boarding card",
+                "meaning": "thẻ lên máy bay"
+              },
+              {
+                "word": "luggage",
+                "meaning": "hành lý"
+              },
+              {
+                "word": "security",
+                "meaning": "khu vực an ninh"
+              },
+              {
+                "word": "pilot",
+                "meaning": "phi công"
+              },
+              {
+                "word": "flight attendant",
+                "meaning": "tiếp viên hàng không"
+              },
+              {
+                "word": "security guard",
+                "meaning": "nhân viên bảo vệ"
+              },
+              {
+                "word": "waves",
+                "meaning": "sóng biển"
+              },
+              {
+                "word": "seasick",
+                "meaning": "say sóng"
+              },
+              {
+                "word": "crowded",
+                "meaning": "đông đúc"
+              }
             ]
           },
           {
@@ -510,27 +879,90 @@
             "unit": "U4",
             "name": "Adjectives of Personal Feelings & Word Formation",
             "items": [
-              { "word": "interesting (adj)", "meaning": "thú vị (mô tả sự vật, sự việc)" },
-              { "word": "interested (adj)", "meaning": "cảm thấy hứng thú (cảm xúc con người)" },
-              { "word": "surprising (adj)", "meaning": "đáng ngạc nhiên (mô tả sự vật, sự việc)" },
-              { "word": "surprised (adj)", "meaning": "cảm thấy ngạc nhiên (cảm xúc con người)" },
-              { "word": "relaxing (adj)", "meaning": "mang lại cảm giác thư giãn (sự vật, hoạt động)" },
-              { "word": "relaxed (adj)", "meaning": "cảm thấy thư giãn, thoải mái (con người)" },
-              { "word": "exciting (adj)", "meaning": "hào hứng, sôi động (sự vật, sự kiện)" },
-              { "word": "excited (adj)", "meaning": "cảm thấy hào hứng, phấn khích (con người)" },
-              { "word": "disappointing (adj)", "meaning": "đáng thất vọng (kết quả, sự việc)" },
-              { "word": "disappointed (adj)", "meaning": "cảm thấy thất vọng (con người)" },
-              { "word": "entertainment (n)", "meaning": "sự giải trí" },
-              { "word": "entertain (v)", "meaning": "giải trí, làm vui" },
-              { "word": "entertaining (adj)", "meaning": "thú vị, mang tính giải trí" },
-              { "word": "entertainer (n)", "meaning": "nghệ sĩ giải trí" },
-              { "word": "organization (n)", "meaning": "sự tổ chức, tổ chức" },
-              { "word": "organize (v)", "meaning": "tổ chức, sắp xếp" },
-              { "word": "organized (adj)", "meaning": "có tổ chức, ngăn nắp" },
-              { "word": "disappointment (n)", "meaning": "sự thất vọng" },
-              { "word": "challenge (v/n)", "meaning": "thử thách" },
-              { "word": "worry (v/n)", "meaning": "lo lắng" },
-              { "word": "enjoyable (adj)", "meaning": "thú vị, đáng tận hưởng" }
+              {
+                "word": "interesting (adj)",
+                "meaning": "thú vị (mô tả sự vật, sự việc)"
+              },
+              {
+                "word": "interested (adj)",
+                "meaning": "cảm thấy hứng thú (cảm xúc con người)"
+              },
+              {
+                "word": "surprising (adj)",
+                "meaning": "đáng ngạc nhiên (mô tả sự vật, sự việc)"
+              },
+              {
+                "word": "surprised (adj)",
+                "meaning": "cảm thấy ngạc nhiên (cảm xúc con người)"
+              },
+              {
+                "word": "relaxing (adj)",
+                "meaning": "mang lại cảm giác thư giãn (sự vật, hoạt động)"
+              },
+              {
+                "word": "relaxed (adj)",
+                "meaning": "cảm thấy thư giãn, thoải mái (con người)"
+              },
+              {
+                "word": "exciting (adj)",
+                "meaning": "hào hứng, sôi động (sự vật, sự kiện)"
+              },
+              {
+                "word": "excited (adj)",
+                "meaning": "cảm thấy hào hứng, phấn khích (con người)"
+              },
+              {
+                "word": "disappointing (adj)",
+                "meaning": "đáng thất vọng (kết quả, sự việc)"
+              },
+              {
+                "word": "disappointed (adj)",
+                "meaning": "cảm thấy thất vọng (con người)"
+              },
+              {
+                "word": "entertainment (n)",
+                "meaning": "sự giải trí"
+              },
+              {
+                "word": "entertain (v)",
+                "meaning": "giải trí, làm vui"
+              },
+              {
+                "word": "entertaining (adj)",
+                "meaning": "thú vị, mang tính giải trí"
+              },
+              {
+                "word": "entertainer (n)",
+                "meaning": "nghệ sĩ giải trí"
+              },
+              {
+                "word": "organization (n)",
+                "meaning": "sự tổ chức, tổ chức"
+              },
+              {
+                "word": "organize (v)",
+                "meaning": "tổ chức, sắp xếp"
+              },
+              {
+                "word": "organized (adj)",
+                "meaning": "có tổ chức, ngăn nắp"
+              },
+              {
+                "word": "disappointment (n)",
+                "meaning": "sự thất vọng"
+              },
+              {
+                "word": "challenge (v/n)",
+                "meaning": "thử thách"
+              },
+              {
+                "word": "worry (v/n)",
+                "meaning": "lo lắng"
+              },
+              {
+                "word": "enjoyable (adj)",
+                "meaning": "thú vị, đáng tận hưởng"
+              }
             ]
           },
           {
@@ -538,15 +970,42 @@
             "unit": "U6",
             "name": "Collocations with Do / Make / Go / Have",
             "items": [
-              { "word": "have lunch", "meaning": "ăn trưa" },
-              { "word": "have a holiday", "meaning": "đi nghỉ mát" },
-              { "word": "go home", "meaning": "về nhà" },
-              { "word": "go straight to bed", "meaning": "đi thẳng lên giường ngủ" },
-              { "word": "do well (in a test)", "meaning": "làm tốt (trong bài kiểm tra)" },
-              { "word": "do good", "meaning": "làm việc có ích, tốt cho" },
-              { "word": "do homework", "meaning": "làm bài tập về nhà" },
-              { "word": "make a phone call", "meaning": "gọi điện thoại" },
-              { "word": "make up one's mind", "meaning": "quyết định" }
+              {
+                "word": "have lunch",
+                "meaning": "ăn trưa"
+              },
+              {
+                "word": "have a holiday",
+                "meaning": "đi nghỉ mát"
+              },
+              {
+                "word": "go home",
+                "meaning": "về nhà"
+              },
+              {
+                "word": "go straight to bed",
+                "meaning": "đi thẳng lên giường ngủ"
+              },
+              {
+                "word": "do well (in a test)",
+                "meaning": "làm tốt (trong bài kiểm tra)"
+              },
+              {
+                "word": "do good",
+                "meaning": "làm việc có ích, tốt cho"
+              },
+              {
+                "word": "do homework",
+                "meaning": "làm bài tập về nhà"
+              },
+              {
+                "word": "make a phone call",
+                "meaning": "gọi điện thoại"
+              },
+              {
+                "word": "make up one's mind",
+                "meaning": "quyết định"
+              }
             ]
           },
           {
@@ -554,16 +1013,46 @@
             "unit": "U5-U8",
             "name": "Phrasal Verbs (with 'in' and 'go')",
             "items": [
-              { "word": "hand in", "meaning": "nộp bài" },
-              { "word": "get in", "meaning": "đi vào (nhà, xe)" },
-              { "word": "stay in", "meaning": "ở nhà, không ra ngoài" },
-              { "word": "believe in", "meaning": "tin tưởng vào" },
-              { "word": "join in (= take part in)", "meaning": "tham gia vào" },
-              { "word": "go up (= increase)", "meaning": "tăng lên" },
-              { "word": "go down (= decrease)", "meaning": "giảm xuống" },
-              { "word": "go for (= choose)", "meaning": "chọn lựa" },
-              { "word": "go on (= continue)", "meaning": "tiếp tục" },
-              { "word": "go back (= return)", "meaning": "quay trở lại" }
+              {
+                "word": "hand in",
+                "meaning": "nộp bài"
+              },
+              {
+                "word": "get in",
+                "meaning": "đi vào (nhà, xe)"
+              },
+              {
+                "word": "stay in",
+                "meaning": "ở nhà, không ra ngoài"
+              },
+              {
+                "word": "believe in",
+                "meaning": "tin tưởng vào"
+              },
+              {
+                "word": "join in (= take part in)",
+                "meaning": "tham gia vào"
+              },
+              {
+                "word": "go up (= increase)",
+                "meaning": "tăng lên"
+              },
+              {
+                "word": "go down (= decrease)",
+                "meaning": "giảm xuống"
+              },
+              {
+                "word": "go for (= choose)",
+                "meaning": "chọn lựa"
+              },
+              {
+                "word": "go on (= continue)",
+                "meaning": "tiếp tục"
+              },
+              {
+                "word": "go back (= return)",
+                "meaning": "quay trở lại"
+              }
             ]
           }
         ]
