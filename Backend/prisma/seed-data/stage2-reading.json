@@ -310,7 +310,7 @@
         {
           "order": 1,
           "partType": "READING_PART_2",
-          "prompt": "[7.1.1] SIGN:\nRoad repairs starting here on 1st September for four weeks – expect delays.",
+          "prompt": "[7.1.1] SIGN:\nRoad repairs starting here on\n1st September for four weeks\n– expect delays",
           "optionsJson": [
             "A. This part of the road will open again on 1st September.",
             "B. Your journey may take longer on this road in September.",
@@ -323,7 +323,7 @@
         {
           "order": 2,
           "partType": "READING_PART_2",
-          "prompt": "[7.1.2] NOTICE:\nWelcome to Hotel Maroc\nDear Guest,\nOur holiday advisor is available in the lounge every day 8–10 am for booking guided tours, museum/garden tickets, camel rides.\nEnjoy your stay!",
+          "prompt": "[7.1.2] NOTICE:\nWelcome to Hotel Maroc\n\nDear Guest,\nOur holiday advisor is available in the lounge every day 8–10 am for booking guided tours, museum/garden tickets, camel rides.\n\nEnjoy your stay!",
           "optionsJson": [
             "A. People staying at Hotel Maroc can arrange activities through the hotel.",
             "B. Hotel Maroc's holiday advisor accompanies guests on tours.",
@@ -336,7 +336,7 @@
         {
           "order": 3,
           "partType": "READING_PART_2",
-          "prompt": "[7.1.3] ONLINE BOOKING FORM:\nName... Address... No. of tickets...\nTickets booked within seven days of a performance are kept for collection.",
+          "prompt": "[7.1.3] ONLINE BOOKING FORM:\nName...........................\nAddress........................\nNo. of tickets.................\n\nTickets booked within seven days of a performance are kept for collection.",
           "optionsJson": [
             "A. Tickets will be sent to you within seven days of booking.",
             "B. When booking, advise staff if your tickets are to be kept for collection.",
@@ -349,7 +349,7 @@
         {
           "order": 4,
           "partType": "READING_PART_2",
-          "prompt": "[7.1.4] NEW MESSAGE (From Paul):\nThe team is the same as last week – I've already checked everyone can play. Anyone needing a lift to Fyfield can phone me.",
+          "prompt": "[7.1.4] NEW MESSAGE:\nTo: All players\nFrom: Paul\n\nThe team is the same as last week – I've already checked everyone can play. Anyone needing a lift to Fyfield can phone me.",
           "optionsJson": [
             "A. Players who have a problem getting to the Fyfield match should contact Paul.",
             "B. Anyone who wants to play in the Fyfield game needs to speak to Paul.",
@@ -375,7 +375,7 @@
         {
           "order": 6,
           "partType": "READING_PART_2",
-          "prompt": "[7.2.1] NOTE:\nMum,\nThe tennis team's meeting tonight, so I'm taking my tennis clothes for the photo – can't wait to see myself in it.\nDaniel",
+          "prompt": "[7.2.1] NOTE:\nMum,\nThe tennis team's meeting tonight, so I'm taking my tennis clothes for the photo – can't wait to see myself in it.\n\nDaniel",
           "optionsJson": [
             "A. Daniel is having his photo taken with the tennis team tonight.",
             "B. Daniel needs his tennis clothes to play in a match tonight.",
@@ -388,7 +388,7 @@
         {
           "order": 7,
           "partType": "READING_PART_2",
-          "prompt": "[7.2.2] SIGN:\nCasali Restaurant\nWe are open downstairs while improvements are made to this area.",
+          "prompt": "[7.2.2] SIGN:\nCasali Restaurant\n\nWe are open downstairs while improvements are made to this area.",
           "optionsJson": [
             "A. Please come downstairs and try our recently improved restaurant.",
             "B. The restaurant will reopen when the improvements are finished.",
@@ -401,7 +401,7 @@
         {
           "order": 8,
           "partType": "READING_PART_2",
-          "prompt": "[7.2.3] NOTE:\nAnn-Marie,\nEmma called. She's got a free ticket for this evening's concert as her boyfriend's busy. I've already got one, but if you want to go, call her before 7 pm.\nJoe",
+          "prompt": "[7.2.3] NOTE:\nAnn-Marie,\nEmma called. She's got a free ticket for this evening's concert as her boyfriend's busy. I've already got one, but if you want to go, call her before 7 pm.\n\nJoe",
           "optionsJson": [
             "A. Joe and Emma should decide whether they want the spare ticket.",
             "B. If Ann-Marie is free, she could go to the same concert as Joe tonight.",
@@ -414,7 +414,7 @@
         {
           "order": 9,
           "partType": "READING_PART_2",
-          "prompt": "[7.2.4] ADVERTISEMENT:\nROOM TO RENT – UNEXPECTEDLY AVAILABLE\nso only £250 per month including fuel bills.\nTel: Erik on 663159",
+          "prompt": "[7.2.4] ADVERTISEMENT:\nROOM TO RENT – UNEXPECTEDLY AVAILABLE\nso only £250 per month including fuel bills.\n\nTel: Erik on 663159",
           "optionsJson": [
             "A. People renting this room should expect to pay extra for gas and electricity.",
             "B. The rent for this room is reduced to £250 plus bills.",
@@ -427,11 +427,11 @@
         {
           "order": 10,
           "partType": "READING_PART_2",
-          "prompt": "[7.2.5] EMAIL:\nFrom: Maria Gomez | To: Sarah Smith\nPlease forgive the delay in writing – I've been so busy! I miss your English classes now I'm back in Spain, but at least I can understand everything here!",
+          "prompt": "[7.2.5] EMAIL:\nFrom: Maria Gomez\nTo: Sarah Smith\n\nPlease forgive the delay in writing – I've been so busy!\nI miss your English classes now I'm back in Spain, but at least I can understand everything here!\n---\nQUESTION: In this email, Maria wants to",
           "optionsJson": [
-            "A. In this email, Maria wants to explain why she hasn't contacted Sarah Smith before.",
-            "B. In this email, Maria wants to tell Sarah Smith how much her English has improved.",
-            "C. In this email, Maria wants to thank Sarah Smith for her English classes in Spain."
+            "A. explain why she hasn't contacted Sarah Smith before.",
+            "B. tell Sarah Smith how much her English has improved.",
+            "C. thank Sarah Smith for her English classes in Spain."
           ],
           "correctAnswer": "A",
           "explanation": "'Please forgive the delay in writing – I've been so busy!' -> Maria giải thích lý do cô chưa liên lạc sớm hơn.",
@@ -451,7 +451,7 @@
         {
           "order": 11,
           "partType": "READING_PART_2",
-          "prompt": "[7.3.1] SIGN:\nTHIS DESK IS ONLY FOR THE COLLECTION OF THEATRE TICKETS BOOKED IN ADVANCE",
+          "prompt": "[7.3.1] SIGN:\nTHIS DESK IS ONLY FOR THE COLLECTION OF THEATRE TICKETS\nBOOKED IN ADVANCE",
           "optionsJson": [
             "A. You can buy a ticket at this desk to go straight into the theatre.",
             "B. You can book theatre tickets in advance at the collection desk.",
@@ -464,11 +464,11 @@
         {
           "order": 12,
           "partType": "READING_PART_2",
-          "prompt": "[7.3.2] NOTE:\nBob,\nI tried to make you a dentist's appointment for Friday but he can only do 10 am on Monday. If this is OK, ring them before 5 pm today.\nJill",
+          "prompt": "[7.3.2] NOTE:\nBob,\nI tried to make you a dentist's appointment for Friday but they can only do 10 am on Monday. If this is OK, ring them before 5 pm today.\n\nJill\n---\nQUESTION: Bob needs to",
           "optionsJson": [
-            "A. Bob needs to make a dentist's appointment for Jill.",
-            "B. Bob needs to phone the dentist about an appointment.",
-            "C. Bob needs to tell Jill when he can go to the dentist."
+            "A. make a dentist's appointment for Jill.",
+            "B. phone the dentist about an appointment.",
+            "C. tell Jill when he can go to the dentist."
           ],
           "correctAnswer": "B",
           "explanation": "'If this is OK, ring them before 5 pm today' -> Bob cần gọi điện cho phòng khám nha sĩ để xác nhận lịch hẹn.",
@@ -477,7 +477,7 @@
         {
           "order": 13,
           "partType": "READING_PART_2",
-          "prompt": "[7.3.3] SIGN:\nIF YOUR SHOES ARE DIRTY, PLEASE REMOVE THEM BEFORE ENTERING THIS CHANGING ROOM",
+          "prompt": "[7.3.3] SIGN:\nIF YOUR SHOES ARE DIRTY,\nPLEASE REMOVE THEM BEFORE ENTERING THIS CHANGING ROOM",
           "optionsJson": [
             "A. You can keep your shoes on in the changing room unless they are dirty.",
             "B. Clean your shoes at the entrance to the changing room before you come in.",
@@ -490,11 +490,11 @@
         {
           "order": 14,
           "partType": "READING_PART_2",
-          "prompt": "[7.3.4] MESSAGE:\nTony,\nMaria's sorry but she's going to be late this evening. The train is delayed again! Don't forget you're meeting her at the station. She should be there at 7.15.\nAnita",
+          "prompt": "[7.3.4] MESSAGE:\nTony,\nMaria's sorry but she's going to be late this evening. The train is delayed again! Don't forget you're meeting her at the station. She should be there at 7.15.\n\nAnita\n---\nQUESTION: What is Anita doing?",
           "optionsJson": [
-            "A. Anita is explaining that she will be late.",
-            "B. Anita is apologizing for missing the meeting.",
-            "C. Anita is reminding somebody of an arrangement."
+            "A. explaining that she will be late.",
+            "B. apologizing for missing the meeting.",
+            "C. reminding somebody of an arrangement."
           ],
           "correctAnswer": "C",
           "explanation": "'Don't forget you're meeting her at the station' -> Anita đang nhắc nhở Tony về cuộc hẹn đã sắp xếp.",
@@ -503,7 +503,7 @@
         {
           "order": 15,
           "partType": "READING_PART_2",
-          "prompt": "[7.3.5] NOTICE:\nINTERNATIONAL STUDENTS' CLUB\nNext Saturday's coach trip is cancelled because of lack of interest.",
+          "prompt": "[7.3.5] NOTICE:\nINTERNATIONAL STUDENTS' CLUB\n\nNext Saturday's coach trip is cancelled because of lack of interest.",
           "optionsJson": [
             "A. To avoid us cancelling another Saturday trip, tell us what your interests are.",
             "B. Saturday's coach trip is cancelled because there are transport problems.",
@@ -516,7 +516,7 @@
         {
           "order": 16,
           "partType": "READING_PART_2",
-          "prompt": "[7.4.1] NOTICE:\n*End of Term Party*\nDecember 15th 7–10 pm\nSign below if you can come!\nWe also need people to help organize the event – call Sophie (678853).",
+          "prompt": "[7.4.1] NOTICE:\n*End of Term Party*\nDecember 15th, 7–10 pm\n\nSign below if you can come!\nWe also need people to help organize the event – call Sophie (678853).",
           "optionsJson": [
             "A. You need to phone Sophie if you want to come to this event.",
             "B. Anyone wanting to take part in running this event should sign the notice.",
@@ -529,11 +529,11 @@
         {
           "order": 17,
           "partType": "READING_PART_2",
-          "prompt": "[7.4.2] EMAIL:\nFrom: Hintonexhibitions@TCK.co.uk | Subject: Guitar Show\nThe Guitar Show returns to Hinton Exhibition Centre on 6 March. Many new guitars will be on display. The show is open to schools and the general public.",
+          "prompt": "[7.4.2] NEW MESSAGE:\nFrom: Hintonexhibitions@TCK.co.uk\nSubject: Guitar Show\n\nThe Guitar Show returns to Hinton Exhibition Centre on 6 March. Many new guitars will be on display. The show is open to schools and the general public.\n---\nQUESTION: The main purpose of this email is",
           "optionsJson": [
-            "A. The main purpose of this email is to invite people to display goods at an exhibition.",
-            "B. The main purpose of this email is to explain booking details for a show.",
-            "C. The main purpose of this email is to provide information about an event."
+            "A. to invite people to display goods at an exhibition.",
+            "B. to explain booking details for a show.",
+            "C. to provide information about an event."
           ],
           "correctAnswer": "C",
           "explanation": "Email thông báo thời gian, địa điểm, nội dung và đối tượng tham gia sự kiện Guitar Show -> cung cấp thông tin về một sự kiện.",
@@ -542,11 +542,11 @@
         {
           "order": 18,
           "partType": "READING_PART_2",
-          "prompt": "[7.4.3] NOTE:\nHi Abdul,\nI won't be in college as I'm not well. Please call round on your way in to pick up my homework – it's due in today.\nThanks, Aziz",
+          "prompt": "[7.4.3] NOTE:\nHi Abdul,\nI won't be in college as I'm not well. Please call round on your way in to pick up my homework – it's due in today.\n\nThanks,\nAziz\n---\nQUESTION: Aziz wants Abdul to",
           "optionsJson": [
-            "A. Aziz wants Abdul to take his homework to college for him.",
-            "B. Aziz wants Abdul to call their college to say that he is not well.",
-            "C. Aziz wants Abdul to pick up any new homework given out at college today."
+            "A. take his homework to college for him.",
+            "B. call their college to say that he is not well.",
+            "C. pick up any new homework given out at college today."
           ],
           "correctAnswer": "A",
           "explanation": "Aziz bị ốm không đi học được, nhờ Abdul ghé lấy bài tập về nhà (hạn nộp hôm nay) để mang đến trường nộp giúp.",
@@ -555,11 +555,11 @@
         {
           "order": 19,
           "partType": "READING_PART_2",
-          "prompt": "[7.4.4] LABEL:\nSOUP\nOnce opened, remove any unused soup from the tin and place in the refrigerator.",
+          "prompt": "[7.4.4] LABEL:\nSOUP\n\nOnce opened, remove any unused soup from the tin and place in the refrigerator.\n---\nQUESTION: This label gives advice on",
           "optionsJson": [
-            "A. This label gives advice on how to store the product.",
-            "B. This label gives advice on how to use the product.",
-            "C. This label gives advice on how to open the product."
+            "A. how to store the product.",
+            "B. how to use the product.",
+            "C. how to open the product."
           ],
           "correctAnswer": "A",
           "explanation": "Hướng dẫn lấy súp thừa ra khỏi hộp và đặt vào tủ lạnh sau khi mở -> hướng dẫn cách bảo quản sản phẩm ('how to store the product').",
@@ -568,7 +568,7 @@
         {
           "order": 20,
           "partType": "READING_PART_2",
-          "prompt": "[7.4.5] ADVERTISEMENT:\nWanted: Kitchen Assistants\nEvenings or weekends | Free meals | Full training provided\nApply inside",
+          "prompt": "[7.4.5] ADVERTISEMENT:\nWanted: Kitchen Assistants\n\nEvenings or weekends\nFree meals\nFull training provided\nApply inside",
           "optionsJson": [
             "A. Only people who are trained in kitchen work should apply for these part-time jobs.",
             "B. There are part-time opportunities for people without experience of working in a kitchen.",
@@ -592,11 +592,11 @@
         {
           "order": 21,
           "partType": "READING_PART_2",
-          "prompt": "[8.1.1] MESSAGE (To Sally):\nHere are the details you requested. We have reserved your holiday booking until 9 pm tonight, but will require £100 to complete it.",
+          "prompt": "[8.1.1] NEW MESSAGE:\nFrom: Tropical Travel\nTo: Sally Jones\n\nHere are the details you requested. We have reserved your holiday booking until 9 pm tonight, but will require £100 to complete it.\n---\nQUESTION: If Sally wants to go on the holiday she must",
           "optionsJson": [
-            "A. If Sally wants to go on the holiday she must send the details that were requested.",
-            "B. If Sally wants to go on the holiday she must contact the travel agency for further information.",
-            "C. If Sally wants to go on the holiday she must pay a deposit this evening."
+            "A. send the details that were requested.",
+            "B. contact the travel agency for further information.",
+            "C. pay a deposit this evening."
           ],
           "correctAnswer": "C",
           "explanation": "Giữ chỗ đến 9 giờ tối nay và cần £100 để hoàn tất đặt chỗ -> Sally phải đóng tiền đặt cọc tối nay.",
@@ -618,7 +618,7 @@
         {
           "order": 23,
           "partType": "READING_PART_2",
-          "prompt": "[8.1.3] SIGN:\nKeep your bus ticket. Transport officers may request to see it at any time.",
+          "prompt": "[8.1.3] SIGN:\nKeep your bus ticket.\nTransport officers may request to see it at any time.",
           "optionsJson": [
             "A. If you lose your bus ticket, you should inform a transport officer.",
             "B. There could be ticket checks during your bus journey.",
@@ -631,11 +631,11 @@
         {
           "order": 24,
           "partType": "READING_PART_2",
-          "prompt": "[8.1.4] NOTE:\nPaula,\nCan you give Lewis a ring at his home? I warned him you'd be back late but he said that didn't matter. I'm going out. See you tomorrow.\nJen",
+          "prompt": "[8.1.4] NOTE:\nPaula,\nCan you give Lewis a ring at his home? I warned him you'd be back late but he said that didn't matter. I'm going out. See you tomorrow.\n\nJen\n---\nQUESTION: Jen says that",
           "optionsJson": [
-            "A. Jen says that Lewis didn't know that Paula was away until tomorrow.",
-            "B. Jen says that Lewis doesn't mind what time Paula calls him at home.",
-            "C. Jen says that Lewis won't call Paula until late this evening."
+            "A. Lewis didn't know that Paula was away until tomorrow.",
+            "B. Lewis doesn't mind what time Paula calls him at home.",
+            "C. Lewis won't call Paula until late this evening."
           ],
           "correctAnswer": "B",
           "explanation": "'I warned him you'd be back late but he said that didn't matter' -> Lewis không ngại việc Paula gọi điện muộn.",
@@ -644,11 +644,11 @@
         {
           "order": 25,
           "partType": "READING_PART_2",
-          "prompt": "[8.1.5] NOTICE:\nHunter Museum closed\nRe-opens 15 September\nEntry free | Guided tours only | Book early",
+          "prompt": "[8.1.5] NOTICE:\nHunter Museum closed\nRe-opens 15 September\n\nEntry free\nGuided tours only\nBook early\n---\nQUESTION: From 15 September museum visitors",
           "optionsJson": [
-            "A. From 15 September museum visitors will have to join a group.",
-            "B. From 15 September museum visitors will be free to go round alone.",
-            "C. From 15 September museum visitors will have to pay for a tour guide."
+            "A. will have to join a group.",
+            "B. will be free to go round alone.",
+            "C. will have to pay for a tour guide."
           ],
           "correctAnswer": "A",
           "explanation": "'Guided tours only' (chỉ có tour có hướng dẫn viên) -> khách tham quan sẽ phải đi theo đoàn/nhóm.",
@@ -657,7 +657,7 @@
         {
           "order": 26,
           "partType": "READING_PART_2",
-          "prompt": "[8.2.1] NOTE:\nTed,\nOn your way home from work tonight, can you pick up some vegetables? I promised I'd make Kate some soup but haven't had time to go shopping.\nThanks! Liz",
+          "prompt": "[8.2.1] NOTE:\nTed,\nOn your way home from work tonight, can you pick up some vegetables? I promised I'd make Kate some soup but haven't had time to go shopping.\n\nThanks!\nLiz",
           "optionsJson": [
             "A. Liz plans to go shopping with Kate tonight.",
             "B. Liz needs Ted to buy some ingredients for her.",
@@ -670,11 +670,11 @@
         {
           "order": 27,
           "partType": "READING_PART_2",
-          "prompt": "[8.2.2] EMAIL:\nTo: Martin | From: Dan\nThere are some places available in the orchestra, so if you know people who'd like to join us, why not bring them along to a practice session?",
+          "prompt": "[8.2.2] EMAIL:\nTo: Martin\nFrom: Dan\n\nThere are some places available in the orchestra, so if you know people who'd like to join us, why not bring them along to a practice session?\n---\nQUESTION: Dan is trying",
           "optionsJson": [
-            "A. Dan is trying to persuade Martin to join the orchestra.",
-            "B. Dan is trying to increase the number of people in the orchestra.",
-            "C. Dan is trying to get help from people to set up an orchestra."
+            "A. to persuade Martin to join the orchestra.",
+            "B. to increase the number of people in the orchestra.",
+            "C. to get help from people to set up an orchestra."
           ],
           "correctAnswer": "B",
           "explanation": "Dàn nhạc còn chỗ trống, Dan nhờ Martin rủ thêm người thích tham gia -> Dan đang muốn tăng số lượng thành viên dàn nhạc.",
@@ -683,7 +683,7 @@
         {
           "order": 28,
           "partType": "READING_PART_2",
-          "prompt": "[8.2.3] INSTRUCTIONS FOR MEDICINE:\nTAKE ONE OR TWO TABLETS DAILY, IN WATER.\nTHROW AWAY REMAINING MEDICINE AFTER ONE MONTH.",
+          "prompt": "[8.2.3] INSTRUCTIONS FOR MEDICINE:\nTAKE ONE OR TWO TABLETS DAILY, IN WATER.\n\nTHROW AWAY REMAINING MEDICINE AFTER ONE MONTH.",
           "optionsJson": [
             "A. You should take this medicine twice daily for a month.",
             "B. You should finish all of this medicine within one month.",
@@ -696,11 +696,11 @@
         {
           "order": 29,
           "partType": "READING_PART_2",
-          "prompt": "[8.2.4] SIGN:\nFREE! PIZZA FROM OUR CAFÉ WITH EVERY CINEMA TICKET BOUGHT FROM OUR TICKET DESK!",
+          "prompt": "[8.2.4] SIGN:\nFREE!\nPIZZA FROM OUR CAFÉ\nWITH EVERY CINEMA TICKET\nBOUGHT FROM OUR TICKET DESK!\n---\nQUESTION: Cinema-goers can",
           "optionsJson": [
-            "A. Cinema-goers can collect a free pizza at the cinema ticket desk.",
-            "B. Cinema-goers can go into the cinema for free if they buy pizza from the café.",
-            "C. Cinema-goers can get pizza for nothing when they pay to go into the cinema."
+            "A. collect a free pizza at the cinema ticket desk.",
+            "B. go into the cinema for free if they buy pizza from the café.",
+            "C. get pizza for nothing when they pay to go into the cinema."
           ],
           "correctAnswer": "C",
           "explanation": "Mua vé xem phim tại quầy sẽ được tặng pizza miễn phí ('get pizza for nothing') từ quán café.",
@@ -709,7 +709,7 @@
         {
           "order": 30,
           "partType": "READING_PART_2",
-          "prompt": "[8.2.5] NOTE:\nSarah,\nI've left my handbag at the office, so I'm just walking back to get it. Wait for me at the café – I won't be long!\nAnna",
+          "prompt": "[8.2.5] NOTE:\nSarah,\nI've left my handbag at the office, so I'm just walking back to get it.\nWait for me at the café – I won't be long!\n\nAnna",
           "optionsJson": [
             "A. Anna is going to be late getting to the café.",
             "B. Anna has forgotten the way to the café.",
@@ -733,7 +733,7 @@
         {
           "order": 31,
           "partType": "READING_PART_2",
-          "prompt": "[8.3.1] NOTE:\nKaren,\nYour French teacher rang earlier – the Tuesday evening class you wanted next term is full, but Thursday's available if you can go then instead. He'll ring back later.\nJan",
+          "prompt": "[8.3.1] NOTE:\nKaren,\nYour French teacher rang earlier – the Tuesday evening class you wanted next term is full, but Thursday's available if you can go then instead. He'll ring back later.\n\nJan",
           "optionsJson": [
             "A. Karen has the possibility of attending French classes on two evenings per week.",
             "B. Karen's evening classes will now start at an earlier time this term.",
@@ -746,7 +746,7 @@
         {
           "order": 32,
           "partType": "READING_PART_2",
-          "prompt": "[8.3.2] SIGN:\nLOCAL FARMERS SUPPLY ALL THIS SUPERMARKET'S VEGETABLES – KEEPING PRICES LOW FOR OUR CUSTOMERS!",
+          "prompt": "[8.3.2] SIGN:\nLOCAL FARMERS SUPPLY ALL THIS SUPERMARKET'S VEGETABLES –\nKEEPING PRICES LOW FOR OUR CUSTOMERS!",
           "optionsJson": [
             "A. We get fresh vegetables from the farmers with the cheapest prices.",
             "B. We promise you won't find lower-priced fresh food than ours.",
@@ -759,7 +759,7 @@
         {
           "order": 33,
           "partType": "READING_PART_2",
-          "prompt": "[8.3.3] MESSAGE (From David to Jack):\nMy car broke down on the motorway, so I'll be late picking you up. I'm on the way again now – see you at your house in 30 minutes.",
+          "prompt": "[8.3.3] MESSAGE:\nJack,\nMy car broke down on the motorway, so I'll be late picking you up. I'm on the way again now – see you at your house in 30 minutes.\n\nDavid",
           "optionsJson": [
             "A. David is fixing his broken car on the motorway at the moment.",
             "B. David is half an hour away from where Jack lives.",
@@ -772,7 +772,7 @@
         {
           "order": 34,
           "partType": "READING_PART_2",
-          "prompt": "[8.3.4] EMAIL:\nTo: Denise | From: Maria\nAbout that sweater you borrowed for skiing last time – could you bring it round to my place? I'm going snowboarding with Mark soon and it's cold!",
+          "prompt": "[8.3.4] NEW MESSAGE:\nTo: Denise\nFrom: Maria\n\nAbout that sweater you borrowed for skiing last time – could you bring it round to my place? I'm going snowboarding with Mark soon and it's cold!",
           "optionsJson": [
             "A. Maria needs Denise to return something she lent her a while ago.",
             "B. Maria is inviting Denise to go somewhere with her and Mark.",
@@ -785,7 +785,7 @@
         {
           "order": 35,
           "partType": "READING_PART_2",
-          "prompt": "[8.3.5] SIGN:\nPARKING – HOSPITAL VISITORS ONLY\nWAITING LIMITED TO TWO HOURS\nFOLLOW SIGNS TO STAFF PARKING",
+          "prompt": "[8.3.5] SIGN:\nPARKING\nHOSPITAL VISITORS ONLY\nWAITING LIMITED TO TWO HOURS\n\nFOLLOW SIGNS TO STAFF PARKING",
           "optionsJson": [
             "A. Only hospital visitors can park here for longer than two hours.",
             "B. Members of hospital staff are allowed to leave their cars here.",
@@ -798,7 +798,7 @@
         {
           "order": 36,
           "partType": "READING_PART_2",
-          "prompt": "[8.4.1] NOTE:\nJohn,\nI've seen an advert for a new French restaurant in the town centre. Have you eaten there? Would it be suitable for Mum's birthday on Saturday?\nJulie",
+          "prompt": "[8.4.1] NOTE:\nJohn,\nI've seen an advert for a new French restaurant in the town centre. Have you eaten there? Would it be suitable for Mum's birthday on Saturday?\n\nJulie",
           "optionsJson": [
             "A. Julie is asking John if French food is available at a new restaurant.",
             "B. Julie is inviting John to a birthday party in the town centre.",
@@ -811,7 +811,7 @@
         {
           "order": 37,
           "partType": "READING_PART_2",
-          "prompt": "[8.4.2] SIGN:\nOlympia Sportswear\nFurther discounts available on certain sale items. Check label for details.",
+          "prompt": "[8.4.2] SIGN:\nOlympia Sportswear\n\nFurther discounts available on certain sale items.\nCheck label for details.",
           "optionsJson": [
             "A. Customers can get discounts on all goods in the sale.",
             "B. Customers can only get reduced prices on goods with labels.",
@@ -824,11 +824,11 @@
         {
           "order": 38,
           "partType": "READING_PART_2",
-          "prompt": "[8.4.3] EMAIL (From Sonia to Bill):\nHi Bill,\nI have to let the theatre know how many tickets are needed. Have you decided yet whether to come with us or not?\nSonia",
+          "prompt": "[8.4.3] NEW MESSAGE:\nTo: Bill\nFrom: Sonia\n\nHi,\nI have to let the theatre know how many tickets are needed. Have you decided yet whether to come with us or not?\nHope so!\n---\nQUESTION: Sonia has written the email to",
           "optionsJson": [
-            "A. Sonia has written the email to find out if Bill wants a theatre ticket.",
-            "B. Sonia has written the email to tell Bill how many theatre tickets they need.",
-            "C. Sonia has written the email to remind Bill to get some theatre tickets."
+            "A. find out if Bill wants a theatre ticket.",
+            "B. tell Bill how many theatre tickets they need.",
+            "C. remind Bill to get some theatre tickets."
           ],
           "correctAnswer": "A",
           "explanation": "Sonia cần báo số lượng vé cho nhà hát nên hỏi Bill đã quyết định đi cùng chưa -> muốn biết Bill có cần đặt vé hay không.",
@@ -837,7 +837,7 @@
         {
           "order": 39,
           "partType": "READING_PART_2",
-          "prompt": "[8.4.4] NOTE (From Jo to Matt):\nMatt,\nSunday's race starts at 10.00. We can pick up our numbers at registration one hour before. There are no changing facilities so we must arrive ready to run.\nJo",
+          "prompt": "[8.4.4] NOTE:\nMatt,\nSunday's race starts at 10.00. We can pick up our numbers at registration one hour before. There are no changing facilities so we must arrive ready to run.",
           "optionsJson": [
             "A. Jo wants Matt to pick her up an hour before the race starts.",
             "B. Jo is reminding Matt to put on his running kit before he leaves home.",
@@ -850,7 +850,7 @@
         {
           "order": 40,
           "partType": "READING_PART_2",
-          "prompt": "[8.4.5] ADVERTISEMENT:\nCOMFORTABLE SOFA – too large for my apartment.\nBuyer must collect. Call Andre: 298354.",
+          "prompt": "[8.4.5] ADVERTISEMENT:\nCOMFORTABLE SOFA\n£20\ntoo large for my new apartment\n\nBuyer must collect\nCall Andre: 298354",
           "optionsJson": [
             "A. Andre wants to buy a large sofa for his new apartment.",
             "B. Andre will sell his sofa as long as it is taken away.",
@@ -874,11 +874,11 @@
         {
           "order": 41,
           "partType": "READING_PART_2",
-          "prompt": "[Plus2.2.1] MESSAGE:\nSamir,\nJosh rang to say tickets are still available for the Helix concert – you're not too late! He's able to get you a ticket. Let him know today if you're interested.",
+          "prompt": "[Plus2.2.1] MESSAGE:\nSamir,\nJosh rang to say tickets are still available for the Helix concert – you're not too late! He's able to get you a ticket. Let him know today if you're interested.\n---\nQUESTION: What must Samir do?",
           "optionsJson": [
-            "A. Samir must find out if Josh is interested in going to the concert.",
-            "B. Samir must let Josh know if tickets are available for the concert.",
-            "C. Samir must contact Josh if he wants to go to the concert."
+            "A. find out if Josh is interested in going to the concert.",
+            "B. let Josh know if tickets are available for the concert.",
+            "C. contact Josh if he wants to go to the concert."
           ],
           "correctAnswer": "C",
           "explanation": "'Let him know today if you're interested' -> Samir phải liên hệ với Josh nếu muốn đi xem buổi hòa nhạc.",
@@ -887,7 +887,7 @@
         {
           "order": 42,
           "partType": "READING_PART_2",
-          "prompt": "[Plus2.2.2] SIGN:\nBEFORE LEAVING TRAIN YOU MUST CHECK YOU HAVE ALL YOUR LUGGAGE",
+          "prompt": "[Plus2.2.2] SIGN:\nBEFORE LEAVING TRAIN\nYOU MUST CHECK YOU HAVE ALL YOUR LUGGAGE",
           "optionsJson": [
             "A. Passengers mustn't put any luggage near the train doors.",
             "B. Passengers should remember to take all their bags with them.",
@@ -900,11 +900,11 @@
         {
           "order": 43,
           "partType": "READING_PART_2",
-          "prompt": "[Plus2.2.3] EMAIL:\nTo: Gina | From: Andrea\nSorry to hear your knee is so painful, so you are not able to play tennis with me. Why don't we meet in town on Friday or Saturday instead? Which is better?",
+          "prompt": "[Plus2.2.3] EMAIL:\nTo: Gina\nFrom: Andrea\n\nSorry to hear your knee is so painful, you are not able to play tennis with me. Why don't we meet in town on Friday or Saturday instead? Which is better?\n---\nQUESTION: The main purpose of the email is to",
           "optionsJson": [
-            "A. The main purpose of the email is to suggest something.",
-            "B. The main purpose of the email is to apologize for something.",
-            "C. The main purpose of the email is to recommend something."
+            "A. suggest something.",
+            "B. apologize for something.",
+            "C. recommend something."
           ],
           "correctAnswer": "A",
           "explanation": "'Why don't we meet in town on Friday or Saturday instead?' -> mục đích chính của email là đưa ra một đề xuất ('suggest something').",
@@ -926,7 +926,7 @@
         {
           "order": 45,
           "partType": "READING_PART_2",
-          "prompt": "[Plus2.2.5] NOTE:\nJake,\nYou're coming to Sonia's party tonight, aren't you? You needn't worry about food – there'll be plenty there. Why not bring your new CDs though? Ring me, I'll pick you up.\nLena",
+          "prompt": "[Plus2.2.5] NOTE:\nJake – You're coming to Sonia's party tonight, aren't you? You needn't worry about food – there'll be plenty there. Why not bring your new CDs though? Ring me, I'll pick you up.\n\nLena",
           "optionsJson": [
             "A. Lena wants Jake to give her a lift to Sonia's party.",
             "B. Lena thinks Jake should take some music to Sonia's party.",
@@ -939,7 +939,7 @@
         {
           "order": 46,
           "partType": "READING_PART_2",
-          "prompt": "[Plus2.3.1] SIGN:\nTHESE BOOKS CAN BE BORROWED FOR TWO DAYS WITH THE PERMISSION OF A TEACHER",
+          "prompt": "[Plus2.3.1] SIGN:\nTHESE BOOKS CAN BE BORROWED FOR TWO DAYS\nWITH THE PERMISSION OF A TEACHER",
           "optionsJson": [
             "A. Only teachers are allowed to borrow these books for longer than two days.",
             "B. Give these books to a teacher when you bring them back after two days.",
@@ -954,7 +954,7 @@
           "partType": "READING_PART_2",
           "prompt": "[Plus2.3.2] NOTE:\nJames,\nNeil rang. He can't play tennis with you tomorrow unless you lend him a racket because his is broken and can't be repaired.",
           "optionsJson": [
-            "A. Neil is asking to borrow a racket from James for their tennis game tomorrow.",
+            "A. Neil is asking to borrow a racket from James for their tennis games tomorrow.",
             "B. Neil has cancelled tomorrow's tennis game with James.",
             "C. Neil will play tennis with James when his broken racket is repaired."
           ],
@@ -965,7 +965,7 @@
         {
           "order": 48,
           "partType": "READING_PART_2",
-          "prompt": "[Plus2.3.3] SIGN:\nTHIS BRIDGE WILL BE CLOSED FOR REPAIRS FROM SUNDAY MIDDAY FOR TWO WEEKS",
+          "prompt": "[Plus2.3.3] SIGN:\nTHIS BRIDGE WILL BE CLOSED FOR REPAIRS\nFROM SUNDAY MIDDAY FOR TWO WEEKS",
           "optionsJson": [
             "A. This bridge will be repaired in two weeks' time beginning on Sunday at midday.",
             "B. Repairs on this bridge will finish on Sunday at midday.",
@@ -978,7 +978,7 @@
         {
           "order": 49,
           "partType": "READING_PART_2",
-          "prompt": "[Plus2.3.4] EMAIL:\nTo: Emma | From: Anna\nHi Emma,\nCan you look for my hat? I had it in your car so it might be there. If not, it might be in your flat somewhere.\nLove, Anna",
+          "prompt": "[Plus2.3.4] EMAIL:\nTo: Emma\nFrom: Anna\n\nHi Emma,\nCan you look for my hat? I had it in your car so it might be there. If not, it might be in your flat somewhere.\n\nLove,\nAnna",
           "optionsJson": [
             "A. Anna remembers leaving her hat in Emma's car.",
             "B. Anna isn't sure exactly where her hat is.",
@@ -991,7 +991,7 @@
         {
           "order": 50,
           "partType": "READING_PART_2",
-          "prompt": "[Plus2.3.5] NOTICE:\nIf you want to go on the trip to Edinburgh, pay $20 deposit by Thursday.",
+          "prompt": "[Plus2.3.5] NOTICE:\nIf you want to go on the trip to Edinburgh,\npay $20 deposit on Thursday.",
           "optionsJson": [
             "A. You'll need to take at least $20 with you to Edinburgh on Thursday.",
             "B. Unless you pay $20 by Thursday, you won't be able to go to Edinburgh.",
