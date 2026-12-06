@@ -335,6 +335,17 @@ describe('Task 5: Roadmap, Lessons, Practice Grading, Speaking & Wrong-Answer No
         .set('Cookie', cookies);
       expect(lessonRes.status).toBe(200);
       expect(lessonRes.body.lastDraftText).toBe(draftText);
+
+      // Rejects non-WRITING_LETTER lessons with 400 INVALID_LESSON_TYPE
+      const quizLesson = await prisma.lesson.findUnique({
+        where: { slug: 'stage1-quiz-01-past-tenses' },
+      });
+      const badDraftRes = await request(app)
+        .post(`/api/practice/${quizLesson.id}/draft`)
+        .set('Cookie', cookies)
+        .send({ draftText: 'Attempting to complete a quiz via draft endpoint' });
+      expect(badDraftRes.status).toBe(400);
+      expect(badDraftRes.body.error.code).toBe('INVALID_LESSON_TYPE');
     });
   });
 
@@ -355,6 +366,17 @@ describe('Task 5: Roadmap, Lessons, Practice Grading, Speaking & Wrong-Answer No
 
       expect(completeRes.status).toBe(200);
       expect(completeRes.body.progress.status).toBe('COMPLETED');
+
+      // Rejects non-SPEAKING lessons with 400 INVALID_LESSON_TYPE
+      const quizLesson = await prisma.lesson.findUnique({
+        where: { slug: 'stage1-quiz-01-past-tenses' },
+      });
+      const badSpeakingRes = await request(app)
+        .post(`/api/speaking/topics/${quizLesson.id}/complete`)
+        .set('Cookie', cookies)
+        .send({ topicNo: 1 });
+      expect(badSpeakingRes.status).toBe(400);
+      expect(badSpeakingRes.body.error.code).toBe('INVALID_LESSON_TYPE');
     });
   });
 

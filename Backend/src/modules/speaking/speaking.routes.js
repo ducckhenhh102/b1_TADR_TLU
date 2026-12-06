@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { prisma } from '../../config/db.js';
 import { authenticate } from '../../middleware/authenticate.js';
 import { AppError } from '../../middleware/errorHandler.js';
+import { markSelfPracticeCompleted } from '../../lib/progress.js';
 
 const completeSpeakingSchema = z.object({
   topicNo: z.number().int().min(1).max(10).optional(),
@@ -69,6 +70,14 @@ router.post('/topics/:lessonId/complete', async (req, res, next) => {
       throw new AppError('Speaking lesson not found', 404, 'LESSON_NOT_FOUND');
     }
 
+    if (lesson.type !== 'SPEAKING') {
+      throw new AppError(
+        'Speaking completion is only supported for SPEAKING lessons',
+        400,
+        'INVALID_LESSON_TYPE'
+      );
+    }
+
     const now = new Date();
     const { attempt, progress } = await prisma.$transaction(async (tx) => {
       const createdAttempt = await tx.attempt.create({
@@ -82,28 +91,7 @@ router.post('/topics/:lessonId/complete', async (req, res, next) => {
         },
       });
 
-      const updatedProgress = await tx.userLessonProgress.upsert({
-        where: {
-          userId_lessonId: {
-            userId: req.user.id,
-            lessonId: lesson.id,
-          },
-        },
-        create: {
-          userId: req.user.id,
-          lessonId: lesson.id,
-          status: 'COMPLETED',
-          bestScore: 100,
-          attemptsCount: 1,
-          lastPracticedAt: now,
-        },
-        update: {
-          status: 'COMPLETED',
-          bestScore: 100,
-          attemptsCount: { increment: 1 },
-          lastPracticedAt: now,
-        },
-      });
+      const updatedProgress = await markSelfPracticeCompleted(tx, req.user.id, lesson.id, now);
 
       return { attempt: createdAttempt, progress: updatedProgress };
     });

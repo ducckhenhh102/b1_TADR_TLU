@@ -2,6 +2,7 @@ import { Router } from 'express';
 import { prisma } from '../../config/db.js';
 import { authenticate } from '../../middleware/authenticate.js';
 import { AppError } from '../../middleware/errorHandler.js';
+import { markSelfPracticeCompleted } from '../../lib/progress.js';
 
 const SELF_PRACTICE_TYPES = new Set(['THEORY', 'VOCAB', 'WRITING_LETTER', 'SPEAKING']);
 
@@ -147,29 +148,7 @@ router.post('/:id/complete', async (req, res, next) => {
       );
     }
 
-    const now = new Date();
-    const progress = await prisma.userLessonProgress.upsert({
-      where: {
-        userId_lessonId: {
-          userId: req.user.id,
-          lessonId: lesson.id,
-        },
-      },
-      create: {
-        userId: req.user.id,
-        lessonId: lesson.id,
-        status: 'COMPLETED',
-        bestScore: 100,
-        attemptsCount: 1,
-        lastPracticedAt: now,
-      },
-      update: {
-        status: 'COMPLETED',
-        bestScore: 100,
-        attemptsCount: { increment: 1 },
-        lastPracticedAt: now,
-      },
-    });
+    const progress = await markSelfPracticeCompleted(prisma, req.user.id, lesson.id);
 
     return res.status(200).json({ progress });
   } catch (err) {

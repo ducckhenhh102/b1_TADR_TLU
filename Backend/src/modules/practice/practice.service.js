@@ -1,6 +1,7 @@
 import { prisma } from '../../config/db.js';
 import { AppError } from '../../middleware/errorHandler.js';
 import { gradeObjectiveQuestion } from '../../lib/grading.js';
+import { markSelfPracticeCompleted } from '../../lib/progress.js';
 
 const LESSON_PASS_THRESHOLD = 70;
 
@@ -168,6 +169,14 @@ export async function submitLetterDraft({ userId, lessonId, draftText, durationS
     throw new AppError('Lesson not found', 404, 'LESSON_NOT_FOUND');
   }
 
+  if (lesson.type !== 'WRITING_LETTER') {
+    throw new AppError(
+      'Draft submission is only supported for WRITING_LETTER lessons',
+      400,
+      'INVALID_LESSON_TYPE'
+    );
+  }
+
   const trimmed = draftText.trim();
   const wordCount = trimmed ? trimmed.split(/\s+/).length : 0;
   const now = new Date();
@@ -184,28 +193,7 @@ export async function submitLetterDraft({ userId, lessonId, draftText, durationS
       },
     });
 
-    const updatedProgress = await tx.userLessonProgress.upsert({
-      where: {
-        userId_lessonId: {
-          userId,
-          lessonId: lesson.id,
-        },
-      },
-      create: {
-        userId,
-        lessonId: lesson.id,
-        status: 'COMPLETED',
-        bestScore: 100,
-        attemptsCount: 1,
-        lastPracticedAt: now,
-      },
-      update: {
-        status: 'COMPLETED',
-        bestScore: 100,
-        attemptsCount: { increment: 1 },
-        lastPracticedAt: now,
-      },
-    });
+    const updatedProgress = await markSelfPracticeCompleted(tx, userId, lesson.id, now);
 
     return { attempt: createdAttempt, progress: updatedProgress };
   });
