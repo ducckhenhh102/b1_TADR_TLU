@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { BrowserRouter, Link, Navigate, Route, Routes, useParams } from 'react-router-dom';
-import { Alert, AuthProvider, Badge, Button, Card, RequireAuth, apiRequest, tokens } from '@tlu-b1/ui';
+import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
+import { Alert, AuthProvider, RequireAuth, apiRequest, tokens } from '@tlu-b1/ui';
 import Layout from './components/Layout.jsx';
 import AuthGate from './pages/AuthGate.jsx';
 import Dashboard from './pages/Dashboard.jsx';
@@ -9,6 +9,9 @@ import PracticeLesson from './pages/PracticeLesson.jsx';
 import WritingLetter from './pages/WritingLetter.jsx';
 import SpeakingPractice from './pages/SpeakingPractice.jsx';
 import WrongNotebook from './pages/WrongNotebook.jsx';
+import MockExamList from './pages/MockExamList.jsx';
+import MockExamRunner from './pages/MockExamRunner.jsx';
+import MockExamResult from './pages/MockExamResult.jsx';
 
 function LessonDispatcher() {
   const { lessonId } = useParams();
@@ -54,28 +57,6 @@ function LessonDispatcher() {
   }
 
   return <PracticeLesson lessonId={lessonId} initialData={data} />;
-}
-
-function MockExamsPlaceholder() {
-  return (
-    <div style={{ display: 'grid', gap: '20px' }}>
-      <Link to="/dashboard" style={{ fontSize: tokens.typography.sizes.sm }}>
-        ← Quay lại Lộ trình 5 chặng
-      </Link>
-      <Card
-        title="Chặng 5: Thi thử 75 phút"
-        subtitle="Phòng thi thử chuẩn cấu trúc Đọc–Viết (60 phút) & Nghe hiểu (15 phút) Đại học Thủy Lợi."
-        actions={<Badge tone="info">Sẵn sàng mở rộng</Badge>}
-      >
-        <p style={{ marginTop: 0, color: tokens.colors.muted }}>
-          Chức năng danh sách đề thi thử, phòng thi bấm giờ 75 phút và bảng kết quả chi tiết sẽ được kích hoạt ở bước tiếp theo.
-        </p>
-        <Link to="/dashboard">
-          <Button variant="secondary">Quay lại Lộ trình học</Button>
-        </Link>
-      </Card>
-    </div>
-  );
 }
 
 function ProtectedPage({ children }) {
@@ -143,7 +124,23 @@ export function AppRoutes() {
           path="/mock-exams"
           element={
             <ProtectedPage>
-              <MockExamsPlaceholder />
+              <MockExamList />
+            </ProtectedPage>
+          }
+        />
+        <Route
+          path="/mock-exams/:examId/run"
+          element={
+            <ProtectedPage>
+              <MockExamRunner />
+            </ProtectedPage>
+          }
+        />
+        <Route
+          path="/mock-exams/attempts/:attemptId"
+          element={
+            <ProtectedPage>
+              <MockExamResult />
             </ProtectedPage>
           }
         />
