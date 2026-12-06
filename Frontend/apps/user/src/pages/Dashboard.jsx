@@ -159,10 +159,10 @@ export default function Dashboard() {
             Điểm thi thử trung bình
           </div>
           <div style={{ fontSize: '1.75rem', fontWeight: 700, color: tokens.colors.text }}>
-            {data?.averageMockScore ?? 0} <span style={{ fontSize: '0.9rem', color: tokens.colors.muted }}>/ 70</span>
+            {data?.averageMockScore ?? 0} <span style={{ fontSize: '0.9rem', color: tokens.colors.muted }}>/ 60</span>
           </div>
           <div style={{ fontSize: tokens.typography.sizes.xs, color: tokens.colors.muted, marginTop: '4px' }}>
-            Mục tiêu đạt: ≥ 42 / 70
+            Mục tiêu đạt: ≥ 42 / 60
           </div>
         </Card>
       </section>

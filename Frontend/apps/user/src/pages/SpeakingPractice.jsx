@@ -196,6 +196,11 @@ export default function SpeakingPractice() {
             {completeMessage}
           </Alert>
         )}
+        {error && (
+          <Alert tone="danger" style={{ marginBottom: '14px' }}>
+            {error}
+          </Alert>
+        )}
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '18px' }}>
           {topics.map((t, idx) => (

@@ -144,6 +144,12 @@ export default function WrongNotebook() {
                     </div>
                   </div>
 
+                  {item.passage?.audioUrl && (
+                    <div style={{ marginBottom: '10px' }}>
+                      <audio controls src={item.passage.audioUrl} style={{ width: '100%' }} />
+                    </div>
+                  )}
+
                   {item.passage?.content && (
                     <div
                       style={{
@@ -159,6 +165,21 @@ export default function WrongNotebook() {
                       }}
                     >
                       {item.passage.content}
+                    </div>
+                  )}
+
+                  {q?.mediaUrl && (
+                    <div style={{ marginBottom: '10px' }}>
+                      <img
+                        src={q.mediaUrl}
+                        alt={`Minh họa câu ${q.order ?? ''}`}
+                        style={{
+                          maxWidth: '100%',
+                          maxHeight: '260px',
+                          borderRadius: tokens.radii.sm,
+                          border: `1px solid ${tokens.colors.border}`,
+                        }}
+                      />
                     </div>
                   )}
 

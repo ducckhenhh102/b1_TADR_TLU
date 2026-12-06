@@ -100,7 +100,7 @@ export default function AuthGate() {
               <li><strong>Đọc &amp; Viết (60 phút):</strong> 4 phần Đọc hiểu, Viết lại câu (Part 1) &amp; Viết thư 80–100 từ (Part 2).</li>
               <li><strong>Nghe hiểu (15 phút):</strong> 3 phần theo chuẩn Cambridge KET 5–7 (15 câu, nghe tối đa 2 lần).</li>
               <li><strong>Nói (10 phút):</strong> 3 phần theo bộ 10 chủ đề chính thức của Khoa Ngoại ngữ TLU.</li>
-              <li><strong>Mục tiêu đạt chuẩn:</strong> Tổng điểm ≥ 60/100 (phần tự động ≥ 42/70 điểm).</li>
+              <li><strong>Mục tiêu đạt chuẩn:</strong> Tổng điểm ≥ 60/100 (phần tự động ≥ 42/60 điểm).</li>
             </ul>
           </Card>
 

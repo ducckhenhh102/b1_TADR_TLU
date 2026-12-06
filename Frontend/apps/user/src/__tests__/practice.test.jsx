@@ -7,6 +7,7 @@ import { AppRoutes } from '../App.jsx';
 import WritingLetter from '../pages/WritingLetter.jsx';
 import PracticeLesson from '../pages/PracticeLesson.jsx';
 import SpeakingPractice from '../pages/SpeakingPractice.jsx';
+import WrongNotebook from '../pages/WrongNotebook.jsx';
 
 function mockFetchJson(payload, status = 200) {
   return Promise.resolve({
@@ -48,6 +49,7 @@ describe('User SPA — AuthGate, WritingLetter, Listening Transcript & Speaking 
       ).toBeInTheDocument();
     });
     expect(screen.getByRole('button', { name: /^Đăng nhập$/i })).toBeInTheDocument();
+    expect(screen.getByText(/42\/60/i)).toBeInTheDocument();
   });
 
   it('WritingLetter highlights green for 80..100 words, warns outside range, and saves draft via POST /api/practice/:id/draft', async () => {
@@ -289,5 +291,93 @@ describe('User SPA — AuthGate, WritingLetter, Listening Transcript & Speaking 
     expect(
       screen.getByText(/Unhealthy habits include smoking and eating junk food\./i),
     ).toBeInTheDocument();
+  });
+
+  it('WrongNotebook renders audio player and question image for missed Listening questions', async () => {
+    const fetchMock = vi.fn((url) => {
+      if (String(url).includes('/api/practice/wrong-questions')) {
+        return mockFetchJson({
+          wrongQuestions: [
+            {
+              id: 'wq-1',
+              questionId: 'q-listen-1',
+              wrongCount: 2,
+              lesson: { id: 'l-1', title: 'Luyện nghe KET 5 – Test 1' },
+              passage: {
+                id: 'p-1',
+                title: 'Part 1',
+                content: 'Listen to the conversation.',
+                audioUrl: '/assets/audio/ket-5/test-1-part-1.mp3',
+              },
+              question: {
+                id: 'q-listen-1',
+                order: 1,
+                prompt: 'How will Jill go to the football match?',
+                mediaUrl: '/assets/images/listening/ket-5-t1-q1.png',
+                optionsJson: ['A', 'B', 'C'],
+              },
+            },
+          ],
+          total: 1,
+        });
+      }
+      return mockFetchJson({});
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    const { container } = render(
+      <MemoryRouter initialEntries={['/wrong-questions']}>
+        <WrongNotebook />
+      </MemoryRouter>,
+    );
+
+    await screen.findByText(/How will Jill go to the football match\?/i);
+    const audioEl = container.querySelector('audio');
+    expect(audioEl).toBeInTheDocument();
+    expect(audioEl).toHaveAttribute('src', '/assets/audio/ket-5/test-1-part-1.mp3');
+
+    const imgEl = screen.getByRole('img', { name: /Minh họa câu 1/i });
+    expect(imgEl).toHaveAttribute('src', '/assets/images/listening/ket-5-t1-q1.png');
+  });
+
+  it('SpeakingPractice renders error alert when completion request fails', async () => {
+    const fetchMock = vi.fn((url, opts) => {
+      const u = String(url);
+      if (u.includes('/api/speaking/topics') && !opts?.method) {
+        return mockFetchJson({
+          id: 'lesson-speaking-1',
+          slug: 'stage4-speaking-10-topics',
+          title: 'Luyện Nói B1',
+          topics: [
+            {
+              topicNumber: 1,
+              title: 'Topic No.1: Keep Healthy',
+              part1: ['Name'],
+              part2: { prompt: 'Keep healthy', bullets: ['What it is'] },
+              part3: ['Unhealthy habits?'],
+              part3ModelAnswer: 'Smoking.',
+            },
+          ],
+        });
+      }
+      if (u.includes('/complete') && opts?.method === 'POST') {
+        return mockFetchJson({ error: { message: 'Server error' } }, 500);
+      }
+      return mockFetchJson({});
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    render(
+      <MemoryRouter initialEntries={['/speaking']}>
+        <SpeakingPractice />
+      </MemoryRouter>,
+    );
+
+    await screen.findByText(/Topic No\.1: Keep Healthy/i);
+    fireEvent.click(screen.getByRole('button', { name: /Đánh dấu đã luyện chủ đề này/i }));
+
+    await waitFor(() => {
+      expect(screen.getByRole('alert')).toHaveTextContent(/Server error/i);
+    });
   });
 });

@@ -507,6 +507,11 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
               {completedNotice}
             </Alert>
           )}
+          {error && (
+            <Alert tone="danger" style={{ marginBottom: '14px' }}>
+              {error}
+            </Alert>
+          )}
           {vocabSets.length > 0 && (
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '18px' }}>
               {vocabSets.map((vs, idx) => (
