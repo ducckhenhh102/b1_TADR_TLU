@@ -445,13 +445,12 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
               {error}
             </Alert>
           )}
-          {lesson.contentMarkdown && (
+          {lesson.contentMarkdown && grammarPoints.length === 0 && (
             <div
               style={{
                 whiteSpace: 'pre-wrap',
                 lineHeight: 1.7,
                 fontSize: '0.95rem',
-                marginBottom: grammarPoints.length ? '20px' : 0,
               }}
             >
               {lesson.contentMarkdown}
