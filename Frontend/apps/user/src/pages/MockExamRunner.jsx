@@ -167,16 +167,21 @@ function StrictExamAudioPlayer({ attemptId, part }) {
 
 function QuestionOptions({ question, selectedValue, onSelect }) {
   const options = Array.isArray(question.optionsJson) ? question.optionsJson : [];
-  const isCompactGrid = question.partType === 'LISTENING_PART_1' && options.length <= 4;
+  const maxOptLen = options.reduce((max, o) => Math.max(max, getOptionLabel(o).length), 0);
+
+  let optionsGridClass = 'ep-options-grid';
+  if (question.partType === 'LISTENING_PART_2' || options.length >= 6) {
+    optionsGridClass = 'ep-options-grid ep-options-grid--4';
+  } else if (question.partType === 'LISTENING_PART_1' && options.length === 3 && maxOptLen <= 6) {
+    optionsGridClass = 'ep-options-grid ep-options-grid--3';
+  } else if (options.length === 4 && maxOptLen <= 28) {
+    optionsGridClass = 'ep-options-grid ep-options-grid--2';
+  }
+
+  const isCompact = optionsGridClass.includes('--4') || optionsGridClass.includes('--3');
 
   return (
-    <div
-      style={{
-        display: 'grid',
-        gridTemplateColumns: isCompactGrid ? 'repeat(auto-fit, minmax(96px, 1fr))' : '1fr',
-        gap: '8px',
-      }}
-    >
+    <div className={optionsGridClass}>
       {options.map((opt, idx) => {
         const val = extractOptionValue(opt);
         const label = getOptionLabel(opt);
@@ -185,7 +190,7 @@ function QuestionOptions({ question, selectedValue, onSelect }) {
           <button
             key={`${question.id}-opt-${idx}`}
             type="button"
-            className={`tlu-option-btn ${isSelected ? 'tlu-option-btn--selected' : ''}`}
+            className={`tlu-option-btn${isCompact ? ' tlu-option-btn--compact' : ''}${isSelected ? ' tlu-option-btn--selected' : ''}`}
             onClick={() => onSelect(question.id, val)}
             aria-pressed={isSelected}
           >
@@ -612,12 +617,15 @@ export default function MockExamRunner() {
                         );
                       }
 
+                      const cleanPrompt = String(q.prompt ?? '').replace(/^Question\s+\d+\s*:\s*/i, '');
+                      const isListeningP2 = q.partType === 'LISTENING_PART_2';
+
                       return (
                         <div
                           id={`mock-q-${q.id}`}
                           key={q.id}
                           style={{
-                            padding: '16px',
+                            padding: isListeningP2 ? '12px 14px' : '16px',
                             border: `1px solid ${tokens.colors.border}`,
                             borderRadius: '12px',
                             backgroundColor: tokens.colors.surface,
@@ -646,7 +654,7 @@ export default function MockExamRunner() {
                                 whiteSpace: 'pre-wrap',
                               }}
                             >
-                              {q.prompt}{' '}
+                              Câu {q.order}. {cleanPrompt}{' '}
                               <span style={{ fontSize: tokens.typography.sizes.xs, color: tokens.colors.muted }}>
                                 ({q.points}đ)
                               </span>
@@ -680,7 +688,24 @@ export default function MockExamRunner() {
                 );
 
                 return (
-                  <Card key={`${sectionData.key}-part-${part.partNumber}`} title={part.title} subtitle={part.instructions}>
+                  <Card key={`${sectionData.key}-part-${part.partNumber}`} title={part.title}>
+                    {part.instructions && (
+                      <div
+                        style={{
+                          marginBottom: '14px',
+                          padding: '10px 14px',
+                          borderRadius: '10px',
+                          backgroundColor: '#F8FAFC',
+                          border: `1px solid ${tokens.colors.border}`,
+                          color: tokens.colors.muted,
+                          fontSize: '0.88rem',
+                          lineHeight: 1.55,
+                          whiteSpace: 'pre-wrap',
+                        }}
+                      >
+                        {part.instructions}
+                      </div>
+                    )}
                     {attempt.currentSection === 'LISTENING' && part.audioUrl && (
                       <StrictExamAudioPlayer attemptId={attempt.id} part={part} />
                     )}
