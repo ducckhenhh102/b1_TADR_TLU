@@ -1,0 +1,230 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum UserStatus {
+  PENDING
+  ACTIVE
+  SUSPENDED
+}
+
+enum LoginStatus {
+  SUCCESS
+  BLOCKED
+}
+
+enum LessonType {
+  THEORY
+  VOCAB
+  QUIZ
+  READING
+  LISTENING
+  WRITING_TRANSFORM
+  WRITING_LETTER
+  SPEAKING
+}
+
+enum ProgressStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+}
+
+model User {
+  id           String     @id @default(cuid())
+  email        String     @unique
+  passwordHash String
+  fullName     String
+  studentCode  String?    @unique
+  role         Role       @default(USER)
+  status       UserStatus @default(ACTIVE)
+  lastLoginAt  DateTime?
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+
+  refreshTokens  RefreshToken[]
+  loginLogs      LoginLog[]
+  lessonProgress UserLessonProgress[]
+  attempts       Attempt[]
+  wrongQuestions WrongQuestion[]
+}
+
+model RefreshToken {
+  id        String    @id @default(cuid())
+  userId    String
+  tokenHash String    @unique
+  expiresAt DateTime
+  revokedAt DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model LoginLog {
+  id         String      @id @default(cuid())
+  userId     String?
+  identifier String
+  ipAddress  String?
+  userAgent  String?
+  status     LoginStatus
+  createdAt  DateTime    @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([createdAt])
+}
+
+model Setting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}
+
+model Stage {
+  id            String   @id @default(cuid())
+  order         Int      @unique
+  slug          String   @unique
+  title         String
+  description   String?
+  passThreshold Int      @default(70)
+
+  lessons Lesson[]
+}
+
+model Lesson {
+  id              String     @id @default(cuid())
+  stageId         String
+  slug            String     @unique
+  order           Int
+  type            LessonType
+  title           String
+  contentMarkdown String?    @db.Text
+  metadataJson    Json?
+
+  stage     Stage                @relation(fields: [stageId], references: [id], onDelete: Cascade)
+  passages  Passage[]
+  questions Question[]
+  progress  UserLessonProgress[]
+  attempts  Attempt[]
+
+  @@index([stageId, order])
+}
+
+model Passage {
+  id         String  @id @default(cuid())
+  lessonId   String
+  slug       String  @unique
+  title      String
+  content    String? @db.Text
+  audioUrl   String?
+  transcript String? @db.Text
+  maxPlays   Int?
+
+  lesson    Lesson     @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  questions Question[]
+
+  @@index([lessonId])
+}
+
+model Question {
+  id                  String  @id @default(cuid())
+  lessonId            String
+  passageId           String?
+  partType            String
+  order               Int
+  prompt              String  @db.Text
+  mediaUrl            String?
+  optionsJson         Json?
+  correctAnswer       String?
+  acceptedAnswersJson Json?
+  explanation         String? @db.Text
+  points              Float   @default(1)
+
+  lesson         Lesson          @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  passage        Passage?        @relation(fields: [passageId], references: [id], onDelete: SetNull)
+  wrongQuestions WrongQuestion[]
+
+  @@unique([lessonId, order])
+  @@index([passageId])
+}
+
+model MockExam {
+  id              String @id @default(cuid())
+  slug            String @unique
+  title           String
+  totalPoints     Int    @default(80)
+  maxAutoScore    Int    @default(60)
+  durationMinutes Int    @default(75)
+  sectionsJson    Json
+
+  attempts Attempt[]
+}
+
+model UserLessonProgress {
+  id              String         @id @default(cuid())
+  userId          String
+  lessonId        String
+  status          ProgressStatus @default(NOT_STARTED)
+  bestScore       Float          @default(0)
+  attemptsCount   Int            @default(0)
+  lastPracticedAt DateTime?
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson Lesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonId])
+  @@index([userId])
+}
+
+model Attempt {
+  id                   String    @id @default(cuid())
+  userId               String
+  lessonId             String?
+  mockExamId           String?
+  mode                 String
+  currentSection       String?
+  sectionDeadlinesJson Json?
+  autoScore            Float?
+  maxAutoScore         Float?
+  answersJson          Json?
+  draftText            String?   @db.Text
+  durationSeconds      Int?
+  submittedAt          DateTime?
+  createdAt            DateTime  @default(now())
+
+  user     User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson   Lesson?   @relation(fields: [lessonId], references: [id], onDelete: SetNull)
+  mockExam MockExam? @relation(fields: [mockExamId], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+  @@index([lessonId])
+  @@index([mockExamId])
+}
+
+model WrongQuestion {
+  id          String    @id @default(cuid())
+  userId      String
+  questionId  String
+  wrongCount  Int       @default(1)
+  lastWrongAt DateTime  @default(now())
+  resolvedAt  DateTime?
+
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, questionId])
+  @@index([userId, resolvedAt])
+}
