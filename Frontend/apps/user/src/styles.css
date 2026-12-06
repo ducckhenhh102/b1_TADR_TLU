@@ -595,6 +595,56 @@ a:hover {
   box-shadow: var(--ep-shadow);
 }
 
+/* Sign & Notice Reading Part 2 Cards */
+.ep-sign-card {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1.5px solid #CBD5E1;
+  background: #F8FAFC;
+  box-shadow: var(--ep-shadow-sm);
+}
+
+.ep-sign-card-header {
+  padding: 7px 14px;
+  font-family: var(--tlu-heading-font);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.ep-sign-card--sign {
+  border-color: #CBD5E1;
+  background: linear-gradient(180deg, #FFFFFF, #F8FAFC);
+}
+
+.ep-sign-card--sign .ep-sign-card-header {
+  background: #1E293B;
+  color: #F8FAFC;
+  border-bottom-color: #0F172A;
+}
+
+.ep-sign-card--message {
+  border-color: #C7D2FE;
+  background: #FAFBFF;
+}
+
+.ep-sign-card--message .ep-sign-card-header {
+  background: var(--tlu-primary-soft);
+  color: var(--tlu-primary);
+  border-bottom-color: #C7D2FE;
+}
+
+.ep-sign-card-body {
+  padding: 14px 16px;
+  white-space: pre-wrap;
+  font-size: 0.96rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--tlu-text);
+}
+
 /* Footer */
 .ep-footer {
   background: linear-gradient(180deg, #0F172A, #111827);

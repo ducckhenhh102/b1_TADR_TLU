@@ -147,14 +147,31 @@ function ListeningPassagePlayer({ passage, transcript, submitted }) {
   );
 }
 
+function parseSignNoticePrompt(prompt) {
+  const cleaned = String(prompt ?? '').replace(/^\[[^\]]+\]\s*/, '').trim();
+  const lines = cleaned.split('\n');
+  const firstLine = (lines[0] || '').trim();
+  const rest = lines.slice(1).join('\n').trim();
+
+  if (rest && /:$/.test(firstLine)) {
+    const header = firstLine.replace(/:$/, '').trim();
+    const isMessage = /EMAIL|MESSAGE|NOTE/i.test(header);
+    return { header, body: rest, variant: isMessage ? 'message' : 'sign' };
+  }
+
+  return { header: 'BIỂN BÁO / THÔNG BÁO', body: cleaned, variant: 'sign' };
+}
+
 function QuestionItem({ question, value, onChange, result, disabled }) {
   const options = Array.isArray(question.optionsJson) ? question.optionsJson : [];
   const isMcq = options.length > 0;
+  const isSignNotice = question.partType === 'READING_PART_2';
+  const signCard = isSignNotice ? parseSignNoticePrompt(question.prompt) : null;
 
   return (
     <div
       style={{
-        padding: '14px',
+        padding: '16px',
         border: `1px solid ${
           result
             ? result.isCorrect
@@ -167,15 +184,31 @@ function QuestionItem({ question, value, onChange, result, disabled }) {
       }}
     >
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '8px', marginBottom: '10px' }}>
-        <div style={{ fontWeight: tokens.typography.weights.semibold, whiteSpace: 'pre-wrap' }}>
-          Câu {question.order}. {question.prompt}
-        </div>
+        {isSignNotice ? (
+          <div style={{ fontWeight: tokens.typography.weights.bold, color: tokens.colors.text }}>
+            Câu {question.order}. Đọc biển báo / thông báo sau và chọn đáp án đúng:
+          </div>
+        ) : (
+          <div style={{ fontWeight: tokens.typography.weights.semibold, whiteSpace: 'pre-wrap' }}>
+            Câu {question.order}. {question.prompt}
+          </div>
+        )}
         {result && (
           <Badge tone={result.isCorrect ? 'success' : 'danger'}>
             {result.isCorrect ? 'Đúng' : 'Sai'}
           </Badge>
         )}
       </div>
+
+      {signCard && (
+        <div
+          className={`ep-sign-card ep-sign-card--${signCard.variant}`}
+          style={{ marginBottom: '14px' }}
+        >
+          <div className="ep-sign-card-header">{signCard.header}</div>
+          <div className="ep-sign-card-body">{signCard.body}</div>
+        </div>
+      )}
 
       {question.mediaUrl && (
         <div style={{ marginBottom: '12px' }}>

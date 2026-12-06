@@ -3,7 +3,7 @@
     "order": 2,
     "slug": "reading",
     "title": "Chặng 2: Đọc hiểu B1 (4 Phần)",
-    "description": "Luyện tập chuyên sâu 4 phần bài thi Đọc hiểu B1 Đại học Thủy Lợi: Ngữ pháp & Từ vựng (Part 1), 50 Biển báo & Thông báo (Part 2), Đọc hiểu đoạn văn 200–250 từ (Part 3) và Đọc điền từ Cloze 10 chỗ trống (Part 4).",
+    "description": "Luyện tập chuyên sâu 4 phần bài thi Đọc hiểu B1 Đại học Thủy Lợi: Ngữ pháp & Từ vựng (Part 1), 65 Biển báo & Thông báo (Part 2 — gồm 50 câu chuẩn PDF + 15 câu mở rộng), Đọc hiểu đoạn văn 200–250 từ (Part 3) và Đọc điền từ Cloze 10 chỗ trống (Part 4).",
     "passThreshold": 70
   },
   "lessons": [
@@ -1004,8 +1004,214 @@
       ]
     },
     {
-      "slug": "stage2-part3-reading-comprehension",
+      "slug": "stage2-part2-set6",
       "order": 7,
+      "type": "READING",
+      "title": "Reading Part 2 – Bộ 6: Biển báo & Thông báo mở rộng (Câu 51–65)",
+      "metadataJson": {
+        "source": "Bổ sung 15 câu Biển báo & Thông báo ngắn theo chuẩn KET & TLU"
+      },
+      "questions": [
+        {
+          "order": 51,
+          "partType": "READING_PART_2",
+          "prompt": "LIBRARY NOTICE:\nBooks borrowed before 15th May must be returned or renewed online by Friday noon to avoid penalty fines.",
+          "optionsJson": [
+            "A. You must pay a fine if you borrow books after Friday.",
+            "B. You can extend your book loan on the internet before Friday noon.",
+            "C. Books cannot be returned after 15th May."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'renewed online' (gia hạn trực tuyến) trước trưa thứ Sáu để tránh bị phạt -> Có thể gia hạn sách qua mạng trước trưa thứ Sáu (B).",
+          "points": 1
+        },
+        {
+          "order": 52,
+          "partType": "READING_PART_2",
+          "prompt": "MUSEUM AUDIO GUIDE:\nIncluded free with your admission ticket today. Please return headsets to the desk before leaving.",
+          "optionsJson": [
+            "A. Visitors have to pay extra for the audio guide.",
+            "B. Headsets can be taken home after the visit.",
+            "C. There is no charge for the audio guide with your entrance ticket."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'Included free with your admission ticket' -> Máy nghe thuyết minh được miễn phí đi kèm vé vào cửa (C).",
+          "points": 1
+        },
+        {
+          "order": 53,
+          "partType": "READING_PART_2",
+          "prompt": "SPECIAL OFFER:\nBuy two cinema tickets on Tuesdays and get a free regular popcorn at the snack bar!",
+          "optionsJson": [
+            "A. Popcorn is half price every Tuesday.",
+            "B. You receive free food if you buy two tickets on Tuesday.",
+            "C. Cinema tickets are cheaper on Tuesdays than other days."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Mua 2 vé vào thứ Ba được tặng bắp rang miễn phí ('free regular popcorn') -> Nhận đồ ăn miễn phí khi mua 2 vé vào thứ Ba (B).",
+          "points": 1
+        },
+        {
+          "order": 54,
+          "partType": "READING_PART_2",
+          "prompt": "SWIMMING POOL:\nChildren under 12 must be accompanied by an adult swimmer over 18 in the deep water area.",
+          "optionsJson": [
+            "A. Children can swim alone anywhere in the pool.",
+            "B. Adults must watch young children from the poolside café.",
+            "C. An adult must swim with children under 12 in deep water."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'accompanied by an adult swimmer' trong khu nước sâu -> Người lớn phải bơi cùng trẻ em dưới 12 tuổi ở khu nước sâu (C).",
+          "points": 1
+        },
+        {
+          "order": 55,
+          "partType": "READING_PART_2",
+          "prompt": "STORE OPENING HOURS:\nMonday - Friday: 9 AM - 8 PM\nWeekends & Holidays: Closed for maintenance until next week.",
+          "optionsJson": [
+            "A. The shop is open every day except holidays.",
+            "B. You cannot shop here on Saturday or Sunday this week.",
+            "C. The shop closes early on Friday evenings."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'Weekends: Closed for maintenance until next week' -> Không thể mua hàng vào thứ Bảy hoặc Chủ Nhật tuần này (B).",
+          "points": 1
+        },
+        {
+          "order": 56,
+          "partType": "READING_PART_2",
+          "prompt": "AIRPORT DEPARTURES:\nPassengers for flight VN234 to Da Nang please proceed to Gate 12 immediately - final boarding call.",
+          "optionsJson": [
+            "A. The plane to Da Nang has already taken off.",
+            "B. Passengers should go to Gate 12 now because the flight is about to depart.",
+            "C. Flight VN234 has been delayed until tomorrow."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'Final boarding call' và 'proceed immediately' -> Hành khách cần ra Cửa 12 ngay lập tức vì máy bay sắp khởi hành (B).",
+          "points": 1
+        },
+        {
+          "order": 57,
+          "partType": "READING_PART_2",
+          "prompt": "HOTEL GYM & SPA:\nKey card access only. Towels available at the reception desk upon request.",
+          "optionsJson": [
+            "A. Anyone from outside can use the gym for free.",
+            "B. Only hotel guests with key cards can enter the gym.",
+            "C. Towels are placed inside the gym lockers."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'Key card access only' -> Chỉ khách có thẻ phòng khách sạn mới vào được phòng tập (B).",
+          "points": 1
+        },
+        {
+          "order": 58,
+          "partType": "READING_PART_2",
+          "prompt": "CAMPING SITE RULES:\nNo open fires permitted anywhere on the campsite after 10 PM. Gas stoves only.",
+          "optionsJson": [
+            "A. You cannot light wood fires late in the evening.",
+            "B. Cooking is completely forbidden after 10 PM.",
+            "C. Gas stoves cannot be used at any time."
+          ],
+          "correctAnswer": "A",
+          "explanation": "'No open fires... after 10 PM' -> Không được đốt lửa trại/lửa củi vào ban đêm muộn (A).",
+          "points": 1
+        },
+        {
+          "order": 59,
+          "partType": "READING_PART_2",
+          "prompt": "CAR RENTAL DESK:\nPlease return car keys to the drop box outside if returning your vehicle after office hours.",
+          "optionsJson": [
+            "A. You cannot return your rental car when the office is closed.",
+            "B. You should leave the keys in the drop box if returning late.",
+            "C. An employee will wait for you outside until midnight."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'Return keys to drop box after office hours' -> Bỏ chìa khóa vào hộp bên ngoài nếu trả xe ngoài giờ làm việc (B).",
+          "points": 1
+        },
+        {
+          "order": 60,
+          "partType": "READING_PART_2",
+          "prompt": "BUS STATION ANNOUNCEMENT:\nRoute 42 buses are diverted via High Street due to roadworks on Bridge Road until Friday.",
+          "optionsJson": [
+            "A. Route 42 buses will take a different route this week.",
+            "B. Route 42 has been cancelled until Friday.",
+            "C. Bridge Road is open to all normal bus traffic."
+          ],
+          "correctAnswer": "A",
+          "explanation": "'Diverted via High Street' (chuyển hướng qua phố High) do sửa đường -> Tuyến xe buýt 42 sẽ đi theo lộ trình khác trong tuần này (A).",
+          "points": 1
+        },
+        {
+          "order": 61,
+          "partType": "READING_PART_2",
+          "prompt": "OFFICE CANTEEN:\nHot lunch served from 11:30 to 14:00. Sandwiches and coffee available all day in the break room.",
+          "optionsJson": [
+            "A. You can buy hot food at 3 PM in the canteen.",
+            "B. Coffee is only served during lunch hours.",
+            "C. Sandwiches can be purchased outside lunch hours."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Bữa trưa nóng phục vụ 11:30–14:00, nhưng bánh mì kẹp và cà phê có cả ngày ('all day') -> Có thể mua bánh mì ngoài giờ ăn trưa (C).",
+          "points": 1
+        },
+        {
+          "order": 62,
+          "partType": "READING_PART_2",
+          "prompt": "TRAIN DELAY NOTICE:\nThe 08:15 express train to Oxford is delayed by approximately 20 minutes due to bad weather.",
+          "optionsJson": [
+            "A. The train to Oxford will arrive 20 minutes earlier than usual.",
+            "B. The 08:15 train will leave later than its scheduled time.",
+            "C. Passengers must take a different train to Oxford."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'Delayed by approximately 20 minutes' -> Chuyến tàu 8:15 sẽ khởi hành muộn hơn giờ quy định (B).",
+          "points": 1
+        },
+        {
+          "order": 63,
+          "partType": "READING_PART_2",
+          "prompt": "PARKING LOT B:\nPermit holders only from Monday to Friday. Free parking for visitors on Saturday and Sunday.",
+          "optionsJson": [
+            "A. Visitors can park here without paying on weekends.",
+            "B. Permit holders must pay to park on Sundays.",
+            "C. No parking is allowed at any time without a permit."
+          ],
+          "correctAnswer": "A",
+          "explanation": "'Free parking for visitors on Saturday and Sunday' -> Khách vãng lai được đỗ xe miễn phí vào cuối tuần (A).",
+          "points": 1
+        },
+        {
+          "order": 64,
+          "partType": "READING_PART_2",
+          "prompt": "DEPARTMENT STORE SALE:\nUp to 50% discount on winter jackets. All sale items are non-refundable.",
+          "optionsJson": [
+            "A. You can return discounted jackets and get your money back.",
+            "B. You cannot get a refund if you purchase a sale jacket.",
+            "C. All clothing items in the store are half price."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'Non-refundable' (không được hoàn tiền) -> Không thể lấy lại tiền khi mua áo khoác giảm giá (B).",
+          "points": 1
+        },
+        {
+          "order": 65,
+          "partType": "READING_PART_2",
+          "prompt": "COMPUTER LAB RULES:\nPlease log out of your student account and turn off the monitor before leaving the laboratory.",
+          "optionsJson": [
+            "A. Students must leave their computers logged in for the next class.",
+            "B. You must sign out and switch off your screen when you finish.",
+            "C. The laboratory supervisor will log out for all students."
+          ],
+          "correctAnswer": "B",
+          "explanation": "'Log out and turn off the monitor' -> Cần đăng xuất và tắt màn hình khi làm xong (B).",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "slug": "stage2-part3-reading-comprehension",
+      "order": 8,
       "type": "READING",
       "title": "Reading Part 3: Đọc hiểu đoạn văn (2 bài đọc mẫu & đề thi thật – 10 câu)",
       "metadataJson": {
@@ -1178,7 +1384,7 @@
     },
     {
       "slug": "stage2-part4-cloze-passages",
-      "order": 8,
+      "order": 9,
       "type": "READING",
       "title": "Reading Part 4: Đọc điền từ Cloze (2 bài × 10 chỗ trống = 20 câu)",
       "metadataJson": {
