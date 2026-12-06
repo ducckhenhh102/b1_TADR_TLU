@@ -182,7 +182,7 @@ export default function Layout({ children }) {
 
             <div className={`ep-user-panel${accountMenuOpen ? ' ep-user-panel--open' : ''}`}>
               {user && (
-                <div className="ep-user-chip">
+                <div className="ep-user-chip" title={user.fullName || user.email}>
                   <span className="ep-avatar ep-avatar--desktop">{initials}</span>
                   <div className="ep-user-meta">
                     <div className="ep-user-name">{user.fullName || user.email}</div>
@@ -197,12 +197,17 @@ export default function Layout({ children }) {
                   {user.role === 'ADMIN' && <Badge tone="info">ADMIN</Badge>}
                 </div>
               )}
-
-              <button type="button" className="ep-logout-btn" onClick={handleLogout}>
-                <NavIcon name="logout" />
-                <span>Đăng xuất</span>
-              </button>
             </div>
+
+            <button
+              type="button"
+              className="ep-logout-btn"
+              onClick={handleLogout}
+              title="Đăng xuất khỏi tài khoản"
+            >
+              <NavIcon name="logout" />
+              <span>Đăng xuất</span>
+            </button>
           </div>
         </div>
       </header>

@@ -362,9 +362,15 @@ a:hover {
   cursor: pointer;
 }
 
-@media (max-width: 1120px) {
+@media (max-width: 1200px) {
+  .ep-brand-sub {
+    display: none;
+  }
   .ep-user-meta {
-    max-width: 105px;
+    display: none;
+  }
+  .ep-user-chip {
+    padding: 4px 8px 4px 4px;
   }
   .ep-nav-link {
     padding: 7px 10px;
@@ -461,6 +467,7 @@ a:hover {
     padding: 8px 10px;
   }
   .ep-user-panel.ep-user-panel--open .ep-user-meta {
+    display: block;
     max-width: 100%;
   }
   .ep-user-panel.ep-user-panel--open .ep-logout-btn {
@@ -480,8 +487,9 @@ a:hover {
   .ep-brand-sub {
     display: none;
   }
-  .ep-mode-btn {
-    padding: 6px 10px;
+  .ep-mode-btn,
+  .ep-logout-btn {
+    padding: 6px 9px;
     font-size: 0.76rem;
   }
 }
