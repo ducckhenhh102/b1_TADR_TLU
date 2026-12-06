@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { Alert, Badge, Button, Card, Modal, ProgressBar, TimerDisplay, apiRequest, tokens } from '@tlu-b1/ui';
+import SignNoticeCard from '../components/SignNoticeCard.jsx';
 
 const SECTION_STEPS = [
   { key: 'LISTENING', label: "1. Nghe (15')", pointsLabel: '20đ' },
@@ -622,18 +623,35 @@ export default function MockExamRunner() {
                             backgroundColor: tokens.colors.surface,
                           }}
                         >
-                          <div
-                            style={{
-                              fontWeight: tokens.typography.weights.semibold,
-                              marginBottom: '10px',
-                              whiteSpace: 'pre-wrap',
-                            }}
-                          >
-                            {q.prompt}{' '}
-                            <span style={{ fontSize: tokens.typography.sizes.xs, color: tokens.colors.muted }}>
-                              ({q.points}đ)
-                            </span>
-                          </div>
+                          {q.partType === 'READING_PART_2' ? (
+                            <>
+                              <div
+                                style={{
+                                  fontWeight: tokens.typography.weights.semibold,
+                                  marginBottom: '8px',
+                                }}
+                              >
+                                Câu {q.order}{' '}
+                                <span style={{ fontSize: tokens.typography.sizes.xs, color: tokens.colors.muted }}>
+                                  ({q.points}đ)
+                                </span>
+                              </div>
+                              <SignNoticeCard prompt={q.prompt} />
+                            </>
+                          ) : (
+                            <div
+                              style={{
+                                fontWeight: tokens.typography.weights.semibold,
+                                marginBottom: '10px',
+                                whiteSpace: 'pre-wrap',
+                              }}
+                            >
+                              {q.prompt}{' '}
+                              <span style={{ fontSize: tokens.typography.sizes.xs, color: tokens.colors.muted }}>
+                                ({q.points}đ)
+                              </span>
+                            </div>
+                          )}
 
                           {q.mediaUrl && (
                             <div style={{ marginBottom: '12px' }}>

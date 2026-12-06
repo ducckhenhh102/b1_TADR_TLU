@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { Alert, Badge, Button, Card, apiRequest, tokens } from '@tlu-b1/ui';
+import SignNoticeCard from '../components/SignNoticeCard.jsx';
 
 function extractOptionValue(option) {
   if (typeof option === 'object' && option !== null) {
@@ -147,30 +148,10 @@ function ListeningPassagePlayer({ passage, transcript, submitted }) {
   );
 }
 
-function parseSignNoticePrompt(prompt) {
-  const cleaned = String(prompt ?? '').replace(/^\[[^\]]+\]\s*/, '').trim();
-  const parts = cleaned.split(/\n---\nQUESTION:\s*/i);
-  const mainText = (parts[0] || '').trim();
-  const questionStem = (parts[1] || '').trim();
-
-  const lines = mainText.split('\n');
-  const firstLine = (lines[0] || '').trim();
-  const rest = lines.slice(1).join('\n').trim();
-
-  if (rest && /:$/.test(firstLine)) {
-    const header = firstLine.replace(/:$/, '').trim();
-    const isMessage = /EMAIL|MESSAGE|NOTE/i.test(header);
-    return { header, body: rest, questionStem, variant: isMessage ? 'message' : 'sign' };
-  }
-
-  return { header: 'BIỂN BÁO / THÔNG BÁO', body: mainText, questionStem, variant: 'sign' };
-}
-
 function QuestionItem({ question, value, onChange, result, disabled }) {
   const options = Array.isArray(question.optionsJson) ? question.optionsJson : [];
   const isMcq = options.length > 0;
   const isSignNotice = question.partType === 'READING_PART_2';
-  const signCard = isSignNotice ? parseSignNoticePrompt(question.prompt) : null;
 
   return (
     <div
@@ -204,29 +185,7 @@ function QuestionItem({ question, value, onChange, result, disabled }) {
         )}
       </div>
 
-      {signCard && (
-        <>
-          <div
-            className={`ep-sign-card ep-sign-card--${signCard.variant}`}
-            style={{ marginBottom: signCard.questionStem ? '10px' : '14px' }}
-          >
-            <div className="ep-sign-card-header">{signCard.header}</div>
-            <div className="ep-sign-card-body">{signCard.body}</div>
-          </div>
-          {signCard.questionStem && (
-            <div
-              style={{
-                fontWeight: tokens.typography.weights.bold,
-                color: tokens.colors.text,
-                marginBottom: '10px',
-                fontSize: '0.95rem',
-              }}
-            >
-              {signCard.questionStem}
-            </div>
-          )}
-        </>
-      )}
+      {isSignNotice && <SignNoticeCard prompt={question.prompt} />}
 
       {question.mediaUrl && (
         <div style={{ marginBottom: '12px' }}>

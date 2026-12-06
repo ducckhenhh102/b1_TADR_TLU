@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Alert, Badge, Button, Card, apiRequest, tokens } from '@tlu-b1/ui';
+import SignNoticeCard from '../components/SignNoticeCard.jsx';
 
 function extractOptionValue(option) {
   if (typeof option === 'object' && option !== null) {
@@ -183,9 +184,13 @@ export default function WrongNotebook() {
                     </div>
                   )}
 
-                  <div style={{ fontWeight: tokens.typography.weights.semibold, marginBottom: '10px', whiteSpace: 'pre-wrap' }}>
-                    {q?.prompt}
-                  </div>
+                  {q?.partType === 'READING_PART_2' ? (
+                    <SignNoticeCard prompt={q?.prompt} />
+                  ) : (
+                    <div style={{ fontWeight: tokens.typography.weights.semibold, marginBottom: '10px', whiteSpace: 'pre-wrap' }}>
+                      {q?.prompt}
+                    </div>
+                  )}
 
                   {options.length > 0 ? (
                     <div style={{ display: 'grid', gap: '6px' }}>
