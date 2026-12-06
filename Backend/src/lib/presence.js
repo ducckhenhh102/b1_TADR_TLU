@@ -51,6 +51,18 @@ export class PresenceStore {
     return changed;
   }
 
+  isOnline(userId) {
+    if (!userId) return false;
+    const entry = this.users.get(userId);
+    if (!entry) return false;
+    if (Date.now() - entry._ts > this.ttlMs) {
+      this.users.delete(userId);
+      this._broadcast();
+      return false;
+    }
+    return true;
+  }
+
   getSnapshot() {
     const list = Array.from(this.users.values())
       .sort((a, b) => b._ts - a._ts)
@@ -72,12 +84,24 @@ export class PresenceStore {
       return;
     }
 
+    const heartbeatTimer = setInterval(() => {
+      try {
+        res.write(': heartbeat\n\n');
+      } catch {
+        cleanup();
+      }
+    }, 25_000);
+
+    if (typeof heartbeatTimer.unref === 'function') {
+      heartbeatTimer.unref();
+    }
+
     const cleanup = () => {
+      clearInterval(heartbeatTimer);
       this.subscribers.delete(res);
     };
 
     res.on?.('close', cleanup);
-    res.req?.on?.('close', cleanup);
   }
 
   _broadcast() {
