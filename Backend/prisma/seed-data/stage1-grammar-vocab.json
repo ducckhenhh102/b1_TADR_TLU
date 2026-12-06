@@ -19,270 +19,308 @@
             "id": 1,
             "unit": "U1",
             "name": "Present Simple Tense",
-            "formula": "S + V(s/es) | S + do/does + not + V | Do/Does + S + V?",
-            "usage": "Diễn tả thói quen, sự thật hiển nhiên, lịch trình cố định (tàu, xe, thời khóa biểu).",
+            "nameVi": "Thì Hiện tại đơn",
+            "formula": "(+) S + V(s/es)  |  (-) S + do/does + not + V  |  (?) Do/Does + S + V?",
+            "usage": "Diễn tả thói quen lặp lại, sự thật hiển nhiên, hoặc lịch trình cố định (tàu, xe, thời khóa biểu).",
             "signals": [
-              "always",
-              "usually",
-              "often",
-              "sometimes",
-              "never",
-              "every day"
+              "always (luôn luôn)",
+              "usually (thường xuyên)",
+              "often (hay)",
+              "sometimes (thỉnh thoảng)",
+              "never (không bao giờ)",
+              "every day (mỗi ngày)"
             ],
             "examples": [
-              "She attends classes every morning.",
-              "Water boils at 100°C."
-            ]
+              "She attends classes every morning. → Cô ấy tham dự lớp học mỗi sáng.",
+              "Water boils at 100°C. → Nước sôi ở 100°C."
+            ],
+            "note": "Ngôi thứ 3 số ít (He / She / It / Danh từ số ít) thêm -s/-es ở câu khẳng định và dùng does / doesn't (khi đã có does/doesn't thì động từ chính giữ nguyên mẫu)."
           },
           {
             "id": 2,
             "unit": "U1",
             "name": "Present Continuous Tense",
-            "formula": "S + am/is/are + V-ing",
-            "usage": "Diễn tả hành động đang diễn ra tại thời điểm nói, hoặc kế hoạch/sự sắp xếp chắc chắn trong tương lai gần (Arrangement).",
+            "nameVi": "Thì Hiện tại tiếp diễn",
+            "formula": "(+) S + am/is/are + V-ing  |  (-) S + am/is/are + not + V-ing",
+            "usage": "Diễn tả hành động đang diễn ra ngay lúc nói, hoặc kế hoạch/lịch hẹn đã sắp xếp chắc chắn trong tương lai gần (Arrangement).",
             "signals": [
-              "now",
-              "at the moment",
-              "Look!",
-              "Listen!",
-              "tomorrow (arrangement)"
+              "now (bây giờ)",
+              "at the moment (ngay lúc này)",
+              "Look! (Nhìn kìa!)",
+              "Listen! (Nghe kìa!)",
+              "tomorrow / tonight (đã hẹn trước)"
             ],
             "examples": [
-              "I am playing football with Sam at 1 p.m. tomorrow.",
-              "Look! The bus is coming."
-            ]
+              "I am playing football with Sam at 1 p.m. tomorrow. → Tôi sẽ đá bóng với Sam lúc 1 giờ chiều mai (đã hẹn trước).",
+              "Look! The bus is coming. → Nhìn kìa! Xe buýt đang tới."
+            ],
+            "note": "Chú ý: Không dùng thì tiếp diễn với các động từ chỉ trạng thái/cảm giác (know, love, like, want, need, believe, understand)."
           },
           {
             "id": 3,
             "unit": "U4",
             "name": "Present Perfect Tense",
-            "formula": "S + have/has + V3/ed",
-            "usage": "Diễn tả hành động bắt đầu trong quá khứ và kéo dài đến hiện tại, hoặc trải nghiệm không rõ thời gian.",
+            "nameVi": "Thì Hiện tại hoàn thành",
+            "formula": "(+) S + have/has + V3/ed  |  (-) S + have/has + not + V3/ed",
+            "usage": "Diễn tả hành động bắt đầu trong quá khứ và còn kéo dài đến hiện tại, hoặc trải nghiệm không nêu rõ mốc thời gian cụ thể.",
             "signals": [
-              "since + mốc thời gian",
-              "for + khoảng thời gian",
-              "already",
-              "yet",
-              "just",
-              "ever",
-              "never"
+              "since + mốc thời gian (từ khi)",
+              "for + khoảng thời gian (trong khoảng)",
+              "already (đã rồi)",
+              "yet (chưa — cuối câu phủ định/hỏi)",
+              "just (vừa mới)",
+              "ever (đã từng)",
+              "never (chưa bao giờ)"
             ],
             "examples": [
-              "My friends have studied English for 15 years.",
-              "She has worked here since 2020."
-            ]
+              "My friends have studied English for 15 years. → Các bạn tôi đã học tiếng Anh được 15 năm.",
+              "She has worked here since 2020. → Cô ấy đã làm việc ở đây từ năm 2020."
+            ],
+            "note": "Phân biệt nhanh: since + mốc thời gian (since 2020, since Monday) ≠ for + khoảng thời gian (for 5 years, for 2 hours). Dùng has với He/She/It, have với I/You/We/They."
           },
           {
             "id": 4,
             "unit": "U2",
             "name": "Past Simple Tense",
-            "formula": "S + V2/ed | S + did + not + V | Did + S + V?",
-            "usage": "Diễn tả hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ, hoặc hành động ngắn chen ngang hành động đang diễn ra.",
+            "nameVi": "Thì Quá khứ đơn",
+            "formula": "(+) S + V2/ed  |  (-) S + did + not + V  |  (?) Did + S + V?",
+            "usage": "Diễn tả hành động đã xảy ra và chấm dứt hoàn toàn trong quá khứ, hoặc hành động ngắn chen ngang một hành động đang diễn ra.",
             "signals": [
-              "yesterday",
-              "last week/year",
-              "... ago",
-              "in 2019"
+              "yesterday (hôm qua)",
+              "last week/month/year (tuần/tháng/năm trước)",
+              "... ago (cách đây ...)",
+              "in 2019 (vào năm 2019)"
             ],
             "examples": [
-              "He went on business yesterday.",
-              "The phone rang while I was cooking."
-            ]
+              "He went on business yesterday. → Hôm qua anh ấy đã đi công tác.",
+              "The phone rang while I was cooking. → Điện thoại reo trong lúc tôi đang nấu ăn."
+            ],
+            "note": "Động từ to be ở quá khứ đơn là was (I/He/She/It) và were (You/We/They). Khi có did/didn't, động từ chính trở về nguyên mẫu không chia."
           },
           {
             "id": 5,
             "unit": "U2",
             "name": "Past Continuous Tense",
-            "formula": "S + was/were + V-ing",
-            "usage": "Diễn tả hành động đang diễn ra tại một thời điểm xác định trong quá khứ, hoặc hành động nền bị một hành động quá khứ đơn chen ngang.",
+            "nameVi": "Thì Quá khứ tiếp diễn",
+            "formula": "(+) S + was/were + V-ing  |  (-) S + was/were + not + V-ing",
+            "usage": "Diễn tả hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ, hoặc hành động nền bị một hành động quá khứ đơn xen ngang.",
             "signals": [
-              "while",
-              "when",
-              "at 8 p.m. yesterday"
+              "while (trong khi + QKTD)",
+              "when (khi + QKĐ)",
+              "at 8 p.m. yesterday (lúc 8 giờ tối qua)"
             ],
             "examples": [
-              "The sun was shining when I woke up this morning.",
-              "While I was doing homework, my mother knocked at the door."
-            ]
+              "The sun was shining when I woke up this morning. → Mặt trời đang chiếu sáng khi tôi thức dậy sáng nay.",
+              "While I was doing homework, my mother knocked at the door. → Trong lúc tôi đang làm bài tập, mẹ tôi gõ cửa."
+            ],
+            "note": "Công thức hay ra thi B1 nhất: S + was/were + V-ing + when + S + V2/ed (hành động đang xảy ra dùng QKTD, hành động bất ngờ chen vào dùng QKĐ)."
           },
           {
             "id": 6,
             "unit": "U7",
             "name": "Past Perfect Tense",
-            "formula": "S + had + V3/ed",
-            "usage": "Diễn tả hành động xảy ra trước một hành động khác trong quá khứ (dùng với before, after, by the time, và khi lùi thì trong câu tường thuật).",
+            "nameVi": "Thì Quá khứ hoàn thành",
+            "formula": "(+) S + had + V3/ed  |  (-) S + had + not (hadn't) + V3/ed",
+            "usage": "Diễn tả hành động đã xảy ra và hoàn tất TRƯỚC một hành động hoặc thời điểm khác trong quá khứ.",
             "signals": [
-              "before",
-              "after",
-              "by the time",
-              "already"
+              "before (trước khi)",
+              "after (sau khi)",
+              "by the time (tính đến lúc)",
+              "already (đã rồi)"
             ],
             "examples": [
-              "Alex said he had studied music for five years.",
-              "When we arrived, the train had already left."
-            ]
+              "Alex said he had studied music for five years. → Alex nói rằng cậu ấy đã học nhạc được 5 năm.",
+              "When we arrived, the train had already left. → Khi chúng tôi đến nơi, tàu đã rời đi rồi."
+            ],
+            "note": "Mẹo nhớ thứ tự: Hành động xảy ra TRƯỚC → Quá khứ hoàn thành (had + V3/ed); hành động xảy ra SAU → Quá khứ đơn (V2/ed)."
           },
           {
             "id": 7,
             "unit": "U5",
             "name": "Future Forms (Will, Be going to & Present Continuous)",
-            "formula": "will + V | am/is/are going to + V | am/is/are + V-ing",
-            "usage": "Will: quyết định tức thì, lời hứa (promise), dự đoán chủ quan (think/expect/hope). Be going to: dự định (intention), dự đoán có bằng chứng hiện tại. Present Continuous: lịch hẹn/sắp xếp cụ thể (arrangement).",
+            "nameVi": "Các dạng Tương lai (Tương lai đơn / Dự định / Lịch hẹn)",
+            "formula": "will + V  |  am/is/are going to + V  |  am/is/are + V-ing",
+            "usage": "Will: quyết định tức thì lúc nói, lời hứa, dự đoán chủ quan. Be going to: dự định sẵn hoặc dự đoán có bằng chứng rõ ràng. Hiện tại tiếp diễn: lịch hẹn đã sắp xếp cụ thể.",
             "signals": [
-              "promise",
-              "expect",
-              "think",
-              "Look at those clouds!",
-              "already planned/booked"
+              "promise (hứa → will)",
+              "think / expect / hope (nghĩ/kỳ vọng → will)",
+              "Look at those clouds! (có bằng chứng → be going to)",
+              "booked / arranged (đã đặt/hẹn → V-ing)"
             ],
             "examples": [
-              "It's OK. I will lend you some.",
-              "Look at those fierce dogs! They are going to attack those cats."
-            ]
+              "It's OK. I will lend you some. → Không sao đâu. Tôi sẽ cho bạn mượn một ít (quyết định ngay lúc nói).",
+              "Look at those fierce dogs! They are going to attack those cats. → Nhìn lũ chó dữ kìa! Chúng sắp tấn công mấy con mèo rồi (có bằng chứng)."
+            ],
+            "note": "Phân biệt nhanh: Thấy think/hope/expect/promise hoặc lời đề nghị giúp đỡ ngay lúc nói → chọn will; thấy dấu hiệu mắt thấy tai nghe ngay trước mặt → chọn be going to."
           },
           {
             "id": 8,
             "unit": "U5",
             "name": "Modal Verbs (must / have to / should / could / may)",
-            "formula": "S + modal + V(bare)",
-            "usage": "must/have to (bắt buộc / necessary), don't have to (không cần thiết / not necessary), mustn't (cấm / forbidden), should/shouldn't (lời khuyên / good idea).",
+            "nameVi": "Động từ khuyết thiếu",
+            "formula": "S + modal verb + V(nguyên mẫu không 'to')",
+            "usage": "must / have to (bắt buộc), don't have to (không cần thiết), mustn't (cấm tuyệt đối), should / shouldn't (nên / không nên — lời khuyên).",
             "signals": [
-              "It's necessary -> have to",
-              "It's not necessary -> don't have to",
-              "It's a good idea -> should"
+              "It's necessary → must / have to (bắt buộc)",
+              "It's not necessary → don't have to (không cần)",
+              "It's forbidden → mustn't (cấm)",
+              "It's a good idea → should (nên)"
             ],
             "examples": [
-              "The children have to wear a uniform.",
-              "You shouldn't drink so much coffee."
-            ]
+              "The children have to wear a uniform. → Học sinh phải mặc đồng phục.",
+              "You shouldn't drink so much coffee. → Bạn không nên uống quá nhiều cà phê."
+            ],
+            "note": "Rất hay nhầm trong đề thi: mustn't = CẤM làm (không được phép) ≠ don't have to = KHÔNG CẦN làm (làm cũng được, không làm cũng không sao)."
           },
           {
             "id": 9,
             "unit": "U7",
             "name": "Direct - Indirect Speech (Reported Speech)",
-            "formula": "S + said (that) / told O (that) + S + V(lùi thì)",
-            "usage": "Tường thuật lại lời nói trực tiếp: đổi ngôi đại từ, lùi 1 thì (HTĐ->QKĐ, HTTD->QKTD, HTHT/QKĐ->QKHT, will->would, can->could), đổi trạng từ thời gian/nơi chốn (today->that day, yesterday->the day before, tomorrow->the next/following day, now->then).",
+            "nameVi": "Câu trực tiếp & Câu tường thuật (Gián tiếp)",
+            "formula": "S + said (that) / told + O + (that) + S + V(lùi 1 thì)",
+            "usage": "Thuật lại lời người khác nói: đổi ngôi đại từ, lùi 1 thì (HTĐ→QKĐ, HTTD→QKTD, HTHT/QKĐ→QKHT, will→would, can→could) và đổi trạng từ thời gian/nơi chốn.",
             "signals": [
-              "said",
-              "told me",
-              "that day",
-              "the following week"
+              "said (nói — không có tân ngữ)",
+              "told + O (kể với ai — bắt buộc có tân ngữ)",
+              "today → that day (hôm đó)",
+              "yesterday → the day before (hôm trước)",
+              "tomorrow → the next/following day (hôm sau)"
             ],
             "examples": [
-              "Mr West said that he was very tired.",
-              "He said that he was flying to Rome the next day."
-            ]
+              "Mr West said that he was very tired. → Ông West nói rằng ông ấy rất mệt.",
+              "He said that he was flying to Rome the next day. → Anh ấy nói rằng hôm sau anh ấy sẽ bay đi Rome."
+            ],
+            "note": "Lưu ý: Phân biệt said (that) (không có người nghe phía sau) với told + người nghe (told me/him/her). Nhớ đổi cả 'now → then' và 'this → that'."
           },
           {
             "id": 10,
             "unit": "U8",
             "name": "First & Second Conditional",
-            "formula": "Loại 1: If + S + V(HTĐ), S + will/can + V (Unless = If ... not) | Loại 2: If + S + V2/ed (were), S + would/could + V",
-            "usage": "Loại 1: điều kiện có thật ở hiện tại/tương lai. Loại 2: điều kiện trái với sự thật ở hiện tại (chú ý đảo khẳng định <-> phủ định khi viết lại từ câu có because/so).",
+            "nameVi": "Câu điều kiện loại 1 & loại 2",
+            "formula": "Loại 1: If + S + V(HTĐ), S + will/can + V  |  Loại 2: If + S + V2/ed (were), S + would/could + V",
+            "usage": "Loại 1: điều kiện có thể xảy ra ở hiện tại/tương lai (Unless = If ... not). Loại 2: giả định trái với sự thật ở hiện tại.",
             "signals": [
-              "If ... not <-> Unless",
-              "because / so (HTĐ) -> If loại 2"
+              "If ... not ↔ Unless (Trừ khi)",
+              "because / so (ở HTĐ) → viết lại If loại 2"
             ],
             "examples": [
-              "Unless she waters these plants, they will die.",
-              "If I had a car, I could take you to the airport."
-            ]
+              "Unless she waters these plants, they will die. → Trừ khi cô ấy tưới nước cho những cái cây này, chúng sẽ chết.",
+              "If I had a car, I could take you to the airport. → Nếu tôi có ô tô (thực tế không có), tôi đã có thể chở bạn ra sân bay."
+            ],
+            "note": "Khi viết lại câu từ thực tế hiện tại (có because/so) sang If loại 2: nhớ ĐẢO thể (khẳng định ↔ phủ định) và dùng 'were' cho mọi chủ ngữ (If I were you...)."
           },
           {
             "id": 11,
             "unit": "U6",
             "name": "used to + V",
-            "formula": "S + used to + V | S + didn't use to + V",
-            "usage": "Diễn tả thói quen hoặc trạng thái từng có trong quá khứ nhưng nay không còn nữa.",
+            "nameVi": "Cấu trúc 'used to' (Thói quen trong quá khứ)",
+            "formula": "(+) S + used to + V  |  (-) S + didn't use to + V  |  (?) Did + S + use to + V?",
+            "usage": "Diễn tả thói quen hoặc trạng thái từng tồn tại thường xuyên trong quá khứ nhưng hiện tại KHÔNG CÒN nữa.",
             "signals": [
-              "when I was young",
-              "in the past",
-              "before"
+              "when I was young (khi tôi còn nhỏ)",
+              "in the past (trong quá khứ)",
+              "no longer / not ... anymore (không còn nữa)"
             ],
             "examples": [
-              "She used to be an artist.",
-              "I used to live in a small village."
-            ]
+              "She used to be an artist. → Cô ấy từng là một họa sĩ (giờ không còn làm nữa).",
+              "I used to live in a small village. → Tôi từng sống ở một ngôi làng nhỏ."
+            ],
+            "note": "Chú ý: Sau didn't và Did phải bỏ 'd' thành 'use to'. Phân biệt: used to + V (đã từng) ≠ be/get used to + V-ing (quen với việc gì)."
           },
           {
             "id": 12,
             "unit": "U6",
             "name": "Verb + V-ing / to + V",
-            "formula": "enjoy/mind/avoid/suggest/succeed in + V-ing | want/decide/hope/plan/manage + to V",
-            "usage": "Phân biệt động từ theo sau bởi danh động từ (V-ing) và động từ nguyên mẫu có 'to' (to V).",
+            "nameVi": "Danh động từ (V-ing) & Động từ nguyên mẫu (to V)",
+            "formula": "Nhóm V-ing: enjoy / mind / avoid / suggest / finish / succeed in + V-ing  |  Nhóm to V: want / decide / hope / plan / manage + to V",
+            "usage": "Xác định đúng dạng động từ theo sau một động từ chính, giới từ hoặc tính từ.",
             "signals": [
-              "enjoy + V-ing",
-              "don't mind + V-ing",
-              "decide + to V",
-              "important + to V"
+              "enjoy / don't mind + V-ing (thích / không ngại)",
+              "giới từ (in, on, of, about, without...) + V-ing",
+              "decide / want / hope + to V",
+              "It's + adj (important/easy) + to V"
             ],
             "examples": [
-              "I don't mind being defeated.",
-              "She decided not to go on with her singing lessons."
-            ]
+              "I don't mind being defeated. → Tôi không ngại bị đánh bại.",
+              "She decided not to go on with her singing lessons. → Cô ấy quyết định không tiếp tục các buổi học hát nữa."
+            ],
+            "note": "Quy tắc vàng: Sau MỌI giới từ (in, on, at, for, of, without, before, after...) luôn cộng V-ing; phủ định của to V là 'not to V'."
           },
           {
             "id": 13,
             "unit": "U1",
-            "name": "Linking Words (and/but/so/because/although/despite/in spite of/however)",
-            "formula": "Although/Even though + S + V | Despite/In spite of + N/V-ing/the fact that S + V",
-            "usage": "Kết nối mệnh đề chỉ nguyên nhân (because/so), tương phản (but/however/although/despite/in spite of) và bổ sung (and).",
+            "name": "Linking Words",
+            "nameVi": "Liên từ nối câu (Nguyên nhân, Kết quả, Tương phản)",
+            "formula": "Although / Even though + S + V  |  Despite / In spite of + Cụm danh từ / V-ing / the fact that S + V",
+            "usage": "Kết nối ý chỉ nguyên nhân (because / because of), kết quả (so), tương phản (but / however / although / despite / in spite of) và bổ sung (and).",
             "signals": [
-              "Although + mệnh đề",
-              "Despite/In spite of + cụm danh từ / V-ing"
+              "Although / Even though (Mặc dù + mệnh đề S+V)",
+              "Despite / In spite of (Mặc dù + N / V-ing)",
+              "Because (Bởi vì + S+V) ≠ Because of (+ N/V-ing)",
+              "However (Tuy nhiên — thường có dấu phẩy)"
             ],
             "examples": [
-              "Although their house is small, they keep it neat.",
-              "Despite their small house, they keep it neat."
-            ]
+              "Although their house is small, they keep it neat. → Mặc dù nhà họ nhỏ, họ vẫn giữ nó gọn gàng.",
+              "Despite their small house, they keep it neat. → Mặc dù ngôi nhà nhỏ của họ, họ vẫn giữ nó gọn gàng."
+            ],
+            "note": "Bẫy hay gặp: Không bao giờ dùng 'Although ... but ...' trong cùng một câu (chỉ chọn 1 trong 2). Sau Despite KHÔNG có 'of', còn In spite BẮT BUỘC có 'of'."
           },
           {
             "id": 14,
             "unit": "U3",
             "name": "Order of Adjectives (OSASCOMP)",
-            "formula": "Opinion - Size - Age - Shape - Color - Origin - Material - Purpose + Noun",
-            "usage": "Mẹo nhớ: 'Ông Sáu Ăn Súp Cua Ông Mập Phì'. Sắp xếp nhiều tính từ đứng trước danh từ theo đúng trật tự chuẩn.",
+            "nameVi": "Trật tự tính từ trước danh từ",
+            "formula": "Opinion (Quan điểm) → Size (Kích cỡ) → Age (Tuổi) → Shape (Hình dáng) → Color (Màu sắc) → Origin (Xuất xứ) → Material (Chất liệu) → Purpose (Mục đích) + Noun",
+            "usage": "Sắp xếp nhiều tính từ cùng bổ nghĩa cho một danh từ theo đúng thứ tự chuẩn tiếng Anh.",
             "signals": [
-              "a/an + Op + S + A + Sh + C + O + M + P + N"
+              "O: nice, expensive, dirty (Quan điểm)",
+              "S: big, small, huge (Kích cỡ)",
+              "A: old, new, modern (Tuổi)",
+              "C: red, brown (Màu sắc)",
+              "M: cotton, leather, diamond (Chất liệu)"
             ],
             "examples": [
-              "a big square brown box",
-              "a wonderful new Italian movie",
-              "dirty old cotton T-shirts"
-            ]
+              "a big square brown box → một chiếc hộp to hình vuông màu nâu (Size → Shape → Color).",
+              "dirty old cotton T-shirts → những chiếc áo phông cotton cũ bẩn (Opinion → Age → Material)."
+            ],
+            "note": "Mẹo nhớ cực nhanh: 'Ông Sáu Ăn Súp Cua Ông Mập Phì' = O - S - A - S - C - O - M - P. Chất liệu (cotton, leather, wood, diamond...) luôn đứng sát danh từ nhất!"
           },
           {
             "id": 15,
             "unit": "U3",
-            "name": "Comparison (So sánh hơn, so sánh nhất, so sánh bằng)",
-            "formula": "S1 + be + adj-er / more adj + than + S2 | S + be + the + adj-est / most adj | S1 + be + (not) as + adj + as + S2",
-            "usage": "Chuyển đổi linh hoạt giữa so sánh hơn, so sánh không bằng và so sánh nhất (No ... is as adj as X <-> X is the most adj / adj-est).",
+            "name": "Comparison",
+            "nameVi": "Câu so sánh (So sánh hơn, So sánh nhất, So sánh bằng)",
+            "formula": "Hơn: adj-er / more adj + than  |  Nhất: the + adj-est / most adj  |  Bằng: (not) as + adj + as",
+            "usage": "So sánh giữa 2 hoặc nhiều đối tượng và chuyển đổi linh hoạt các cấu trúc tương đương trong phần Viết lại câu.",
             "signals": [
-              "than",
-              "as ... as",
-              "the most",
-              "No ... in the world"
+              "than (hơn → so sánh hơn)",
+              "as ... as (bằng / không bằng)",
+              "the ... in the class / world (so sánh nhất)",
+              "No ... is as adj as X ↔ X is the most adj"
             ],
             "examples": [
-              "Bill is the smartest student in the class.",
-              "The seats at the back are not as expensive as the seats at the front."
-            ]
+              "Bill is the smartest student in the class. → Bill là học sinh thông minh nhất lớp.",
+              "The seats at the back are not as expensive as the seats at the front. → Ghế phía sau không đắt bằng ghế phía trước."
+            ],
+            "note": "Bất quy tắc cần thuộc: good → better → the best; bad → worse → the worst; far → farther/further → the farthest/furthest."
           },
           {
             "id": 16,
             "unit": "U3",
             "name": "Relative Pronouns (who / which / where)",
-            "formula": "N(người) + who + V | N(vật) + which + (S) + V | N(nơi chốn) + where + S + V",
-            "usage": "Nối 2 câu thành 1 câu có mệnh đề quan hệ: who thay cho người, which thay cho vật, where thay cho địa điểm (bỏ there/here/in it).",
+            "nameVi": "Đại từ quan hệ (Nối câu với who / which / where)",
+            "formula": "Danh từ (người) + who + V  |  Danh từ (vật) + which + (S) + V  |  Danh từ (nơi chốn) + where + S + V",
+            "usage": "Dùng để nối 2 câu đơn thành 1 câu ghép có mệnh đề quan hệ xác định rõ người, vật hoặc địa điểm.",
             "signals": [
-              "who (người)",
-              "which (vật)",
-              "where (nơi chốn, bỏ there/here)"
+              "who (chỉ người)",
+              "which (chỉ vật / sự việc)",
+              "where (chỉ nơi chốn — nhớ bỏ there / here / in it)"
             ],
             "examples": [
-              "He worked for a woman who used to be an artist.",
-              "This is a very old house where General Giap lived."
-            ]
+              "He worked for a woman who used to be an artist. → Anh ấy từng làm việc cho một người phụ nữ vốn là họa sĩ.",
+              "This is a very old house where General Giap lived. → Đây là ngôi nhà rất cổ nơi Đại tướng Võ Nguyên Giáp từng sống."
+            ],
+            "note": "Lỗi mất điểm hay gặp khi viết lại câu với 'where': Bắt buộc phải XÓA từ chỉ nơi chốn thừa ở câu sau (there / here / in it). Ví dụ: không viết '...where he lived there'."
           }
         ]
       }

@@ -447,13 +447,27 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
             {grammarPoints.map((gp) => (
               <Card
                 key={gp.id}
-                title={`${gp.id}. ${gp.name}`}
+                title={
+                  gp.nameVi
+                    ? `${gp.id}. ${gp.name} (${gp.nameVi})`
+                    : `${gp.id}. ${gp.name}`
+                }
                 actions={gp.unit && <Badge tone="info">{gp.unit}</Badge>}
               >
-                <div style={{ display: 'grid', gap: '8px', fontSize: '0.9rem' }}>
+                <div style={{ display: 'grid', gap: '10px', fontSize: '0.9rem' }}>
                   <div>
                     <strong>Công thức:</strong>{' '}
-                    <code style={{ fontFamily: tokens.typography.monoFamily, backgroundColor: tokens.colors.surfaceMuted, padding: '2px 6px', borderRadius: '4px' }}>
+                    <code
+                      style={{
+                        fontFamily: tokens.typography.monoFamily,
+                        backgroundColor: tokens.colors.surfaceMuted,
+                        padding: '3px 7px',
+                        borderRadius: '6px',
+                        fontSize: '0.84rem',
+                        display: 'inline-block',
+                        marginTop: '2px',
+                      }}
+                    >
                       {gp.formula}
                     </code>
                   </div>
@@ -471,11 +485,36 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
                   {Array.isArray(gp.examples) && gp.examples.length > 0 && (
                     <div>
                       <strong>Ví dụ:</strong>
-                      <ul style={{ margin: '4px 0 0 0', paddingLeft: '18px' }}>
-                        {gp.examples.map((ex, i) => (
-                          <li key={i}>{ex}</li>
-                        ))}
+                      <ul style={{ margin: '4px 0 0 0', paddingLeft: '18px', display: 'grid', gap: '4px' }}>
+                        {gp.examples.map((ex, i) => {
+                          const [enPart, viPart] = String(ex).split(' → ');
+                          return (
+                            <li key={i}>
+                              <span>{enPart}</span>
+                              {viPart && (
+                                <span style={{ color: tokens.colors.muted, fontStyle: 'italic' }}>
+                                  {' '}— {viPart}
+                                </span>
+                              )}
+                            </li>
+                          );
+                        })}
                       </ul>
+                    </div>
+                  )}
+                  {gp.note && (
+                    <div
+                      style={{
+                        padding: '9px 12px',
+                        borderRadius: '10px',
+                        backgroundColor: '#FFFBEB',
+                        border: '1px solid #FDE68A',
+                        color: '#92400E',
+                        fontSize: '0.84rem',
+                        lineHeight: 1.5,
+                      }}
+                    >
+                      <strong>💡 Chú thích:</strong> {gp.note}
                     </div>
                   )}
                 </div>
