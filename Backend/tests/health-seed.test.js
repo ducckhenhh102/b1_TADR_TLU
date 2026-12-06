@@ -42,7 +42,7 @@ describe('Backend foundation: idempotent seed & health endpoints', () => {
         },
       },
     });
-    expect(stage1QuizQuestions).toBe(120);
+    expect(stage1QuizQuestions).toBe(200);
 
     const stage3ListeningQuestions = await prisma.question.count({
       where: {
