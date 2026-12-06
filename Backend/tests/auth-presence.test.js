@@ -313,6 +313,31 @@ describe('Task 4: Auth, Access Control, Protected /assets/* & Real-time Presence
         .set('Cookie', rotatedCookies);
       expect(afterLogoutRefresh.status).toBe(401);
     });
+
+    it('handles concurrent refresh requests atomically (only one succeeds, duplicate fails with 401)', async () => {
+      const email = `${TEST_EMAIL_PREFIX}concurrent-refresh@tlu.edu.vn`;
+      const regRes = await request(app).post('/api/auth/register').send({
+        email,
+        fullName: 'Concurrent Refresh Student',
+        password: 'Password123',
+      });
+      expect(regRes.status).toBe(201);
+      const userId = regRes.body.user.id;
+      const cookies = regRes.headers['set-cookie'];
+
+      const [resA, resB] = await Promise.all([
+        request(app).post('/api/auth/refresh').set('Cookie', cookies),
+        request(app).post('/api/auth/refresh').set('Cookie', cookies),
+      ]);
+
+      const statuses = [resA.status, resB.status].sort((a, b) => a - b);
+      expect(statuses).toEqual([200, 401]);
+
+      const activeTokens = await prisma.refreshToken.count({
+        where: { userId, revokedAt: null },
+      });
+      expect(activeTokens).toBe(1);
+    });
   });
 
   describe('6. PresenceStore unit tests & authorize middleware', () => {

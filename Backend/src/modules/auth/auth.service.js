@@ -46,7 +46,7 @@ export function getTokenMaxAgeMs(token, fallbackMs) {
   return fallbackMs;
 }
 
-async function issueSessionTokens(user) {
+async function issueSessionTokens(user, db = prisma) {
   const accessToken = signAccessToken(user);
   const refreshToken = signRefreshToken(user);
   const decodedRefresh = jwt.decode(refreshToken);
@@ -55,7 +55,7 @@ async function issueSessionTokens(user) {
       ? new Date(decodedRefresh.exp * 1000)
       : new Date(Date.now() + 7 * 24 * 60 * 60 * 1000);
 
-  await prisma.refreshToken.create({
+  await db.refreshToken.create({
     data: {
       userId: user.id,
       tokenHash: hashToken(refreshToken),
@@ -209,12 +209,24 @@ export async function refreshSession(refreshToken) {
     throw new AppError('Account is not active', 403, 'ACCOUNT_INACTIVE');
   }
 
-  await prisma.refreshToken.update({
-    where: { id: storedToken.id },
-    data: { revokedAt: new Date() },
+  const { accessToken, refreshToken: newRefreshToken } = await prisma.$transaction(async (tx) => {
+    const { count } = await tx.refreshToken.updateMany({
+      where: {
+        id: storedToken.id,
+        revokedAt: null,
+      },
+      data: {
+        revokedAt: new Date(),
+      },
+    });
+
+    if (count !== 1) {
+      throw new AppError('Refresh token has been revoked or expired', 401, 'UNAUTHORIZED');
+    }
+
+    return issueSessionTokens(storedToken.user, tx);
   });
 
-  const { accessToken, refreshToken: newRefreshToken } = await issueSessionTokens(storedToken.user);
   return {
     user: sanitizeUser(storedToken.user),
     accessToken,
