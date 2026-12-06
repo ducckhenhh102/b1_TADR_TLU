@@ -128,7 +128,7 @@ function ListeningPassagePlayer({ passage, transcript, submitted }) {
       ) : (
         <div>
           {passage.content && (
-            <p style={{ margin: '0 0 10px 0', fontSize: '0.9rem', color: tokens.colors.muted }}>
+            <p style={{ margin: '0 0 10px 0', fontSize: '0.9rem', color: tokens.colors.muted, whiteSpace: 'pre-wrap', lineHeight: 1.55 }}>
               {passage.content}
             </p>
           )}
