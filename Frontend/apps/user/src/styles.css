@@ -796,6 +796,35 @@ a:hover {
   padding-left: 34px;
 }
 
+/* Compact Multi-Column Option Grids */
+.ep-options-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.ep-options-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ep-options-grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ep-options-grid--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.tlu-option-btn--compact {
+  padding: 8px 11px;
+  font-size: 0.86rem;
+}
+
+.ep-options-grid--3 .tlu-option-btn--compact {
+  justify-content: center;
+  font-weight: 700;
+}
+
 /* Sign & Notice Reading Part 2 Cards */
 .ep-sign-card {
   border-radius: 14px;
@@ -989,6 +1018,12 @@ a:hover {
 
 @media (max-width: 680px) {
   .ep-vocab-list {
+    grid-template-columns: 1fr;
+  }
+  .ep-options-grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ep-options-grid--2 {
     grid-template-columns: 1fr;
   }
 }

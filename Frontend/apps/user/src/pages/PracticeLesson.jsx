@@ -153,10 +153,24 @@ function QuestionItem({ question, value, onChange, result, disabled }) {
   const isMcq = options.length > 0;
   const isSignNotice = question.partType === 'READING_PART_2';
 
+  // Avoid duplicate "Câu 6. Question 6: ..." prefix
+  const cleanPrompt = String(question.prompt ?? '').replace(/^Question\s+\d+\s*:\s*/i, '');
+
+  // Pick compact multi-column grid for Listening Part 1 (A/B/C), Part 2 (A-H), and short-option MCQs
+  const maxOptLen = options.reduce((max, o) => Math.max(max, getOptionLabel(o).length), 0);
+  let optionsGridClass = 'ep-options-grid';
+  if (question.partType === 'LISTENING_PART_2' || options.length >= 6) {
+    optionsGridClass = 'ep-options-grid ep-options-grid--4';
+  } else if (question.partType === 'LISTENING_PART_1' && options.length === 3 && maxOptLen <= 6) {
+    optionsGridClass = 'ep-options-grid ep-options-grid--3';
+  } else if (options.length === 4 && maxOptLen <= 28) {
+    optionsGridClass = 'ep-options-grid ep-options-grid--2';
+  }
+
   return (
     <div
       style={{
-        padding: '16px',
+        padding: question.partType === 'LISTENING_PART_2' ? '12px 14px' : '16px',
         border: `1px solid ${
           result
             ? result.isCorrect
@@ -175,7 +189,7 @@ function QuestionItem({ question, value, onChange, result, disabled }) {
           </div>
         ) : (
           <div style={{ fontWeight: tokens.typography.weights.semibold, whiteSpace: 'pre-wrap' }}>
-            Câu {question.order}. {question.prompt}
+            Câu {question.order}. {cleanPrompt}
           </div>
         )}
         {result && (
@@ -198,7 +212,7 @@ function QuestionItem({ question, value, onChange, result, disabled }) {
       )}
 
       {isMcq ? (
-        <div style={{ display: 'grid', gap: '8px' }}>
+        <div className={optionsGridClass}>
           {options.map((opt, idx) => {
             const optVal = extractOptionValue(opt);
             const label = getOptionLabel(opt);
@@ -207,6 +221,9 @@ function QuestionItem({ question, value, onChange, result, disabled }) {
             const isWrongSelected = result && isSelected && !result.isCorrect;
 
             let cls = 'tlu-option-btn';
+            if (optionsGridClass.includes('--4') || optionsGridClass.includes('--3')) {
+              cls += ' tlu-option-btn--compact';
+            }
             if (result) {
               if (isCorrectOpt) cls += ' tlu-option-btn--correct';
               else if (isWrongSelected) cls += ' tlu-option-btn--wrong';
