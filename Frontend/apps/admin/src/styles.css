@@ -1,0 +1,217 @@
+:root {
+  --tlu-primary: #0B5ED7;
+  --tlu-primary-dark: #084298;
+  --tlu-primary-soft: #EFF6FF;
+  --tlu-accent: #0D9488;
+  --tlu-accent-soft: #F0FDFA;
+  --tlu-success: #15803D;
+  --tlu-success-soft: #F0FDF4;
+  --tlu-warning: #B45309;
+  --tlu-warning-soft: #FFFBEB;
+  --tlu-danger: #B91C1C;
+  --tlu-danger-soft: #FEF2F2;
+  --tlu-bg: #F8FAFC;
+  --tlu-surface: #FFFFFF;
+  --tlu-surface-muted: #F1F5F9;
+  --tlu-border: #E2E8F0;
+  --tlu-text: #0F172A;
+  --tlu-muted: #475569;
+  --tlu-font: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --tlu-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--tlu-bg);
+  color: var(--tlu-text);
+  font-family: var(--tlu-font);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--tlu-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.admin-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  width: 248px;
+  flex-shrink: 0;
+  background-color: #0F172A;
+  color: #F8FAFC;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 16px;
+}
+
+.admin-sidebar__brand {
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  margin-bottom: 16px;
+}
+
+.admin-sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #CBD5E1;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.admin-nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.admin-nav-link--active {
+  background-color: var(--tlu-primary);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.admin-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-topbar {
+  background-color: var(--tlu-surface);
+  border-bottom: 1px solid var(--tlu-border);
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.admin-content {
+  padding: 24px;
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.admin-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.admin-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.admin-input,
+.admin-select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--tlu-border);
+  border-radius: 6px;
+  font-family: var(--tlu-font);
+  font-size: 0.9rem;
+  color: var(--tlu-text);
+  background-color: var(--tlu-surface);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.admin-input:focus,
+.admin-select:focus {
+  outline: none;
+  border-color: var(--tlu-primary);
+  box-shadow: 0 0 0 3px rgba(11, 94, 215, 0.14);
+}
+
+.admin-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--tlu-text);
+}
+
+.admin-live-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  margin-right: 6px;
+}
+
+.admin-live-dot--online {
+  background-color: #16A34A;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.22);
+}
+
+.admin-live-dot--reconnecting {
+  background-color: #D97706;
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.22);
+}
+
+.admin-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.admin-toggle input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--tlu-primary);
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .admin-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .admin-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-shell {
+    flex-direction: column;
+  }
+  .admin-sidebar {
+    width: 100%;
+  }
+  .admin-grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
