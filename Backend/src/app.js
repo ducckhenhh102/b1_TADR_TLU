@@ -15,6 +15,7 @@ import roadmapRoutes from './modules/roadmap/roadmap.routes.js';
 import lessonsRoutes from './modules/lessons/lessons.routes.js';
 import practiceRoutes from './modules/practice/practice.routes.js';
 import speakingRoutes from './modules/speaking/speaking.routes.js';
+import mockExamsRoutes from './modules/mockExams/mockExams.routes.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -66,6 +67,7 @@ export function createApp() {
   app.use('/api/lessons', lessonsRoutes);
   app.use('/api/practice', practiceRoutes);
   app.use('/api/speaking', speakingRoutes);
+  app.use('/api/mock-exams', mockExamsRoutes);
 
   app.use(notFoundHandler);
   app.use(errorHandler);
