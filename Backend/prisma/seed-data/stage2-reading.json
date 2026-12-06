@@ -3,7 +3,7 @@
     "order": 2,
     "slug": "reading",
     "title": "Chặng 2: Đọc hiểu B1 (4 Phần)",
-    "description": "Luyện tập chuyên sâu 4 phần bài thi Đọc hiểu B1 Đại học Thủy Lợi: Ngữ pháp & Từ vựng (Part 1), 65 Biển báo & Thông báo (Part 2 — gồm 50 câu chuẩn PDF + 15 câu mở rộng), Đọc hiểu đoạn văn 200–250 từ (Part 3) và Đọc điền từ Cloze 10 chỗ trống (Part 4).",
+    "description": "Luyện tập chuyên sâu 4 phần bài thi Đọc hiểu B1 Đại học Thủy Lợi: Ngữ pháp & Từ vựng (Part 1 — 30 câu), Biển báo & Thông báo (Part 2 — 70 câu), Đọc hiểu đoạn văn 200–250 từ (Part 3 — 10 câu) và Đọc điền từ Cloze 10 chỗ trống (Part 4 — 3 bài / 30 câu).",
     "passThreshold": 70
   },
   "lessons": [
@@ -11,9 +11,9 @@
       "slug": "stage2-part1-vocab-grammar",
       "order": 1,
       "type": "READING",
-      "title": "Reading Part 1: Trắc nghiệm Ngữ pháp & Từ vựng đề mẫu & đề thi thật (20 câu)",
+      "title": "Reading Part 1: Trắc nghiệm Ngữ pháp & Từ vựng đề mẫu, đề thi thật & B1 Practice (30 câu)",
       "metadataJson": {
-        "source": "B1_Reading Sample Test.pdf Part 1 & Real TLU B1 Exam Photo 1"
+        "source": "B1_Reading Sample Test.pdf Part 1, Real TLU B1 Exam Photo 1 & B1 PRactice.docx"
       },
       "questions": [
         {
@@ -294,6 +294,146 @@
           ],
           "correctAnswer": "C",
           "explanation": "Cụm cố định: 'make a phone call' (gọi điện thoại).",
+          "points": 1
+        },
+        {
+          "order": 21,
+          "partType": "READING_PART_1",
+          "prompt": "When you want to report that you've lost something, you should go to the nearest ______.",
+          "optionsJson": [
+            "A. sports centre",
+            "B. traffic lights",
+            "C. police station",
+            "D. post office"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Khi muốn trình báo bị mất đồ, bạn nên đến đồn cảnh sát gần nhất -> \"police station\".",
+          "points": 1
+        },
+        {
+          "order": 22,
+          "partType": "READING_PART_1",
+          "prompt": "It's so ______. I can't see anything!",
+          "optionsJson": [
+            "A. sunny",
+            "B. cloudy",
+            "C. foggy",
+            "D. windy"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Không thể nhìn thấy gì -> trời nhiều sương mù (\"foggy\").",
+          "points": 1
+        },
+        {
+          "order": 23,
+          "partType": "READING_PART_1",
+          "prompt": "They have four legs and we get wool from them.",
+          "optionsJson": [
+            "A. chickens",
+            "B. elephants",
+            "C. birds",
+            "D. sheep"
+          ],
+          "correctAnswer": "D",
+          "explanation": "Loài vật có 4 chân và cho len (\"wool\") -> con cừu (\"sheep\").",
+          "points": 1
+        },
+        {
+          "order": 24,
+          "partType": "READING_PART_1",
+          "prompt": "I haven't seen The Remix. I don't enjoy watching ______ like that.",
+          "optionsJson": [
+            "A. channels",
+            "B. cartoons",
+            "C. programmes",
+            "D. stages"
+          ],
+          "correctAnswer": "C",
+          "explanation": "The Remix là một chương trình truyền hình -> \"programmes\".",
+          "points": 1
+        },
+        {
+          "order": 25,
+          "partType": "READING_PART_1",
+          "prompt": "Your mother's daughter is your ______.",
+          "optionsJson": [
+            "A. sister",
+            "B. brother",
+            "C. cousin",
+            "D. aunt"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Con gái của mẹ bạn là chị/em gái bạn -> \"sister\".",
+          "points": 1
+        },
+        {
+          "order": 26,
+          "partType": "READING_PART_1",
+          "prompt": "Jack and Nikki walk ______ the beach for three kilometres every morning.",
+          "optionsJson": [
+            "A. along",
+            "B. opposite",
+            "C. outside",
+            "D. between"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đi bộ dọc theo bãi biển -> \"walk along the beach\".",
+          "points": 1
+        },
+        {
+          "order": 27,
+          "partType": "READING_PART_1",
+          "prompt": "Alex ______ the gorilla when it ______ his cap.",
+          "optionsJson": [
+            "A. was feeding/was stealing",
+            "B. fed/was stealing",
+            "C. was feeding/stole",
+            "D. fed/stole"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Hành động đang diễn ra (was feeding - QKTD) bị hành động ngắn chen ngang (stole - QKĐ).",
+          "points": 1
+        },
+        {
+          "order": 28,
+          "partType": "READING_PART_1",
+          "prompt": "I'm happy because you ______ to my house next weekend.",
+          "optionsJson": [
+            "A. going to come",
+            "B. are going to come",
+            "C. go to come",
+            "D. are going come"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cấu trúc dự định tương lai: \"be going to + V\" -> \"are going to come\".",
+          "points": 1
+        },
+        {
+          "order": 29,
+          "partType": "READING_PART_1",
+          "prompt": "I didn't do very ______ in my chemistry test. My teacher wants me to do it again.",
+          "optionsJson": [
+            "A. good",
+            "B. well",
+            "C. bad",
+            "D. badly"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cụm cố định: \"do well (in a test)\" = làm bài tốt (phủ định: didn't do very well).",
+          "points": 1
+        },
+        {
+          "order": 30,
+          "partType": "READING_PART_1",
+          "prompt": "My brother was climbing a mountain when he fell and ______.",
+          "optionsJson": [
+            "A. swam in the sea",
+            "B. took some medicine",
+            "C. broke his leg",
+            "D. wore comfortable shoes"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đang leo núi thì bị ngã và gãy chân -> \"broke his leg\".",
           "points": 1
         }
       ]
@@ -1007,9 +1147,9 @@
       "slug": "stage2-part2-set6",
       "order": 7,
       "type": "READING",
-      "title": "Reading Part 2 – Bộ 6: Biển báo & Thông báo mở rộng (Câu 51–65)",
+      "title": "Reading Part 2 – Bộ 6: Biển báo Đề mẫu TLU & Mở rộng (Câu 51–70)",
       "metadataJson": {
-        "source": "Bổ sung 15 câu Biển báo & Thông báo ngắn theo chuẩn KET & TLU"
+        "source": "B1_Reading Sample Test.pdf Part 2 (Q11-15) & 15 câu mở rộng chuẩn KET/TLU"
       },
       "questions": [
         {
@@ -1206,6 +1346,71 @@
           "correctAnswer": "B",
           "explanation": "'Log out and turn off the monitor' -> Cần đăng xuất và tắt màn hình khi làm xong (B).",
           "points": 1
+        },
+        {
+          "order": 66,
+          "partType": "READING_PART_2",
+          "prompt": "NEW MESSAGE:\nTo: Emily\nFrom: Katie\n\nIf you bring your student card tomorrow, your train ticket will cost less. I've found my card. See you in queue at ticket office.",
+          "optionsJson": [
+            "A. Katie will buy Emily's train ticket for her.",
+            "B. Emily's train ticket will be cheaper than Katie's.",
+            "C. Katie will meet Emily before they get on the train."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'See you in queue at ticket office' -> Katie sẽ gặp Emily ở hàng chờ quầy vé trước khi lên tàu (C).",
+          "points": 1
+        },
+        {
+          "order": 67,
+          "partType": "READING_PART_2",
+          "prompt": "SIGN:\nLOCKERS IN THIS AREA ARE\nRESERVED FOR USE BY\nVISITING TEAM ONLY",
+          "optionsJson": [
+            "A. Anyone who takes part in a swimming competition may use these lockers.",
+            "B. Swimmers from visiting teams needn't pay to use lockers.",
+            "C. Members of the local team can't use these lockers."
+          ],
+          "correctAnswer": "C",
+          "explanation": "'Reserved for use by visiting team only' (chỉ dành cho đội khách) -> Thành viên đội chủ nhà/địa phương không được dùng (C).",
+          "points": 1
+        },
+        {
+          "order": 68,
+          "partType": "READING_PART_2",
+          "prompt": "NOTE:\nPaola,\nDo you want to go to the concert with James tonight? Ring him before six to tell him. He'll go with someone else if he doesn't hear from you by then.\n\nTim",
+          "optionsJson": [
+            "A. Paola won't be able to go to the concert unless she phones James by six.",
+            "B. James wants Paola to find someone to go to the concert with him.",
+            "C. James can no longer go to the concert with Paola at six."
+          ],
+          "correctAnswer": "A",
+          "explanation": "Nếu Paola không gọi trước 6 giờ thì James sẽ đi với người khác -> Paola không thể đi trừ khi gọi cho James trước 6 giờ (A).",
+          "points": 1
+        },
+        {
+          "order": 69,
+          "partType": "READING_PART_2",
+          "prompt": "SIGN:\nEXIT\nTHIS DOOR MAY ONLY BE USED\nBY STAFF AFTER 5 P.M.",
+          "optionsJson": [
+            "A. You must ask a member of staff to unlock this door.",
+            "B. People who work here must leave the building by 5 p.m.",
+            "C. You may use this door in the evening if you work here."
+          ],
+          "correctAnswer": "C",
+          "explanation": "Sau 5 giờ chiều cửa này chỉ dành cho nhân viên -> Bạn có thể dùng cửa vào buổi tối nếu làm việc ở đây (C).",
+          "points": 1
+        },
+        {
+          "order": 70,
+          "partType": "READING_PART_2",
+          "prompt": "NOTE:\nChris,\nI've written this letter to Sam, but I can't find his address. Have you got it? If not, can you ring Mum and ask her? Then please post it.\n\nSarah\n---\nQUESTION: Chris should",
+          "optionsJson": [
+            "A. phone Sam if he doesn't know the address.",
+            "B. send the letter when he has found out the address.",
+            "C. ask Mum to write the address and send the letter."
+          ],
+          "correctAnswer": "B",
+          "explanation": "Sarah nhờ Chris tìm địa chỉ của Sam (hỏi mẹ nếu chưa có) rồi gửi thư ('Then please post it') -> (B).",
+          "points": 1
         }
       ]
     },
@@ -1386,9 +1591,9 @@
       "slug": "stage2-part4-cloze-passages",
       "order": 9,
       "type": "READING",
-      "title": "Reading Part 4: Đọc điền từ Cloze (2 bài × 10 chỗ trống = 20 câu)",
+      "title": "Reading Part 4: Đọc điền từ Cloze (3 bài × 10 chỗ trống = 30 câu)",
       "metadataJson": {
-        "source": "B1_Reading Sample Test.pdf Part 4 & Real TLU B1 Exam Photo 4"
+        "source": "B1_Reading Sample Test.pdf Part 4, Real TLU B1 Exam Photo 4 & B1 PRactice.docx (Pony Express)"
       },
       "passages": [
         {
@@ -1400,6 +1605,11 @@
           "slug": "p4-driest-place-on-earth",
           "title": "Cloze 2: The Driest Place on Earth (Đề thi thật TLU)",
           "content": "The Atacama Desert in Chile is known as the driest place on Earth. It is almost 1,000 kilometers (21) ______ length, lying between the Pacific Ocean and the Andes Mountains. Under a centimeter of rain (22) ______ annually, and the center is so dry that scientists cannot imagine (23) ______ rain in the desert. People seem to lack knowledge about what the desert has to offer, (24) ______ in fact there is plenty to do – from seeing the amazing natural sights to playing golf, one of the more recent activities that attract tourists to the region. However, the most popular activity in this desert is riding a (25) ______, which is called the ship of the desert.\n\nThe climate in this desert is extremely hot and dry. The rainy season is the (26) ______ of all seasons. The sky is cloudless and clear. Here the moisture evaporates faster (27) ______ it accumulates. Days are unbelievably hot. The temperature during the days may soar as high (28) ______ 50 degrees. In (29) ______, the night may be freezing cold with temperatures nearing zero degrees. Have you ever wanted (30) ______ experience some days in this desert?"
+        },
+        {
+          "slug": "p4-pony-express",
+          "title": "Cloze 3: Pony Express (B1 Practice)",
+          "content": "Before 1860 there was no quick way of getting mail (0) [between] the east and the west of the United States. There were no railways at that (26) ______ and most mail was sent by coach. It usually (27) ______ at least 25 days for coaches to (28) ______ the coast. So in 1860 it (29) ______ decided to send mail by 'Pony Express', which was much faster. Riders (30) ______ very fast horses were placed along the route. They were at (31) ______ distances from each other and the mail was handed from one rider to the next. Riders were all (32) ______ to travel between twenty and thirty kilometres (33) ______ day on very bad roads. At each stop two minutes were (34) ______ for exchanging the mail bags, but riders were often held up by awful weather (35) ______ closed the roads. With the invention of the telegraph in 1861, the demand for Pony Express disappeared."
         }
       ],
       "questions": [
@@ -1702,6 +1912,156 @@
           "explanation": "Cấu trúc cố định: 'want + to V' -> 'wanted to experience'.",
           "points": 1,
           "passageSlug": "p4-driest-place-on-earth"
+        },
+        {
+          "order": 21,
+          "partType": "READING_PART_4",
+          "passageSlug": "p4-pony-express",
+          "prompt": "Chỗ trống (26): There were no railways at that (26) ______",
+          "optionsJson": [
+            "A. time",
+            "B. date",
+            "C. age",
+            "D. season"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cụm cố định chỉ thời điểm trong quá khứ: \"at that time\" (vào thời điểm đó).",
+          "points": 1
+        },
+        {
+          "order": 22,
+          "partType": "READING_PART_4",
+          "passageSlug": "p4-pony-express",
+          "prompt": "Chỗ trống (27): It usually (27) ______ at least 25 days for coaches...",
+          "optionsJson": [
+            "A. spent",
+            "B. lasted",
+            "C. took",
+            "D. passed"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cấu trúc mất bao lâu để làm gì: \"It takes/took + thời gian + (for sb) + to V\" -> \"took\".",
+          "points": 1
+        },
+        {
+          "order": 23,
+          "partType": "READING_PART_4",
+          "passageSlug": "p4-pony-express",
+          "prompt": "Chỗ trống (28): ...for coaches to (28) ______ the coast.",
+          "optionsJson": [
+            "A. get",
+            "B. arrive",
+            "C. come",
+            "D. reach"
+          ],
+          "correctAnswer": "D",
+          "explanation": "\"reach + địa điểm\" không cần giới từ (khác với get to / arrive at).",
+          "points": 1
+        },
+        {
+          "order": 24,
+          "partType": "READING_PART_4",
+          "passageSlug": "p4-pony-express",
+          "prompt": "Chỗ trống (29): So in 1860 it (29) ______ decided to send mail by 'Pony Express'",
+          "optionsJson": [
+            "A. had",
+            "B. was",
+            "C. has",
+            "D. is"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Câu bị động quá khứ đơn (có mốc \"in 1860\"): \"it was decided\" (người ta đã quyết định).",
+          "points": 1
+        },
+        {
+          "order": 25,
+          "partType": "READING_PART_4",
+          "passageSlug": "p4-pony-express",
+          "prompt": "Chỗ trống (30): Riders (30) ______ very fast horses were placed along the route.",
+          "optionsJson": [
+            "A. for",
+            "B. off",
+            "C. with",
+            "D. behind"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Những người cưỡi ngựa với những con ngựa rất nhanh -> giới từ \"with\".",
+          "points": 1
+        },
+        {
+          "order": 26,
+          "partType": "READING_PART_4",
+          "passageSlug": "p4-pony-express",
+          "prompt": "Chỗ trống (31): They were at (31) ______ distances from each other",
+          "optionsJson": [
+            "A. like",
+            "B. equal",
+            "C. same",
+            "D. level"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Cụm từ chuẩn: \"at equal distances\" (ở những khoảng cách bằng nhau; \"same\" phải đi với \"the\").",
+          "points": 1
+        },
+        {
+          "order": 27,
+          "partType": "READING_PART_4",
+          "passageSlug": "p4-pony-express",
+          "prompt": "Chỗ trống (32): Riders were all (32) ______ to travel between twenty and thirty kilometres...",
+          "optionsJson": [
+            "A. wished",
+            "B. wanted",
+            "C. expected",
+            "D. hoped"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Cấu trúc bị động \"be expected to V\" = được yêu cầu / kỳ vọng phải làm gì.",
+          "points": 1
+        },
+        {
+          "order": 28,
+          "partType": "READING_PART_4",
+          "passageSlug": "p4-pony-express",
+          "prompt": "Chỗ trống (33): ...between twenty and thirty kilometres (33) ______ day",
+          "optionsJson": [
+            "A. a",
+            "B. one",
+            "C. some",
+            "D. any"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Chỉ tần suất/đơn vị mỗi ngày: \"a day\" (= per day).",
+          "points": 1
+        },
+        {
+          "order": 29,
+          "partType": "READING_PART_4",
+          "passageSlug": "p4-pony-express",
+          "prompt": "Chỗ trống (34): At each stop two minutes were (34) ______ for exchanging the mail bags",
+          "optionsJson": [
+            "A. let",
+            "B. allowed",
+            "C. done",
+            "D. made"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Hai phút được cho phép/dành cho việc đổi túi thư -> \"were allowed\".",
+          "points": 1
+        },
+        {
+          "order": 30,
+          "partType": "READING_PART_4",
+          "passageSlug": "p4-pony-express",
+          "prompt": "Chỗ trống (35): ...held up by awful weather (35) ______ closed the roads.",
+          "optionsJson": [
+            "A. which",
+            "B. where",
+            "C. what",
+            "D. when"
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đại từ quan hệ thay cho danh từ chỉ sự vật (\"awful weather\") làm chủ ngữ -> \"which\".",
+          "points": 1
         }
       ]
     }
