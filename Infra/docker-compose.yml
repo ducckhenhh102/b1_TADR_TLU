@@ -17,5 +17,63 @@ services:
       timeout: 5s
       retries: 10
 
+  api:
+    build:
+      context: ../Backend
+      dockerfile: Dockerfile
+    container_name: tlu-b1-api
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      # Keep NODE_ENV=development for local HTTP gateway so HttpOnly auth cookies work on http://localhost
+      NODE_ENV: ${NODE_ENV:-development}
+      PORT: 4000
+      DATABASE_URL: postgresql://postgres:postgres@postgres:5432/tlu_b1?schema=public
+      CORS_ORIGIN: ${CORS_ORIGIN:-http://localhost,http://localhost:80}
+      JWT_ACCESS_SECRET: ${JWT_ACCESS_SECRET:-tlu-b1-docker-access-secret-key-2026}
+      JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:-tlu-b1-docker-refresh-secret-key-2026}
+      ADMIN_DEFAULT_EMAIL: ${ADMIN_DEFAULT_EMAIL:-admin@tlu.edu.vn}
+      ADMIN_DEFAULT_PASSWORD: ${ADMIN_DEFAULT_PASSWORD:-Admin@123456}
+    volumes:
+      - ../Backend/assets:/app/assets:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:4000/api/health || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+
+  frontend-user:
+    build:
+      context: ../Frontend
+      dockerfile: apps/user/Dockerfile
+    container_name: tlu-b1-frontend-user
+    restart: unless-stopped
+
+  frontend-admin:
+    build:
+      context: ../Frontend
+      dockerfile: apps/admin/Dockerfile
+    container_name: tlu-b1-frontend-admin
+    restart: unless-stopped
+
+  gateway:
+    image: nginx:1.27-alpine
+    container_name: tlu-b1-gateway
+    restart: unless-stopped
+    ports:
+      - "${GATEWAY_PORT:-80}:80"
+    volumes:
+      - ./nginx/gateway.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      api:
+        condition: service_healthy
+      frontend-user:
+        condition: service_started
+      frontend-admin:
+        condition: service_started
+
 volumes:
   tlu_b1_pgdata:
