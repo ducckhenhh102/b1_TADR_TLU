@@ -11,6 +11,10 @@ import { checkDbHealth } from './config/db.js';
 import { authenticate } from './middleware/authenticate.js';
 import { notFoundHandler, errorHandler } from './middleware/errorHandler.js';
 import authRoutes from './modules/auth/auth.routes.js';
+import roadmapRoutes from './modules/roadmap/roadmap.routes.js';
+import lessonsRoutes from './modules/lessons/lessons.routes.js';
+import practiceRoutes from './modules/practice/practice.routes.js';
+import speakingRoutes from './modules/speaking/speaking.routes.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -58,6 +62,10 @@ export function createApp() {
   app.get('/health', healthHandler);
   app.get('/api/health', healthHandler);
   app.use('/api/auth', authRoutes);
+  app.use('/api/roadmap', roadmapRoutes);
+  app.use('/api/lessons', lessonsRoutes);
+  app.use('/api/practice', practiceRoutes);
+  app.use('/api/speaking', speakingRoutes);
 
   app.use(notFoundHandler);
   app.use(errorHandler);
