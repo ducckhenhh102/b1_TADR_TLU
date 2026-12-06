@@ -21,6 +21,7 @@ const STATUS_META = {
 const LOGIN_STATUS_TONE = {
   SUCCESS: 'success',
   FAILED: 'danger',
+  BLOCKED: 'danger',
   BLOCKED_PENDING: 'warning',
   BLOCKED_SUSPENDED: 'danger',
 };

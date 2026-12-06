@@ -67,10 +67,14 @@ function StrictExamAudioPlayer({ attemptId, part }) {
 
   const [playsCompleted, setPlaysCompleted] = useState(() => readStoredPlays(storageKey));
   const [isPlaying, setIsPlaying] = useState(false);
+  const prevStorageKeyRef = useRef(storageKey);
 
   useEffect(() => {
-    setPlaysCompleted(readStoredPlays(storageKey));
-    setIsPlaying(false);
+    if (prevStorageKeyRef.current !== storageKey) {
+      prevStorageKeyRef.current = storageKey;
+      setPlaysCompleted(readStoredPlays(storageKey));
+      setIsPlaying(false);
+    }
   }, [storageKey]);
 
   const exhausted = playsCompleted >= maxPlays;
@@ -125,7 +129,13 @@ function StrictExamAudioPlayer({ attemptId, part }) {
       }}
     >
       {/* Strict exam audio: NO controls attribute (no seek/scrub bar) */}
-      <audio ref={audioRef} src={part.audioUrl} preload="metadata" onEnded={handleEnded} />
+      <audio
+        ref={audioRef}
+        src={part.audioUrl}
+        preload="metadata"
+        onEnded={handleEnded}
+        onError={() => setIsPlaying(false)}
+      />
 
       <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
         <Button
@@ -198,6 +208,8 @@ export default function MockExamRunner() {
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
+  const [examExpired, setExamExpired] = useState(false);
+  const [restartNonce, setRestartNonce] = useState(0);
   const [confirmModalOpen, setConfirmModalOpen] = useState(false);
 
   const clockOffsetRef = useRef(0);
@@ -234,6 +246,7 @@ export default function MockExamRunner() {
     setAnswers(restoredAnswers);
     setDraftText(typeof nextAttempt?.draftText === 'string' ? nextAttempt.draftText : '');
     setRemainingSeconds(computeRemainingFromDeadline(nextAttempt, clockOffsetRef.current));
+    setExamExpired(false);
     setError('');
   }, []);
 
@@ -241,6 +254,7 @@ export default function MockExamRunner() {
     let active = true;
     setLoading(true);
     setError('');
+    setExamExpired(false);
     autoTriggeredKeyRef.current = '';
 
     apiRequest(`/api/mock-exams/${examId}/start`, { method: 'POST' })
@@ -260,7 +274,7 @@ export default function MockExamRunner() {
     return () => {
       active = false;
     };
-  }, [examId, applyServerState]);
+  }, [examId, applyServerState, restartNonce]);
 
   const handleAdvanceOrSubmit = useCallback(async () => {
     const currentAttempt = attemptRef.current;
@@ -295,16 +309,31 @@ export default function MockExamRunner() {
         applyServerState(res.attempt, res.sectionData);
       }
     } catch (err) {
-      setError(err?.message || 'Có lỗi xảy ra khi chuyển phần hoặc nộp bài.');
+      if (
+        (err?.code === 'SECTION_EXPIRED' || err?.code === 'SECTION_LOCKED') &&
+        currentAttempt.currentSection !== 'WRITING'
+      ) {
+        try {
+          const synced = await apiRequest(`/api/mock-exams/${examId}/start`, { method: 'POST' });
+          applyServerState(synced.attempt, synced.sectionData);
+        } catch (syncErr) {
+          setError(syncErr?.message || err?.message || 'Không thể đồng bộ trạng thái bài thi.');
+        }
+      } else if (err?.code === 'SECTION_EXPIRED' && currentAttempt.currentSection === 'WRITING') {
+        setExamExpired(true);
+        setError(err?.message || 'Thời gian làm bài thi thử 75 phút đã kết thúc.');
+      } else {
+        setError(err?.message || 'Có lỗi xảy ra khi chuyển phần hoặc nộp bài.');
+      }
     } finally {
       submittingRef.current = false;
       setSubmitting(false);
     }
-  }, [applyServerState, navigate]);
+  }, [applyServerState, examId, navigate]);
 
   // Countdown tick synced with server deadline + clockOffset
   useEffect(() => {
-    if (!attempt) return undefined;
+    if (!attempt || examExpired) return undefined;
 
     const sectionKey = `${attempt.id}:${attempt.currentSection}`;
 
@@ -320,7 +349,7 @@ export default function MockExamRunner() {
     tick();
     const intervalId = window.setInterval(tick, 1000);
     return () => window.clearInterval(intervalId);
-  }, [attempt, handleAdvanceOrSubmit]);
+  }, [attempt, examExpired, handleAdvanceOrSubmit]);
 
   const currentStepIndex = useMemo(() => {
     const idx = SECTION_STEPS.findIndex((s) => s.key === attempt?.currentSection);
@@ -342,6 +371,30 @@ export default function MockExamRunner() {
     );
   }
 
+  if (examExpired) {
+    return (
+      <Card>
+        <Alert tone="danger" title="Đã hết thời gian làm bài thi thử">
+          {error || 'Thời gian làm bài thi thử 75 phút đã kết thúc nên không thể nộp bài cho lượt thi này.'}
+        </Alert>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '16px' }}>
+          <Button variant="secondary" onClick={() => navigate('/mock-exams')}>
+            Quay về danh sách đề thi
+          </Button>
+          <Button
+            variant="primary"
+            onClick={() => {
+              setExamExpired(false);
+              setRestartNonce((n) => n + 1);
+            }}
+          >
+            Bắt đầu lượt thi mới
+          </Button>
+        </div>
+      </Card>
+    );
+  }
+
   if (!attempt || !sectionData) {
     return (
       <Alert tone="danger" title="Không thể vào phòng thi">
@@ -359,7 +412,7 @@ export default function MockExamRunner() {
       <Card
         style={{
           position: 'sticky',
-          top: '12px',
+          top: '72px',
           zIndex: 20,
           borderColor: tokens.colors.primary,
         }}
@@ -604,7 +657,7 @@ export default function MockExamRunner() {
                   <div
                     style={{
                       position: 'sticky',
-                      top: '150px',
+                      top: '210px',
                       padding: '16px',
                       borderRadius: tokens.radii.sm,
                       backgroundColor: tokens.colors.bg,

@@ -450,4 +450,49 @@ describe('Strict 75-Minute Mock Exam UI (Chặng 5)', () => {
     // Should display 10:00 (600s), NOT 05:00 (which would happen if client clock were used directly)
     expect(screen.getByRole('timer')).toHaveTextContent('10:00');
   });
+
+  it('auto-recovers on 409 SECTION_EXPIRED during LISTENING advance by re-syncing via /start to READING', async () => {
+    const nowMs = Date.now();
+    let startCallCount = 0;
+
+    const fetchMock = vi.fn((url, opts) => {
+      const u = String(url);
+      if (u.includes('/api/mock-exams/exam-1/start') && opts?.method === 'POST') {
+        startCallCount += 1;
+        if (startCallCount === 1) {
+          return mockFetchJson(buildListeningStartPayload(nowMs, 900), 201);
+        }
+        return mockFetchJson(buildReadingSectionPayload(nowMs, 1750), 200);
+      }
+      if (u.includes('/api/mock-exams/attempts/att-mock-1/advance') && opts?.method === 'POST') {
+        return mockFetchJson(
+          { error: { code: 'SECTION_EXPIRED', message: 'Section time has expired.' } },
+          409,
+        );
+      }
+      return mockFetchJson({});
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    render(
+      <MemoryRouter initialEntries={['/mock-exams/exam-1/run']}>
+        <Routes>
+          <Route path="/mock-exams/:examId/run" element={<MockExamRunner />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+
+    await screen.findByText(/Part 1 \(Questions 1–5\)/i);
+
+    fireEvent.click(screen.getByRole('button', { name: /Chuyển sang phần tiếp theo/i }));
+    fireEvent.click(screen.getByRole('button', { name: /Chuyển phần ngay/i }));
+
+    await screen.findByText(/Reading Part 1: Grammar & Vocabulary/i);
+    expect(startCallCount).toBe(2);
+    expect(fetchMock).toHaveBeenCalledWith(
+      '/api/mock-exams/attempts/att-mock-1/advance',
+      expect.objectContaining({ method: 'POST' }),
+    );
+    expect(screen.queryByText(/Section time has expired/i)).not.toBeInTheDocument();
+  });
 });
