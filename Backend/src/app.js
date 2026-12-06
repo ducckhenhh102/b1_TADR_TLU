@@ -8,7 +8,9 @@ import pino from 'pino';
 import pinoHttp from 'pino-http';
 import { env } from './config/env.js';
 import { checkDbHealth } from './config/db.js';
+import { authenticate } from './middleware/authenticate.js';
 import { notFoundHandler, errorHandler } from './middleware/errorHandler.js';
+import authRoutes from './modules/auth/auth.routes.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -22,7 +24,7 @@ export function createApp() {
 
   app.use(
     helmet({
-      crossOriginResourcePolicy: { policy: 'cross-origin' },
+      crossOriginResourcePolicy: { policy: 'same-site' },
     })
   );
 
@@ -42,7 +44,8 @@ export function createApp() {
   app.use(express.urlencoded({ extended: true }));
   app.use(cookieParser());
 
-  app.use('/assets', express.static(path.resolve(__dirname, '../../assets')));
+  const assetsDir = path.resolve(__dirname, '../assets');
+  app.use('/assets', authenticate, express.static(assetsDir));
 
   const healthHandler = async (_req, res) => {
     const dbUp = await checkDbHealth();
@@ -54,6 +57,7 @@ export function createApp() {
 
   app.get('/health', healthHandler);
   app.get('/api/health', healthHandler);
+  app.use('/api/auth', authRoutes);
 
   app.use(notFoundHandler);
   app.use(errorHandler);
