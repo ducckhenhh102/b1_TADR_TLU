@@ -7,6 +7,7 @@ import {
   advanceMockExamSection,
   submitMockExamAttempt,
   getMockExamAttempt,
+  cancelMockExamAttempt,
 } from './mockExams.service.js';
 
 const advanceSchema = z.object({
@@ -67,6 +68,18 @@ router.post('/attempts/:attemptId/submit', async (req, res, next) => {
       attemptId: req.params.attemptId,
       answers: input.answers,
       draftText: input.draftText,
+    });
+    return res.status(200).json(result);
+  } catch (err) {
+    return next(err);
+  }
+});
+
+router.post('/attempts/:attemptId/cancel', async (req, res, next) => {
+  try {
+    const result = await cancelMockExamAttempt({
+      userId: req.user.id,
+      attemptId: req.params.attemptId,
     });
     return res.status(200).json(result);
   } catch (err) {

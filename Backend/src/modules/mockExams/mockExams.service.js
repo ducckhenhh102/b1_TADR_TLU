@@ -573,3 +573,20 @@ export async function getMockExamAttempt({ userId, attemptId }) {
     writingPart2Prompt: graded.writingPart2Prompt,
   };
 }
+
+export async function cancelMockExamAttempt({ userId, attemptId }) {
+  const attempt = await loadOwnedMockAttempt(userId, attemptId);
+
+  if (attempt.submittedAt !== null) {
+    throw new AppError(409, 'ALREADY_SUBMITTED', 'Bài thi đã được nộp, không thể hủy.');
+  }
+
+  await prisma.attempt.delete({
+    where: { id: attempt.id },
+  });
+
+  return {
+    cancelled: true,
+    attemptId: attempt.id,
+  };
+}

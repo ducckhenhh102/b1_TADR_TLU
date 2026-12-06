@@ -217,6 +217,8 @@ export default function MockExamRunner() {
   const [examExpired, setExamExpired] = useState(false);
   const [restartNonce, setRestartNonce] = useState(0);
   const [confirmModalOpen, setConfirmModalOpen] = useState(false);
+  const [cancelModalOpen, setCancelModalOpen] = useState(false);
+  const [cancelling, setCancelling] = useState(false);
 
   const clockOffsetRef = useRef(0);
   const answersRef = useRef(answers);
@@ -369,6 +371,31 @@ export default function MockExamRunner() {
     setAnswers((prev) => ({ ...prev, [questionId]: value }));
   }
 
+  async function handleCancelExam() {
+    if (!attempt || cancelling) return;
+    setCancelling(true);
+    setError('');
+    try {
+      await apiRequest(`/api/mock-exams/attempts/${attempt.id}/cancel`, {
+        method: 'POST',
+      });
+      try {
+        const prefix = `tlu-b1-mock-audio:${attempt.id}:`;
+        Object.keys(window.sessionStorage).forEach((key) => {
+          if (key.startsWith(prefix)) window.sessionStorage.removeItem(key);
+        });
+      } catch {
+        // Ignore sessionStorage errors
+      }
+      navigate('/mock-exams', { replace: true });
+    } catch (err) {
+      setCancelModalOpen(false);
+      setError(err?.message || 'Không thể hủy bài thi lúc này. Vui lòng thử lại.');
+    } finally {
+      setCancelling(false);
+    }
+  }
+
   if (loading) {
     return (
       <div style={{ color: tokens.colors.muted, padding: '24px 0' }}>
@@ -445,12 +472,22 @@ export default function MockExamRunner() {
             </h2>
           </div>
 
-          <TimerDisplay
-            seconds={remainingSeconds}
-            label={`Thời gian còn lại (${SECTION_STEPS[currentStepIndex]?.label})`}
-            warningThreshold={180}
-            dangerThreshold={60}
-          />
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+            <TimerDisplay
+              seconds={remainingSeconds}
+              label={`Thời gian còn lại (${SECTION_STEPS[currentStepIndex]?.label})`}
+              warningThreshold={180}
+              dangerThreshold={60}
+            />
+            <Button
+              variant="danger"
+              size="sm"
+              disabled={submitting || cancelling}
+              onClick={() => setCancelModalOpen(true)}
+            >
+              Hủy bài thi
+            </Button>
+          </div>
         </div>
 
         {/* 3-Step Sequential Stepper (NO back buttons, prior sections locked) */}
@@ -776,14 +813,26 @@ export default function MockExamRunner() {
                   🟢 Đã trả lời · Bấm số câu để nhảy nhanh
                 </div>
 
-                <Button
-                  variant="primary"
-                  style={{ width: '100%' }}
-                  loading={submitting}
-                  onClick={() => setConfirmModalOpen(true)}
-                >
-                  {isWriting ? 'Nộp bài thi →' : 'Chuyển phần tiếp theo →'}
-                </Button>
+                <div style={{ display: 'grid', gap: '8px' }}>
+                  <Button
+                    variant="primary"
+                    style={{ width: '100%' }}
+                    loading={submitting}
+                    disabled={cancelling}
+                    onClick={() => setConfirmModalOpen(true)}
+                  >
+                    {isWriting ? 'Nộp bài thi →' : 'Chuyển phần tiếp theo →'}
+                  </Button>
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    style={{ width: '100%', color: tokens.colors.danger, borderColor: '#FECACA' }}
+                    disabled={submitting || cancelling}
+                    onClick={() => setCancelModalOpen(true)}
+                  >
+                    Hủy bài thi
+                  </Button>
+                </div>
               </Card>
             </aside>
           </div>
@@ -844,6 +893,29 @@ export default function MockExamRunner() {
             <strong>khóa vĩnh viễn</strong> và bạn không thể quay lại chỉnh sửa đáp án.
           </p>
         )}
+      </Modal>
+      <Modal
+        open={cancelModalOpen}
+        onClose={() => !cancelling && setCancelModalOpen(false)}
+        title="Xác nhận hủy bài thi?"
+        footer={
+          <>
+            <Button
+              variant="secondary"
+              disabled={cancelling}
+              onClick={() => setCancelModalOpen(false)}
+            >
+              Tiếp tục làm bài
+            </Button>
+            <Button variant="danger" loading={cancelling} onClick={handleCancelExam}>
+              Xác nhận hủy bài thi
+            </Button>
+          </>
+        }
+      >
+        <p style={{ margin: 0, lineHeight: 1.6 }}>
+          Nếu bạn hủy bài thi ngay bây giờ, toàn bộ câu trả lời và bài viết trong lượt thi này sẽ bị xóa và không được tính điểm. Bạn có chắc chắn muốn hủy không?
+        </p>
       </Modal>
     </div>
   );
