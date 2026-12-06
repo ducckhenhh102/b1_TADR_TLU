@@ -384,6 +384,9 @@ export default function MockExamRunner() {
           <Button
             variant="primary"
             onClick={() => {
+              setLoading(true);
+              setAttempt(null);
+              setSectionData(null);
               setExamExpired(false);
               setRestartNonce((n) => n + 1);
             }}
