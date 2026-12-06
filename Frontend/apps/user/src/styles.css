@@ -1,0 +1,218 @@
+:root {
+  --tlu-primary: #0B5ED7;
+  --tlu-primary-dark: #084298;
+  --tlu-primary-soft: #EFF6FF;
+  --tlu-accent: #0D9488;
+  --tlu-accent-soft: #F0FDFA;
+  --tlu-success: #15803D;
+  --tlu-success-soft: #F0FDF4;
+  --tlu-warning: #B45309;
+  --tlu-warning-soft: #FFFBEB;
+  --tlu-danger: #B91C1C;
+  --tlu-danger-soft: #FEF2F2;
+  --tlu-bg: #F8FAFC;
+  --tlu-surface: #FFFFFF;
+  --tlu-surface-muted: #F1F5F9;
+  --tlu-border: #E2E8F0;
+  --tlu-text: #0F172A;
+  --tlu-muted: #475569;
+  --tlu-font: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --tlu-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--tlu-bg);
+  color: var(--tlu-text);
+  font-family: var(--tlu-font);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--tlu-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.tlu-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+}
+
+.tlu-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.tlu-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.tlu-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.tlu-split-reading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.tlu-input,
+.tlu-textarea,
+.tlu-select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--tlu-border);
+  border-radius: 6px;
+  font-family: var(--tlu-font);
+  font-size: 0.9375rem;
+  color: var(--tlu-text);
+  background-color: var(--tlu-surface);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.tlu-input:focus,
+.tlu-textarea:focus,
+.tlu-select:focus {
+  outline: none;
+  border-color: var(--tlu-primary);
+  box-shadow: 0 0 0 3px rgba(11, 94, 215, 0.14);
+}
+
+.tlu-textarea {
+  resize: vertical;
+  min-height: 220px;
+  line-height: 1.65;
+}
+
+.tlu-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--tlu-text);
+}
+
+.tlu-option-btn {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 10px 14px;
+  border: 1px solid var(--tlu-border);
+  border-radius: 8px;
+  background-color: var(--tlu-surface);
+  color: var(--tlu-text);
+  cursor: pointer;
+  font-family: var(--tlu-font);
+  font-size: 0.9375rem;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.tlu-option-btn:hover {
+  border-color: var(--tlu-primary);
+  background-color: var(--tlu-primary-soft);
+}
+
+.tlu-option-btn--selected {
+  border-color: var(--tlu-primary);
+  background-color: var(--tlu-primary-soft);
+  font-weight: 600;
+}
+
+.tlu-option-btn--correct {
+  border-color: var(--tlu-success);
+  background-color: var(--tlu-success-soft);
+}
+
+.tlu-option-btn--wrong {
+  border-color: var(--tlu-danger);
+  background-color: var(--tlu-danger-soft);
+}
+
+.tlu-tab-bar {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid var(--tlu-border);
+  margin-bottom: 16px;
+}
+
+.tlu-tab-btn {
+  padding: 8px 16px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--tlu-muted);
+  font-family: var(--tlu-font);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tlu-tab-btn--active {
+  color: var(--tlu-primary);
+  border-bottom-color: var(--tlu-primary);
+}
+
+.tlu-flashcard {
+  border: 1px solid var(--tlu-border);
+  border-radius: 12px;
+  padding: 28px 20px;
+  text-align: center;
+  background: var(--tlu-surface);
+  cursor: pointer;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
+}
+
+.tlu-flashcard:hover {
+  transform: translateY(-2px);
+  border-color: var(--tlu-primary);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 900px) {
+  .tlu-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tlu-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tlu-grid-2,
+  .tlu-split-reading {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .tlu-grid-4,
+  .tlu-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
