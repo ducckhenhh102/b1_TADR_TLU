@@ -156,4 +156,35 @@ router.post('/:id/complete', async (req, res, next) => {
   }
 });
 
+router.get('/:id/passages/:passageId/transcript', async (req, res, next) => {
+  try {
+    const { id, passageId } = req.params;
+    const passage = await prisma.passage.findFirst({
+      where: {
+        id: passageId,
+        lesson: {
+          OR: [{ id }, { slug: id }],
+        },
+      },
+      select: {
+        id: true,
+        title: true,
+        transcript: true,
+      },
+    });
+
+    if (!passage) {
+      throw new AppError('Không tìm thấy phần bài nghe này', 404, 'PASSAGE_NOT_FOUND');
+    }
+
+    return res.status(200).json({
+      passageId: passage.id,
+      title: passage.title,
+      transcript: passage.transcript ?? null,
+    });
+  } catch (err) {
+    return next(err);
+  }
+});
+
 export default router;

@@ -19,12 +19,20 @@ function getOptionLabel(option) {
   return String(option ?? '');
 }
 
-function ListeningPassagePlayer({ passage, transcript, submitted }) {
+function ListeningPassagePlayer({ lessonId, passage, transcript, submitted }) {
   const audioRef = useRef(null);
   const [speed, setSpeed] = useState(1);
   const [playCount, setPlayCount] = useState(0);
   const [activeTab, setActiveTab] = useState('audio');
+  const [showInlineTranscript, setShowInlineTranscript] = useState(false);
+  const [fetchedTranscript, setFetchedTranscript] = useState(undefined);
+  const [loadingTranscript, setLoadingTranscript] = useState(false);
+  const [transcriptError, setTranscriptError] = useState('');
 
+  const resolvedTranscript =
+    typeof transcript === 'string' && transcript.trim().length > 0
+      ? transcript
+      : fetchedTranscript;
   const hasTranscript = submitted && typeof transcript === 'string' && transcript.trim().length > 0;
 
   useEffect(() => {
@@ -32,6 +40,29 @@ function ListeningPassagePlayer({ passage, transcript, submitted }) {
       setActiveTab('audio');
     }
   }, [hasTranscript, activeTab]);
+
+  async function handleToggleInlineTranscript() {
+    if (showInlineTranscript) {
+      setShowInlineTranscript(false);
+      return;
+    }
+
+    setShowInlineTranscript(true);
+    if (resolvedTranscript !== undefined || !lessonId) {
+      return;
+    }
+
+    setLoadingTranscript(true);
+    setTranscriptError('');
+    try {
+      const res = await apiRequest(`/api/lessons/${lessonId}/passages/${passage.id}/transcript`);
+      setFetchedTranscript(res?.transcript ?? null);
+    } catch (err) {
+      setTranscriptError(err?.message || 'Không thể tải lời bài nghe.');
+    } finally {
+      setLoadingTranscript(false);
+    }
+  }
 
   function handleSpeedChange(nextSpeed) {
     setSpeed(nextSpeed);
@@ -142,6 +173,44 @@ function ListeningPassagePlayer({ passage, transcript, submitted }) {
               style={{ width: '100%' }}
             />
           )}
+          <div style={{ marginTop: '10px' }}>
+            <Button
+              variant="secondary"
+              size="sm"
+              onClick={handleToggleInlineTranscript}
+              loading={loadingTranscript}
+            >
+              {showInlineTranscript ? '▲ Ẩn lời bài nghe' : '📄 Hiện lời bài nghe (Transcript)'}
+            </Button>
+
+            {showInlineTranscript && !loadingTranscript && (
+              <div
+                style={{
+                  marginTop: '10px',
+                  whiteSpace: 'pre-wrap',
+                  fontSize: '0.89rem',
+                  lineHeight: 1.65,
+                  backgroundColor: tokens.colors.surface,
+                  padding: '12px 14px',
+                  borderRadius: tokens.radii.sm,
+                  border: `1px solid ${tokens.colors.border}`,
+                  maxHeight: '320px',
+                  overflowY: 'auto',
+                  color: tokens.colors.text,
+                }}
+              >
+                {transcriptError ? (
+                  <span style={{ color: tokens.colors.danger }}>{transcriptError}</span>
+                ) : typeof resolvedTranscript === 'string' && resolvedTranscript.trim().length > 0 ? (
+                  resolvedTranscript
+                ) : (
+                  <span style={{ color: tokens.colors.muted }}>
+                    Phần nghe này hiện chưa có lời thoại (transcript) trong bộ tài liệu KET 5 gốc. Các đề KET 6, KET 7 và KET 5 Test 1 Part 1 đều đã có đầy đủ lời bài nghe.
+                  </span>
+                )}
+              </div>
+            )}
+          </div>
         </div>
       )}
     </div>
@@ -911,6 +980,7 @@ export default function PracticeLesson({ lessonId: propLessonId, initialData = n
               return (
                 <section key={passage.id}>
                   <ListeningPassagePlayer
+                    lessonId={lesson.id}
                     passage={passage}
                     transcript={transcript}
                     submitted={Boolean(submission)}
