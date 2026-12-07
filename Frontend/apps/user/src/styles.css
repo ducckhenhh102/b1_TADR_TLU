@@ -82,13 +82,13 @@ a:hover {
 }
 
 .ep-nav-inner {
-  max-width: 1180px;
+  max-width: 1140px;
   margin: 0 auto;
-  padding: 10px 20px;
+  padding: 8px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
+  gap: 12px;
   position: relative;
 }
 
@@ -140,37 +140,32 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  background: var(--tlu-surface-muted);
-  border: 1px solid var(--tlu-border);
-  padding: 4px;
-  border-radius: 14px;
 }
 
 .ep-nav-link {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 7px 13px;
+  gap: 6px;
+  padding: 7px 12px;
   border-radius: 10px;
-  font-size: 0.85rem;
+  font-size: 0.86rem;
   font-weight: 600;
   color: var(--tlu-muted);
   text-decoration: none;
   white-space: nowrap;
-  transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+  transition: background-color 150ms ease, color 150ms ease;
 }
 
 .ep-nav-link:hover {
   color: var(--tlu-text);
-  background: rgba(255, 255, 255, 0.65);
+  background: var(--tlu-surface-muted);
   text-decoration: none;
 }
 
 .ep-nav-link--active {
-  background: #FFFFFF;
+  background: var(--tlu-primary-soft);
   color: var(--tlu-primary);
   font-weight: 700;
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
 }
 
 .ep-nav-link-icon {
@@ -938,8 +933,8 @@ a:hover {
     right: 0;
     z-index: 49;
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 2px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
     background: rgba(255, 255, 255, 0.94);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);

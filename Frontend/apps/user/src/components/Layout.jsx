@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
-import { Badge, useAuth } from '@tlu-b1/ui';
+import { useAuth } from '@tlu-b1/ui';
 import { usePresenceHeartbeat } from '../lib/usePresenceHeartbeat.js';
 
 function NavIcon({ name }) {
@@ -81,9 +81,8 @@ function NavIcon({ name }) {
 const NAV_ITEMS = [
   { to: '/dashboard', label: 'Lộ trình', shortLabel: 'Lộ trình', icon: 'roadmap' },
   { to: '/skills', label: 'Kỹ năng', shortLabel: 'Kỹ năng', icon: 'skills' },
-  { to: '/speaking', label: 'Luyện Nói', shortLabel: 'Luyện Nói', icon: 'speaking' },
-  { to: '/wrong-questions', label: 'Sổ lỗi sai', shortLabel: 'Lỗi sai', icon: 'wrong' },
-  { to: '/mock-exams', label: 'Thi thử 75p', shortLabel: 'Thi thử', icon: 'mock' },
+  { to: '/wrong-questions', label: 'Lỗi sai', shortLabel: 'Lỗi sai', icon: 'wrong' },
+  { to: '/mock-exams', label: 'Thi thử', shortLabel: 'Thi thử', icon: 'mock' },
 ];
 
 function getInitials(fullName, email) {
@@ -132,10 +131,7 @@ export default function Layout({ children }) {
         <div className="ep-nav-inner">
           <Link to="/dashboard" className="ep-brand">
             <span className="ep-brand-mark">B1</span>
-            <div className="ep-brand-text">
-              <div className="ep-brand-title">TLU EnglishPath</div>
-              <div className="ep-brand-sub">Ôn chuẩn đầu ra ĐH Thủy Lợi</div>
-            </div>
+            <span className="ep-brand-title">TLU B1</span>
           </Link>
 
           <nav aria-label="Điều hướng chính" className="ep-nav-pills">
@@ -196,15 +192,7 @@ export default function Layout({ children }) {
                   <span className="ep-avatar ep-avatar--desktop">{initials}</span>
                   <div className="ep-user-meta">
                     <div className="ep-user-name">{user.fullName || user.email}</div>
-                    <div className="ep-user-sub">
-                      {user.role === 'ADMIN'
-                        ? 'Quản trị viên'
-                        : user.studentCode
-                          ? `MSV: ${user.studentCode}`
-                          : 'Sinh viên TLU'}
-                    </div>
                   </div>
-                  {user.role === 'ADMIN' && <Badge tone="info">ADMIN</Badge>}
                 </div>
               )}
             </div>
