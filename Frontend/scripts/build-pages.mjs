@@ -28,11 +28,4 @@ const headersContent = `/admin/*
 `;
 fs.writeFileSync(path.join(outDir, '_headers'), headersContent, 'utf8');
 
-// SPA fallback routing for both /admin/* and /*
-const redirectsContent = `/admin /admin/ 301
-/admin/* /admin/index.html 200
-/* /index.html 200
-`;
-fs.writeFileSync(path.join(outDir, '_redirects'), redirectsContent, 'utf8');
-
-console.log('Cloudflare Pages bundle ready at Frontend/dist/');
+console.log('Cloudflare bundle ready at Frontend/dist/');
