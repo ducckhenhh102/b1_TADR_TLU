@@ -154,16 +154,17 @@ export default function SkillsHub() {
 
       {error && <Alert tone="danger">{error}</Alert>}
 
-      {/* 4 Skill Overview Cards */}
-      <section className="tlu-grid-4" aria-label="Chọn kỹ năng luyện tập">
+      {/* 4 Skill Overview Cards (also act as the skill switcher tabs) */}
+      <section className="tlu-grid-4" role="tablist" aria-label="Chọn kỹ năng luyện tập">
         {skillSummaries.map((skill) => {
           const isSelected = skill.key === activeSkill.key;
           return (
             <button
               key={skill.key}
               type="button"
+              role="tab"
+              aria-selected={isSelected}
               onClick={() => selectSkill(skill.key)}
-              aria-pressed={isSelected}
               className="ep-card-hover"
               style={{
                 textAlign: 'left',
@@ -212,22 +213,6 @@ export default function SkillsHub() {
           );
         })}
       </section>
-
-      {/* Segmented Skill Tabs */}
-      <div className="tlu-tab-bar" role="tablist" aria-label="Chuyển đổi kỹ năng">
-        {skillSummaries.map((skill) => (
-          <button
-            key={skill.key}
-            type="button"
-            role="tab"
-            aria-selected={skill.key === activeSkill.key}
-            className={`tlu-tab-btn${skill.key === activeSkill.key ? ' tlu-tab-btn--active' : ''}`}
-            onClick={() => selectSkill(skill.key)}
-          >
-            {skill.icon} {skill.label} ({skill.total})
-          </button>
-        ))}
-      </div>
 
       {/* Active Skill Lessons */}
       <Card
