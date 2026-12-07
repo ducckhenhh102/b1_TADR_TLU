@@ -423,4 +423,45 @@ describe('User SPA — AuthGate, WritingLetter, Listening Transcript & Speaking 
     await screen.findByText(/Sinh viên A/i);
     expect(screen.queryByRole('link', { name: /Quản lý User/i })).not.toBeInTheDocument();
   });
+
+  it('SpeakingPractice renders Part 1 custom personal info model and Part 2 model answer', async () => {
+    const fetchMock = vi.fn((url) => {
+      if (String(url).includes('/api/speaking/topics')) {
+        return mockFetchJson({
+          id: 'lesson-speaking-1',
+          slug: 'stage4-speaking-10-official-topics',
+          title: 'Luyện Nói B1',
+          topics: [
+            {
+              topicNumber: 1,
+              title: 'Topic No.1: Keep Healthy',
+              part1: ['Name', 'Date of birth'],
+              part2: { prompt: 'Describe an activity you do to keep healthy.', bullets: ['What it is'] },
+              part2ModelAnswer: 'Today I would like to talk about jogging.',
+              part3: ['Unhealthy habits?'],
+              part3ModelAnswer: 'Smoking.',
+            },
+          ],
+        });
+      }
+      return mockFetchJson({});
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    render(
+      <MemoryRouter initialEntries={['/speaking']}>
+        <SpeakingPractice />
+      </MemoryRouter>,
+    );
+
+    await screen.findByText(/Topic No\.1: Keep Healthy/i);
+
+    fireEvent.click(screen.getByRole('button', { name: /Bài mẫu & Điền thông tin Part 1/i }));
+    const nameInput = await screen.findByLabelText(/Họ và tên \(Name\)/i);
+    fireEvent.change(nameInput, { target: { value: 'Tran Van Nam' } });
+    expect(screen.getByTestId('part1-model-preview')).toHaveTextContent(/My name is Tran Van Nam/i);
+
+    fireEvent.click(screen.getByRole('button', { name: /Xem bài mẫu Part 2/i }));
+    expect(await screen.findByText(/Today I would like to talk about jogging\./i)).toBeInTheDocument();
+  });
 });
