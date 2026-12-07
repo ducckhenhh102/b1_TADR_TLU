@@ -78,7 +78,7 @@ export default function AdminLogin() {
 
         {!loading && user && user.role !== 'ADMIN' && (
           <Alert tone="danger" title="Không có quyền truy cập" style={{ marginBottom: '16px' }}>
-            Tài khoản hiện tại ({user.email}) là sinh viên, không có quyền vào trang Quản trị.
+            Tài khoản hiện tại không có quyền truy cập khu vực quản trị.
           </Alert>
         )}
 
@@ -99,7 +99,7 @@ export default function AdminLogin() {
               className="admin-input"
               value={identifier}
               onChange={(e) => setIdentifier(e.target.value)}
-              placeholder="admin@tlu.edu.vn"
+              placeholder="Nhập tài khoản quản trị"
               required
               autoComplete="username"
             />

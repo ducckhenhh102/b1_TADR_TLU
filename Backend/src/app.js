@@ -23,6 +23,7 @@ const __dirname = path.dirname(__filename);
 
 export function createApp() {
   const app = express();
+  app.set('trust proxy', 1);
 
   const logger = pino({
     level: env.NODE_ENV === 'test' ? 'silent' : 'info',

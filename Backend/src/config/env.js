@@ -25,6 +25,7 @@ const envSchema = z.object({
   CORS_ORIGIN: z.string().min(1).default('http://localhost:5173'),
   ADMIN_DEFAULT_EMAIL: z.string().email().default('admin@tlu.edu.vn'),
   ADMIN_DEFAULT_PASSWORD: z.string().min(6).default('Admin@123456'),
+  ADMIN_IP_ALLOWLIST: z.string().default(''),
 });
 
 const parsed = envSchema.safeParse(process.env);

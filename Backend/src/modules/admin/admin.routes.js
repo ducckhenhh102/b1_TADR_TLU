@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { authenticate } from '../../middleware/authenticate.js';
 import { authorize } from '../../middleware/authorize.js';
+import { adminIpAllowlist, adminSecurityHeaders, createRateLimiter } from '../../middleware/rateLimit.js';
 import { presenceStore } from '../../lib/presence.js';
 import {
   listUsersQuerySchema,
@@ -23,7 +24,13 @@ import {
 
 const router = Router();
 
-router.use(authenticate, authorize('ADMIN'));
+const adminLimiter = createRateLimiter({
+  windowMs: 60 * 1000,
+  max: 120,
+  message: 'Quá nhiều yêu cầu quản trị. Vui lòng chậm lại.',
+});
+
+router.use(adminSecurityHeaders, adminIpAllowlist, adminLimiter, authenticate, authorize('ADMIN'));
 
 router.get('/dashboard', async (_req, res, next) => {
   try {
