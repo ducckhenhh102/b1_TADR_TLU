@@ -261,6 +261,33 @@ export default function Layout({ children }) {
             Bám sát đề cương Bộ môn Tiếng Anh ĐHCQ • Nghe – Đọc – Viết – Nói
           </div>
         </div>
+        <div
+          style={{
+            maxWidth: '1140px',
+            margin: '14px auto 0',
+            paddingTop: '14px',
+            borderTop: '1px solid rgba(148, 163, 184, 0.2)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            flexWrap: 'wrap',
+            gap: '8px',
+            fontSize: '0.82rem',
+            color: '#94A3B8',
+          }}
+        >
+          <span>
+            Báo lỗi dịch vụ / Góp ý hỗ trợ:{' '}
+            <a
+              href="https://www.facebook.com/nqd.1002/"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: '#60A5FA', fontWeight: 600 }}
+            >
+              Facebook (nqd.1002)
+            </a>
+          </span>
+        </div>
       </footer>
     </div>
   );
