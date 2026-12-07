@@ -33,6 +33,33 @@ function formatDateTime(iso) {
   return d.toLocaleString('vi-VN');
 }
 
+function getInitials(fullName, email) {
+  const source = (fullName || email || 'U').trim();
+  const parts = source.split(/\s+/).filter(Boolean);
+  if (parts.length >= 2) {
+    return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
+  }
+  return source.slice(0, 2).toUpperCase();
+}
+
+function useIsMobile(breakpoint = 768) {
+  const [isMobile, setIsMobile] = useState(() => {
+    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return false;
+    return window.matchMedia(`(max-width: ${breakpoint}px)`).matches;
+  });
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return undefined;
+    const mq = window.matchMedia(`(max-width: ${breakpoint}px)`);
+    const update = (e) => setIsMobile(e.matches);
+    setIsMobile(mq.matches);
+    mq.addEventListener?.('change', update);
+    return () => mq.removeEventListener?.('change', update);
+  }, [breakpoint]);
+
+  return isMobile;
+}
+
 const INITIAL_CREATE_FORM = {
   fullName: '',
   email: '',
@@ -44,6 +71,7 @@ const INITIAL_CREATE_FORM = {
 
 export default function UsersPage() {
   const { user: currentUser } = useAuth();
+  const isMobile = useIsMobile(768);
 
   const [search, setSearch] = useState('');
   const [statusFilter, setStatusFilter] = useState('');
@@ -419,18 +447,132 @@ export default function UsersPage() {
           </select>
         </div>
 
-        <Table
-          columns={columns}
-          rows={users}
-          rowKey="id"
-          emptyText={loading ? 'Đang tải danh sách người dùng...' : 'Không tìm thấy người dùng phù hợp.'}
-        />
+        {isMobile ? (
+          users.length === 0 ? (
+            <div style={{ padding: '24px 12px', textAlign: 'center', color: tokens.colors.muted, fontSize: tokens.typography.sizes.sm }}>
+              {loading ? 'Đang tải danh sách người dùng...' : 'Không tìm thấy người dùng phù hợp.'}
+            </div>
+          ) : (
+            <div className="admin-user-card-list">
+              {users.map((row) => {
+                const statusMeta = STATUS_META[row.status] || { label: row.status, tone: 'neutral' };
+                const isSelf = currentUser?.id === row.id;
+                const isBusy = busyUserId === row.id;
+                return (
+                  <article key={row.id} className="admin-user-card">
+                    <div className="admin-user-card-header">
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0, flex: 1 }}>
+                        <span className="ep-avatar" style={{ width: '36px', height: '36px', fontSize: '0.78rem' }}>
+                          {getInitials(row.fullName, row.email)}
+                        </span>
+                        <div style={{ minWidth: 0, flex: 1 }}>
+                          <div style={{ fontWeight: 700, fontSize: '0.95rem', color: tokens.colors.text, wordBreak: 'break-word' }}>
+                            {row.fullName}
+                          </div>
+                          <div style={{ fontSize: '0.78rem', color: tokens.colors.muted, wordBreak: 'break-all' }}>
+                            {row.email}
+                          </div>
+                        </div>
+                      </div>
+                      <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', justifyContent: 'flex-end' }}>
+                        <Badge tone={statusMeta.tone}>{statusMeta.label}</Badge>
+                        <Badge tone={row.role === 'ADMIN' ? 'info' : 'neutral'}>
+                          {row.role === 'ADMIN' ? 'ADMIN' : 'SV'}
+                        </Badge>
+                      </div>
+                    </div>
+
+                    <div className="admin-user-card-meta">
+                      <span>
+                        <strong>MSV:</strong> {row.studentCode || '—'}
+                      </span>
+                      <span>
+                        <strong>Đăng nhập:</strong>{' '}
+                        {row.lastLoginAt ? formatDateTime(row.lastLoginAt) : 'Chưa đăng nhập'}
+                      </span>
+                    </div>
+
+                    <div className="admin-user-card-actions">
+                      <Button variant="secondary" size="sm" onClick={() => openUserDetail(row)}>
+                        Chi tiết
+                      </Button>
+
+                      {row.status === 'PENDING' && (
+                        <Button
+                          variant="primary"
+                          size="sm"
+                          disabled={isBusy}
+                          onClick={() => handleStatusChange(row, 'ACTIVE')}
+                        >
+                          Duyệt
+                        </Button>
+                      )}
+
+                      {row.status === 'ACTIVE' && (
+                        <Button
+                          variant="secondary"
+                          size="sm"
+                          disabled={isSelf || isBusy}
+                          onClick={() => handleStatusChange(row, 'SUSPENDED')}
+                        >
+                          Khóa
+                        </Button>
+                      )}
+
+                      {row.status === 'SUSPENDED' && (
+                        <Button
+                          variant="primary"
+                          size="sm"
+                          disabled={isBusy}
+                          onClick={() => handleStatusChange(row, 'ACTIVE')}
+                        >
+                          Kích hoạt
+                        </Button>
+                      )}
+
+                      <Button
+                        variant="ghost"
+                        size="sm"
+                        style={{ border: `1px solid ${tokens.colors.border}` }}
+                        onClick={() => {
+                          setResetTarget(row);
+                          setNewPassword('');
+                          setResetError('');
+                        }}
+                      >
+                        Đặt lại MK
+                      </Button>
+
+                      <Button
+                        variant="danger"
+                        size="sm"
+                        disabled={isSelf || isBusy}
+                        onClick={() => setDeleteTarget(row)}
+                      >
+                        Xóa
+                      </Button>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          )
+        ) : (
+          <Table
+            columns={columns}
+            rows={users}
+            rowKey="id"
+            emptyText={loading ? 'Đang tải danh sách người dùng...' : 'Không tìm thấy người dùng phù hợp.'}
+          />
+        )}
 
         <div
           style={{
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
+            flexWrap: 'wrap',
+            gap: '10px',
             marginTop: '16px',
             fontSize: tokens.typography.sizes.sm,
             color: tokens.colors.muted,
