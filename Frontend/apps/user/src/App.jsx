@@ -12,6 +12,7 @@ import WrongNotebook from './pages/WrongNotebook.jsx';
 import MockExamList from './pages/MockExamList.jsx';
 import MockExamRunner from './pages/MockExamRunner.jsx';
 import MockExamResult from './pages/MockExamResult.jsx';
+import SkillsHub from './pages/SkillsHub.jsx';
 
 function LessonDispatcher() {
   const { lessonId } = useParams();
@@ -85,6 +86,14 @@ export function AppRoutes() {
           element={
             <ProtectedPage>
               <Dashboard />
+            </ProtectedPage>
+          }
+        />
+        <Route
+          path="/skills"
+          element={
+            <ProtectedPage>
+              <SkillsHub />
             </ProtectedPage>
           }
         />

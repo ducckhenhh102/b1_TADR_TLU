@@ -464,4 +464,63 @@ describe('User SPA — AuthGate, WritingLetter, Listening Transcript & Speaking 
     fireEvent.click(screen.getByRole('button', { name: /Xem bài mẫu Part 2/i }));
     expect(await screen.findByText(/Today I would like to talk about jogging\./i)).toBeInTheDocument();
   });
+
+  it('shows Kỹ năng nav link and SkillsHub filters Listening, Speaking, Reading, and Writing lessons', async () => {
+    const fetchMock = vi.fn((url) => {
+      const u = String(url);
+      if (u.includes('/api/auth/me')) {
+        return mockFetchJson({
+          user: { id: 'u-1', email: 'sv@tlu.edu.vn', fullName: 'Sinh viên B', role: 'USER', status: 'ACTIVE' },
+        });
+      }
+      if (u.includes('/api/roadmap')) {
+        return mockFetchJson({
+          stages: [
+            {
+              order: 2,
+              title: 'Chặng 2',
+              lessons: [
+                { id: 'r-1', type: 'READING', title: 'Đọc hiểu Part 2: Biển báo', questionCount: 50, progress: { status: 'NOT_STARTED', bestScore: 0, attemptsCount: 0 } },
+              ],
+            },
+            {
+              order: 3,
+              title: 'Chặng 3',
+              lessons: [
+                { id: 'l-1', type: 'LISTENING', title: 'Nghe KET 5 - Test 1', questionCount: 25, progress: { status: 'COMPLETED', bestScore: 88, attemptsCount: 2 } },
+              ],
+            },
+            {
+              order: 4,
+              title: 'Chặng 4',
+              lessons: [
+                { id: 'w-1', type: 'WRITING_LETTER', title: 'Viết thư B1 (80-100 từ)', questionCount: 0, progress: { status: 'NOT_STARTED', bestScore: 0, attemptsCount: 0 } },
+                { id: 's-1', type: 'SPEAKING', title: 'Luyện Nói 10 chủ đề', questionCount: 10, progress: { status: 'NOT_STARTED', bestScore: 0, attemptsCount: 0 } },
+              ],
+            },
+          ],
+        });
+      }
+      return mockFetchJson({});
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    render(
+      <MemoryRouter initialEntries={['/skills']}>
+        <AppRoutes />
+      </MemoryRouter>,
+    );
+
+    expect(await screen.findByRole('link', { name: /Kỹ năng/i })).toBeInTheDocument();
+    expect(await screen.findByText(/Nghe KET 5 - Test 1/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('tab', { name: /Đọc hiểu/i }));
+    expect(await screen.findByText(/Đọc hiểu Part 2: Biển báo/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('tab', { name: /Luyện Viết/i }));
+    expect(await screen.findByText(/Viết thư B1 \(80-100 từ\)/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('tab', { name: /Luyện Nói/i }));
+    expect(await screen.findByText(/Bài mẫu Part 1 có phần thay thông tin của bạn/i)).toBeInTheDocument();
+  });
 });

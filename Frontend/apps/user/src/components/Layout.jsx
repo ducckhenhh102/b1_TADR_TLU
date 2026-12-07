@@ -25,6 +25,15 @@ function NavIcon({ name }) {
           <path d="M15 6v15" />
         </svg>
       );
+    case 'skills':
+      return (
+        <svg {...props}>
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" />
+        </svg>
+      );
     case 'speaking':
       return (
         <svg {...props}>
@@ -71,9 +80,10 @@ function NavIcon({ name }) {
 
 const NAV_ITEMS = [
   { to: '/dashboard', label: 'Lộ trình', shortLabel: 'Lộ trình', icon: 'roadmap' },
-  { to: '/speaking', label: 'Luyện Nói B1', shortLabel: 'Luyện Nói', icon: 'speaking' },
+  { to: '/skills', label: 'Kỹ năng', shortLabel: 'Kỹ năng', icon: 'skills' },
+  { to: '/speaking', label: 'Luyện Nói', shortLabel: 'Luyện Nói', icon: 'speaking' },
   { to: '/wrong-questions', label: 'Sổ lỗi sai', shortLabel: 'Lỗi sai', icon: 'wrong' },
-  { to: '/mock-exams', label: 'Thi thử 75 phút', shortLabel: 'Thi thử', icon: 'mock' },
+  { to: '/mock-exams', label: 'Thi thử 75p', shortLabel: 'Thi thử', icon: 'mock' },
 ];
 
 function getInitials(fullName, email) {
