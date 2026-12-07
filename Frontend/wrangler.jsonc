@@ -1,0 +1,12 @@
+{
+  "name": "tlu-b1-web",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "BACKEND_URL": "https://b1-tadr-tlu-1.onrender.com"
+  }
+}
