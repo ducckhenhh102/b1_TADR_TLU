@@ -111,32 +111,6 @@ export default function Dashboard() {
                 ▶ {nextStage ? `Tiếp tục: Chặng ${nextStage.order}` : 'Bắt đầu ôn tập'} →
               </Button>
             </Link>
-            <Link to="/mock-exams">
-              <Button
-                variant="secondary"
-                size="md"
-                style={{
-                  background: 'rgba(255, 255, 255, 0.14)',
-                  color: '#FFFFFF',
-                  border: '1px solid rgba(255, 255, 255, 0.22)',
-                }}
-              >
-                📝 Phòng thi thử 75 phút
-              </Button>
-            </Link>
-            <Link to="/speaking">
-              <Button
-                variant="secondary"
-                size="md"
-                style={{
-                  background: 'rgba(255, 255, 255, 0.1)',
-                  color: '#E2E8F0',
-                  border: '1px solid rgba(255, 255, 255, 0.16)',
-                }}
-              >
-                🎙️ Luyện Nói 10 chủ đề
-              </Button>
-            </Link>
           </div>
         </div>
 
