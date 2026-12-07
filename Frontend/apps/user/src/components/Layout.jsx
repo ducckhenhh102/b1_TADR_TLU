@@ -151,9 +151,12 @@ export default function Layout({ children }) {
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       <header className="ep-nav" ref={headerRef}>
         <div className="ep-nav-inner">
-          <Link to="/dashboard" className="ep-brand">
-            <span className="ep-brand-mark">B1</span>
-            <span className="ep-brand-title">TLU B1</span>
+          <Link to="/dashboard" className="ep-brand" aria-label="Đại học Thủy Lợi — Ôn thi B1">
+            <img
+              src={`${import.meta.env.BASE_URL}tlu-logo-full.webp`}
+              alt="Logo Đại học Thủy Lợi (TLU)"
+              className="ep-brand-logo"
+            />
           </Link>
 
           <button
@@ -240,7 +243,18 @@ export default function Layout({ children }) {
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: '#FFFFFF', fontWeight: 700 }}>
-            <span className="ep-brand-mark" style={{ width: '28px', height: '28px', fontSize: '0.72rem' }}>B1</span>
+            <img
+              src={`${import.meta.env.BASE_URL}tlu-logo-badge.webp`}
+              alt="Logo TLU"
+              style={{
+                width: '32px',
+                height: '32px',
+                borderRadius: '9999px',
+                backgroundColor: '#FFFFFF',
+                padding: '2px',
+                objectFit: 'contain',
+              }}
+            />
             <span>Ôn thi Chuẩn đầu ra Tiếng Anh B1 — Đại học Thủy Lợi (TLU)</span>
           </div>
           <div style={{ color: '#94A3B8' }}>

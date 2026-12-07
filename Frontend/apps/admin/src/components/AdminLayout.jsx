@@ -136,9 +136,13 @@ export default function AdminLayout({ children }) {
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       <header className="ep-nav" ref={headerRef}>
         <div className="ep-nav-inner">
-          <Link to="/" className="ep-brand">
-            <span className="ep-brand-mark">AD</span>
-            <span className="ep-brand-title">TLU B1 Admin</span>
+          <Link to="/" className="ep-brand" aria-label="TLU B1 Admin">
+            <img
+              src={`${import.meta.env.BASE_URL}tlu-logo-full.webp`}
+              alt="Logo Đại học Thủy Lợi (TLU)"
+              className="ep-brand-logo"
+            />
+            <Badge tone="info">Admin</Badge>
           </Link>
 
           <button
