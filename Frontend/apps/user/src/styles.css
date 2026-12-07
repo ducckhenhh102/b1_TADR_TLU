@@ -38,6 +38,7 @@ html,
 body {
   margin: 0;
   padding: 0;
+  overflow-x: clip;
   background:
     radial-gradient(at 0% 0%, rgba(79, 70, 229, 0.06) 0, transparent 48%),
     radial-gradient(at 100% 0%, rgba(14, 165, 233, 0.05) 0, transparent 48%),
@@ -318,6 +319,32 @@ a:hover {
 .ep-hero--center {
   text-align: center;
   padding: 48px 32px;
+}
+
+.ep-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: center;
+}
+
+.ep-exam-sticky {
+  position: sticky;
+  top: 72px;
+  z-index: 20;
+}
+
+.ep-stepper-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ep-reading-passage-pane {
+  position: sticky;
+  top: 210px;
+  max-height: 70vh;
+  overflow-y: auto;
 }
 
 .ep-hero-pill {
@@ -1014,6 +1041,32 @@ a:hover {
   .ep-exam-sidebar {
     position: static;
   }
+  .ep-reading-passage-pane {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+
+@media (max-width: 768px) {
+  .ep-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .ep-hero-ring {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: left !important;
+  }
+  .ep-exam-sticky {
+    position: static;
+  }
+  .ep-stepper-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
 }
 
 @media (max-width: 680px) {
@@ -1026,9 +1079,33 @@ a:hover {
   .ep-options-grid--2 {
     grid-template-columns: 1fr;
   }
+  .tlu-tab-bar {
+    display: flex;
+    width: 100%;
+  }
+  .tlu-tab-btn {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 8px 10px;
+    font-size: 0.82rem;
+  }
+  .tlu-input,
+  .tlu-textarea,
+  .tlu-select {
+    font-size: 16px;
+  }
 }
 
 @media (max-width: 560px) {
+  .tlu-container {
+    padding: 16px 12px 28px;
+  }
+  .ep-main-with-bottom-nav {
+    padding-bottom: 88px;
+  }
+  .tlu-card {
+    padding: 15px !important;
+  }
   .ep-brand-sub {
     display: none;
   }
@@ -1042,6 +1119,43 @@ a:hover {
     grid-template-columns: 1fr;
   }
   .ep-hero {
-    padding: 28px 20px;
+    padding: 22px 16px;
+    border-radius: 16px;
+  }
+  .ep-hero h1 {
+    font-size: 1.4rem !important;
+  }
+  .ep-hero--center {
+    padding: 28px 18px;
+  }
+  .ep-timeline {
+    padding-left: 20px;
+  }
+  .ep-tl-dot {
+    left: -20px;
+    width: 14px;
+    height: 14px;
+    top: 20px;
+  }
+  .tlu-flashcard {
+    padding: 24px 16px;
+    min-height: 180px;
+  }
+  .ep-vocab-stage {
+    padding: 14px 12px;
+  }
+  .ep-vocab-meaning {
+    padding-left: 0;
+  }
+  .ep-qgrid {
+    gap: 6px;
+  }
+  .ep-qbtn {
+    height: 34px;
+    font-size: 0.78rem;
+  }
+  .tlu-option-btn {
+    padding: 10px 12px;
+    font-size: 0.88rem;
   }
 }

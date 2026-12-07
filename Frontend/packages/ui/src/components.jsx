@@ -108,11 +108,12 @@ export function Button({
   );
 }
 
-export function Card({ title, subtitle, actions, children, style, ...rest }) {
+export function Card({ title, subtitle, actions, children, className, style, ...rest }) {
   const hasHeader = title || subtitle || actions;
 
   return (
     <section
+      className={className ? `tlu-card ${className}` : 'tlu-card'}
       style={{
         backgroundColor: tokens.colors.surface,
         border: `1px solid ${tokens.colors.border}`,
@@ -121,6 +122,7 @@ export function Card({ title, subtitle, actions, children, style, ...rest }) {
         padding: tokens.spacing.lg,
         fontFamily: tokens.typography.fontFamily,
         color: tokens.colors.text,
+        minWidth: 0,
         ...style,
       }}
       {...rest}
@@ -131,11 +133,12 @@ export function Card({ title, subtitle, actions, children, style, ...rest }) {
             display: 'flex',
             alignItems: 'flex-start',
             justifyContent: 'space-between',
+            flexWrap: 'wrap',
             gap: tokens.spacing.md,
             marginBottom: children ? tokens.spacing.md : 0,
           }}
         >
-          <div>
+          <div style={{ minWidth: 0, flex: '1 1 200px' }}>
             {title && (
               <h3
                 style={{
@@ -143,6 +146,7 @@ export function Card({ title, subtitle, actions, children, style, ...rest }) {
                   fontSize: tokens.typography.sizes.lg,
                   fontWeight: tokens.typography.weights.semibold,
                   color: tokens.colors.text,
+                  wordBreak: 'break-word',
                 }}
               >
                 {title}
@@ -160,7 +164,7 @@ export function Card({ title, subtitle, actions, children, style, ...rest }) {
               </p>
             )}
           </div>
-          {actions && <div style={{ flexShrink: 0 }}>{actions}</div>}
+          {actions && <div style={{ flexShrink: 0, maxWidth: '100%' }}>{actions}</div>}
         </header>
       )}
       {children}
@@ -380,6 +384,9 @@ export function Modal({ open, onClose, title, children, footer, style }) {
         style={{
           width: '100%',
           maxWidth: '520px',
+          maxHeight: '90vh',
+          display: 'flex',
+          flexDirection: 'column',
           backgroundColor: tokens.colors.surface,
           borderRadius: tokens.radii.md,
           boxShadow: tokens.shadows.lg,
@@ -396,8 +403,10 @@ export function Modal({ open, onClose, title, children, footer, style }) {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
+              gap: tokens.spacing.sm,
               padding: `${tokens.spacing.md} ${tokens.spacing.lg}`,
               borderBottom: `1px solid ${tokens.colors.border}`,
+              flexShrink: 0,
             }}
           >
             {title ? (
@@ -434,16 +443,18 @@ export function Modal({ open, onClose, title, children, footer, style }) {
             )}
           </div>
         )}
-        <div style={{ padding: tokens.spacing.lg }}>{children}</div>
+        <div style={{ padding: tokens.spacing.lg, overflowY: 'auto', flex: '1 1 auto' }}>{children}</div>
         {footer && (
           <div
             style={{
               display: 'flex',
               justifyContent: 'flex-end',
+              flexWrap: 'wrap',
               gap: tokens.spacing.sm,
               padding: `${tokens.spacing.md} ${tokens.spacing.lg}`,
               borderTop: `1px solid ${tokens.colors.border}`,
               backgroundColor: tokens.colors.bg,
+              flexShrink: 0,
             }}
           >
             {footer}
@@ -462,7 +473,7 @@ export function Table({ columns = [], rows = [], emptyText = 'No data available'
   };
 
   return (
-    <div style={{ width: '100%', overflowX: 'auto', ...style }}>
+    <div style={{ width: '100%', overflowX: 'auto', WebkitOverflowScrolling: 'touch', ...style }}>
       <table
         style={{
           width: '100%',

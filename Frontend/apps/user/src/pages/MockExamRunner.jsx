@@ -446,10 +446,8 @@ export default function MockExamRunner() {
     <div style={{ display: 'grid', gap: '20px' }}>
       {/* Sticky Exam Header with Stepper & Timer */}
       <Card
+        className="ep-exam-sticky"
         style={{
-          position: 'sticky',
-          top: '72px',
-          zIndex: 20,
           borderColor: tokens.colors.primary,
         }}
       >
@@ -492,11 +490,7 @@ export default function MockExamRunner() {
 
         {/* 3-Step Sequential Stepper (NO back buttons, prior sections locked) */}
         <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
-            gap: '10px',
-          }}
+          className="ep-stepper-grid"
           aria-label="Tiến trình 3 phần thi"
         >
           {SECTION_STEPS.map((step, index) => {
@@ -750,15 +744,12 @@ export default function MockExamRunner() {
                     {isSplitReading ? (
                       <div className="tlu-split-reading">
                         <div
+                          className="ep-reading-passage-pane"
                           style={{
-                            position: 'sticky',
-                            top: '210px',
                             padding: '16px',
                             borderRadius: '12px',
                             backgroundColor: tokens.colors.bg,
                             border: `1px solid ${tokens.colors.border}`,
-                            maxHeight: '70vh',
-                            overflowY: 'auto',
                           }}
                         >
                           {part.passageTitle && (

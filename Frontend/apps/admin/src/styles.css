@@ -31,6 +31,7 @@ html,
 body {
   margin: 0;
   padding: 0;
+  overflow-x: clip;
   background:
     radial-gradient(at 0% 0%, rgba(79, 70, 229, 0.06) 0, transparent 48%),
     radial-gradient(at 100% 0%, rgba(14, 165, 233, 0.05) 0, transparent 48%),
@@ -472,6 +473,13 @@ a:hover {
   gap: 20px;
 }
 
+.admin-filter-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.6fr) minmax(150px, 1fr) minmax(150px, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
 .admin-input,
 .admin-select {
   width: 100%;
@@ -651,9 +659,45 @@ a:hover {
   }
 }
 
+@media (max-width: 768px) {
+  .admin-filter-grid {
+    grid-template-columns: 1fr;
+  }
+  .ep-online-widget {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
 @media (max-width: 640px) {
+  .admin-content {
+    padding: 16px 12px 28px;
+  }
+  .ep-main-with-bottom-nav {
+    padding-bottom: 88px;
+  }
+  .tlu-card {
+    padding: 15px !important;
+  }
   .admin-grid-4 {
     grid-template-columns: 1fr;
+  }
+  .ep-admin-hero {
+    padding: 20px 16px;
+    border-radius: 16px;
+  }
+  .ep-admin-hero h1 {
+    font-size: 1.38rem !important;
+  }
+  .ep-kpi-card {
+    padding: 14px 16px;
+  }
+  .ep-kpi-value {
+    font-size: 1.6rem;
+  }
+  .admin-input,
+  .admin-select {
+    font-size: 16px;
   }
   .ep-brand-sub {
     display: none;

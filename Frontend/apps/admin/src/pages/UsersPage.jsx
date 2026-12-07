@@ -376,14 +376,7 @@ export default function UsersPage() {
       {feedback && <Alert tone="success">{feedback}</Alert>}
 
       <Card>
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: 'minmax(220px, 1.6fr) minmax(160px, 1fr) minmax(160px, 1fr)',
-            gap: '12px',
-            marginBottom: '16px',
-          }}
-        >
+        <div className="admin-filter-grid">
           <input
             type="search"
             className="admin-input"

@@ -94,16 +94,8 @@ export default function Dashboard() {
 
   return (
     <div style={{ display: 'grid', gap: '26px' }}>
-      <section
-        className="ep-hero"
-        style={{
-          display: 'grid',
-          gridTemplateColumns: 'minmax(0, 1fr) auto',
-          gap: '24px',
-          alignItems: 'center',
-        }}
-      >
-        <div>
+      <section className="ep-hero ep-hero-grid">
+        <div style={{ minWidth: 0 }}>
           <div className="ep-hero-pill">
             ✨ Lộ trình Chuẩn đầu ra B1 • Đại học Thủy Lợi (ĐHCQ)
           </div>
@@ -149,6 +141,7 @@ export default function Dashboard() {
         </div>
 
         <div
+          className="ep-hero-ring"
           style={{
             background: 'rgba(255, 255, 255, 0.1)',
             border: '1px solid rgba(255, 255, 255, 0.18)',

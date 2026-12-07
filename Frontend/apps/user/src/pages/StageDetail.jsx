@@ -119,7 +119,7 @@ export default function StageDetail() {
                   flexWrap: 'wrap',
                 }}
               >
-                <div style={{ flex: 1, minWidth: '240px' }}>
+                <div style={{ flex: '1 1 220px', minWidth: 0 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '6px', flexWrap: 'wrap' }}>
                     <Badge tone="info">{TYPE_LABELS[lesson.type] || lesson.type}</Badge>
                     <Badge tone={statusInfo.tone}>{statusInfo.label}</Badge>
