@@ -73,6 +73,21 @@ function NavIcon({ name }) {
           <line x1="21" y1="12" x2="9" y2="12" />
         </svg>
       );
+    case 'menu':
+      return (
+        <svg {...props} width={20} height={20}>
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      );
+    case 'close':
+      return (
+        <svg {...props} width={20} height={20}>
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      );
     default:
       return null;
   }
@@ -99,26 +114,33 @@ export default function Layout({ children }) {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
   const location = useLocation();
-  const [accountMenuOpen, setAccountMenuOpen] = useState(false);
-  const actionsRef = useRef(null);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const headerRef = useRef(null);
 
   useEffect(() => {
-    setAccountMenuOpen(false);
-  }, [location.pathname]);
+    setMobileMenuOpen(false);
+  }, [location.pathname, location.search]);
 
   useEffect(() => {
-    if (!accountMenuOpen) return undefined;
+    if (!mobileMenuOpen) return undefined;
     function handleOutsideClick(e) {
-      if (actionsRef.current && !actionsRef.current.contains(e.target)) {
-        setAccountMenuOpen(false);
+      if (headerRef.current && !headerRef.current.contains(e.target)) {
+        setMobileMenuOpen(false);
       }
     }
+    function handleKeyDown(e) {
+      if (e.key === 'Escape') setMobileMenuOpen(false);
+    }
     document.addEventListener('mousedown', handleOutsideClick);
-    return () => document.removeEventListener('mousedown', handleOutsideClick);
-  }, [accountMenuOpen]);
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideClick);
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [mobileMenuOpen]);
 
   async function handleLogout() {
-    setAccountMenuOpen(false);
+    setMobileMenuOpen(false);
     await logout();
     navigate('/login', { replace: true });
   }
@@ -127,90 +149,80 @@ export default function Layout({ children }) {
 
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
-      <header className="ep-nav">
+      <header className="ep-nav" ref={headerRef}>
         <div className="ep-nav-inner">
           <Link to="/dashboard" className="ep-brand">
             <span className="ep-brand-mark">B1</span>
             <span className="ep-brand-title">TLU B1</span>
           </Link>
 
-          <nav aria-label="Điều hướng chính" className="ep-nav-pills">
-            {NAV_ITEMS.map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                className={({ isActive }) =>
-                  `ep-nav-link${isActive ? ' ep-nav-link--active' : ''}`
-                }
-              >
-                <span className="ep-nav-link-icon">
-                  <NavIcon name={item.icon} />
-                </span>
-                <span className="ep-nav-label-desktop">{item.label}</span>
-                <span className="ep-nav-label-mobile">{item.shortLabel}</span>
-              </NavLink>
-            ))}
-          </nav>
+          <button
+            type="button"
+            className="ep-menu-toggle"
+            aria-expanded={mobileMenuOpen}
+            aria-label={mobileMenuOpen ? 'Đóng menu chức năng' : 'Mở menu chức năng'}
+            onClick={() => setMobileMenuOpen((prev) => !prev)}
+          >
+            <NavIcon name={mobileMenuOpen ? 'close' : 'menu'} />
+            <span>{mobileMenuOpen ? 'Đóng' : 'Menu'}</span>
+          </button>
 
-          <div className="ep-nav-actions" ref={actionsRef}>
-            {user?.role === 'ADMIN' && (
-              <a href="/admin/" className="ep-mode-btn ep-mode-btn--admin" title="Chuyển sang trang Quản trị">
-                <NavIcon name="shield" />
-                <span>Quản lý User</span>
-              </a>
-            )}
+          <div className={`ep-nav-collapse${mobileMenuOpen ? ' ep-nav-collapse--open' : ''}`}>
+            <nav aria-label="Điều hướng chính" className="ep-nav-pills">
+              {NAV_ITEMS.map((item) => (
+                <NavLink
+                  key={item.to}
+                  to={item.to}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={({ isActive }) =>
+                    `ep-nav-link${isActive ? ' ep-nav-link--active' : ''}`
+                  }
+                >
+                  <span className="ep-nav-link-icon">
+                    <NavIcon name={item.icon} />
+                  </span>
+                  <span>{item.label}</span>
+                </NavLink>
+              ))}
+            </nav>
 
-            <button
-              type="button"
-              className="ep-mobile-trigger"
-              aria-expanded={accountMenuOpen}
-              aria-label="Mở thông tin tài khoản"
-              onClick={() => setAccountMenuOpen((prev) => !prev)}
-            >
-              <span className="ep-avatar">{initials}</span>
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                style={{
-                  transform: accountMenuOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                  transition: 'transform 150ms ease',
-                }}
-              >
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
+            <div className="ep-nav-actions">
+              {user?.role === 'ADMIN' && (
+                <a
+                  href="/admin/"
+                  className="ep-mode-btn ep-mode-btn--admin"
+                  title="Chuyển sang trang Quản trị"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  <NavIcon name="shield" />
+                  <span>Quản lý User</span>
+                </a>
+              )}
 
-            <div className={`ep-user-panel${accountMenuOpen ? ' ep-user-panel--open' : ''}`}>
               {user && (
                 <div className="ep-user-chip" title={user.fullName || user.email}>
-                  <span className="ep-avatar ep-avatar--desktop">{initials}</span>
+                  <span className="ep-avatar">{initials}</span>
                   <div className="ep-user-meta">
                     <div className="ep-user-name">{user.fullName || user.email}</div>
                   </div>
                 </div>
               )}
-            </div>
 
-            <button
-              type="button"
-              className="ep-logout-btn"
-              onClick={handleLogout}
-              title="Đăng xuất khỏi tài khoản"
-            >
-              <NavIcon name="logout" />
-              <span>Đăng xuất</span>
-            </button>
+              <button
+                type="button"
+                className="ep-logout-btn"
+                onClick={handleLogout}
+                title="Đăng xuất khỏi tài khoản"
+              >
+                <NavIcon name="logout" />
+                <span>Đăng xuất</span>
+              </button>
+            </div>
           </div>
         </div>
       </header>
 
-      <main className="tlu-container ep-main-with-bottom-nav" style={{ flex: 1, width: '100%' }}>
+      <main className="tlu-container" style={{ flex: 1, width: '100%' }}>
         {children}
       </main>
 

@@ -60,6 +60,21 @@ function AdminNavIcon({ name }) {
           <line x1="21" y1="12" x2="9" y2="12" />
         </svg>
       );
+    case 'menu':
+      return (
+        <svg {...props} width={20} height={20}>
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      );
+    case 'close':
+      return (
+        <svg {...props} width={20} height={20}>
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      );
     default:
       return null;
   }
@@ -84,26 +99,33 @@ export default function AdminLayout({ children }) {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
   const location = useLocation();
-  const [accountMenuOpen, setAccountMenuOpen] = useState(false);
-  const actionsRef = useRef(null);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const headerRef = useRef(null);
 
   useEffect(() => {
-    setAccountMenuOpen(false);
-  }, [location.pathname]);
+    setMobileMenuOpen(false);
+  }, [location.pathname, location.search]);
 
   useEffect(() => {
-    if (!accountMenuOpen) return undefined;
+    if (!mobileMenuOpen) return undefined;
     function handleOutsideClick(e) {
-      if (actionsRef.current && !actionsRef.current.contains(e.target)) {
-        setAccountMenuOpen(false);
+      if (headerRef.current && !headerRef.current.contains(e.target)) {
+        setMobileMenuOpen(false);
       }
     }
+    function handleKeyDown(e) {
+      if (e.key === 'Escape') setMobileMenuOpen(false);
+    }
     document.addEventListener('mousedown', handleOutsideClick);
-    return () => document.removeEventListener('mousedown', handleOutsideClick);
-  }, [accountMenuOpen]);
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideClick);
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [mobileMenuOpen]);
 
   async function handleLogout() {
-    setAccountMenuOpen(false);
+    setMobileMenuOpen(false);
     await logout();
     navigate('/login', { replace: true });
   }
@@ -112,94 +134,80 @@ export default function AdminLayout({ children }) {
 
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
-      <header className="ep-nav">
+      <header className="ep-nav" ref={headerRef}>
         <div className="ep-nav-inner">
           <Link to="/" className="ep-brand">
             <span className="ep-brand-mark">AD</span>
-            <div className="ep-brand-text">
-              <div className="ep-brand-title">TLU B1 Admin</div>
-              <div className="ep-brand-sub">Kiểm soát học viên &amp; trực tuyến</div>
-            </div>
+            <span className="ep-brand-title">TLU B1 Admin</span>
           </Link>
 
-          <nav aria-label="Điều hướng quản trị" className="ep-nav-pills ep-nav-pills--3">
-            {NAV_ITEMS.map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                end={item.end}
-                className={({ isActive }) =>
-                  `ep-nav-link${isActive ? ' ep-nav-link--active' : ''}`
-                }
+          <button
+            type="button"
+            className="ep-menu-toggle"
+            aria-expanded={mobileMenuOpen}
+            aria-label={mobileMenuOpen ? 'Đóng menu quản trị' : 'Mở menu quản trị'}
+            onClick={() => setMobileMenuOpen((prev) => !prev)}
+          >
+            <AdminNavIcon name={mobileMenuOpen ? 'close' : 'menu'} />
+            <span>{mobileMenuOpen ? 'Đóng' : 'Menu'}</span>
+          </button>
+
+          <div className={`ep-nav-collapse${mobileMenuOpen ? ' ep-nav-collapse--open' : ''}`}>
+            <nav aria-label="Điều hướng quản trị" className="ep-nav-pills">
+              {NAV_ITEMS.map((item) => (
+                <NavLink
+                  key={item.to}
+                  to={item.to}
+                  end={item.end}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={({ isActive }) =>
+                    `ep-nav-link${isActive ? ' ep-nav-link--active' : ''}`
+                  }
+                >
+                  <span className="ep-nav-link-icon">
+                    <AdminNavIcon name={item.icon} />
+                  </span>
+                  <span>{item.label}</span>
+                </NavLink>
+              ))}
+            </nav>
+
+            <div className="ep-nav-actions">
+              <a
+                href="/"
+                className="ep-mode-btn ep-mode-btn--study"
+                title="Chuyển sang trang học tập và thi thử B1"
+                onClick={() => setMobileMenuOpen(false)}
               >
-                <span className="ep-nav-link-icon">
-                  <AdminNavIcon name={item.icon} />
-                </span>
-                <span className="ep-nav-label-desktop">{item.label}</span>
-                <span className="ep-nav-label-mobile">{item.shortLabel}</span>
-              </NavLink>
-            ))}
-          </nav>
+                <AdminNavIcon name="study" />
+                <span>Học tập</span>
+              </a>
 
-          <div className="ep-nav-actions" ref={actionsRef}>
-            <a href="/" className="ep-mode-btn ep-mode-btn--study" title="Chuyển sang trang học tập và thi thử B1">
-              <AdminNavIcon name="study" />
-              <span>Học tập</span>
-            </a>
-
-            <button
-              type="button"
-              className="ep-mobile-trigger"
-              aria-expanded={accountMenuOpen}
-              aria-label="Mở thông tin quản trị viên"
-              onClick={() => setAccountMenuOpen((prev) => !prev)}
-            >
-              <span className="ep-avatar">{initials}</span>
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                style={{
-                  transform: accountMenuOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                  transition: 'transform 150ms ease',
-                }}
-              >
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
-
-            <div className={`ep-user-panel${accountMenuOpen ? ' ep-user-panel--open' : ''}`}>
               {user && (
                 <div className="ep-user-chip" title={user.fullName || user.email}>
-                  <span className="ep-avatar ep-avatar--desktop">{initials}</span>
+                  <span className="ep-avatar">{initials}</span>
                   <div className="ep-user-meta">
                     <div className="ep-user-name">{user.fullName}</div>
-                    <div className="ep-user-sub">{user.email}</div>
                   </div>
                   <Badge tone="info">ADMIN</Badge>
                 </div>
               )}
-            </div>
 
-            <button
-              type="button"
-              className="ep-logout-btn"
-              onClick={handleLogout}
-              title="Đăng xuất khỏi tài khoản"
-            >
-              <AdminNavIcon name="logout" />
-              <span>Đăng xuất</span>
-            </button>
+              <button
+                type="button"
+                className="ep-logout-btn"
+                onClick={handleLogout}
+                title="Đăng xuất khỏi tài khoản"
+              >
+                <AdminNavIcon name="logout" />
+                <span>Đăng xuất</span>
+              </button>
+            </div>
           </div>
         </div>
       </header>
 
-      <main className="admin-content ep-main-with-bottom-nav" style={{ flex: 1 }}>
+      <main className="admin-content" style={{ flex: 1 }}>
         {children}
       </main>
     </div>
