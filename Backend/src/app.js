@@ -70,6 +70,10 @@ export function createApp() {
     return res.status(200).json({ status: 'ok', db: 'up' });
   };
 
+  const pingHandler = (_req, res) => res.status(200).json({ status: 'ok' });
+  app.get('/ping', pingHandler);
+  app.get('/api/ping', pingHandler);
+
   app.get('/health', healthHandler);
   app.get('/api/health', healthHandler);
   app.use('/api/auth', authRoutes);
