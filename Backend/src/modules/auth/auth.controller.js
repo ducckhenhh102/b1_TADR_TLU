@@ -18,8 +18,8 @@ import {
 
 const BASE_COOKIE_OPTIONS = {
   httpOnly: true,
-  sameSite: 'lax',
-  secure: env.NODE_ENV === 'production',
+  sameSite: env.COOKIE_SAMESITE,
+  secure: env.NODE_ENV === 'production' || env.COOKIE_SAMESITE === 'none',
   path: '/',
 };
 

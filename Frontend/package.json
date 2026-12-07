@@ -9,6 +9,7 @@
   "scripts": {
     "test": "npm test --workspaces --if-present",
     "build": "npm run build --workspaces --if-present",
+    "build:pages": "node scripts/build-pages.mjs",
     "lint": "npm run lint --workspaces --if-present"
   },
   "devDependencies": {

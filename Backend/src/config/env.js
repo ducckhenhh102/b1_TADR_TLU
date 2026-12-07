@@ -23,6 +23,8 @@ const envSchema = z.object({
   JWT_ACCESS_EXPIRES: z.string().min(1).default('15m'),
   JWT_REFRESH_EXPIRES: z.string().min(1).default('7d'),
   CORS_ORIGIN: z.string().min(1).default('http://localhost:5173'),
+  COOKIE_SAMESITE: z.enum(['lax', 'none', 'strict']).default('lax'),
+  R2_PUBLIC_URL: z.string().default(''),
   ADMIN_DEFAULT_EMAIL: z.string().email().default('admin@tlu.edu.vn'),
   ADMIN_DEFAULT_PASSWORD: z.string().min(6).default('Admin@123456'),
   ADMIN_IP_ALLOWLIST: z.string().default(''),

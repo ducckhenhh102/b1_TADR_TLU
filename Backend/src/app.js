@@ -52,7 +52,15 @@ export function createApp() {
   app.use(cookieParser());
 
   const assetsDir = path.resolve(__dirname, '../assets');
-  app.use('/assets', authenticate, express.static(assetsDir));
+  const r2Base = env.R2_PUBLIC_URL.trim().replace(/\/+$/, '');
+  if (r2Base) {
+    app.use('/assets', authenticate, (req, res) => {
+      const cleanPath = req.path.startsWith('/') ? req.path : `/${req.path}`;
+      return res.redirect(302, `${r2Base}${cleanPath}`);
+    });
+  } else {
+    app.use('/assets', authenticate, express.static(assetsDir));
+  }
 
   const healthHandler = async (_req, res) => {
     const dbUp = await checkDbHealth();
